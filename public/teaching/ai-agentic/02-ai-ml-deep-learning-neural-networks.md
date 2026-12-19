@@ -62,7 +62,7 @@ Machine learning has a few words you will see everywhere. Take predicting a flat
 
 **Training vs inference:** *training* is when the model learns (slow, done once). *Inference* is when the trained model is used to answer (fast, done millions of times). Lecture 7 covers inference in depth.
 
-### Three ways a machine can learn
+### How a machine can learn
 
 ![Supervised learning uses labelled examples, unsupervised learning finds groups without labels, reinforcement learning learns from rewards](/teaching/ai-agentic/images/nn-three-learning.svg)
 
@@ -71,8 +71,11 @@ Machine learning has a few words you will see everywhere. Take predicting a flat
 | **Supervised** | Every example comes with the right answer (a label) | **Classification:** spam or not, cat or dog. **Regression:** house price, delivery time |
 | **Unsupervised** | No answers at all; it finds structure by itself | Grouping customers by shopping habits, spotting unusual transactions |
 | **Reinforcement** | A **reward** after its actions (good +1, bad −1) | Game-playing AI (AlphaGo), robots learning to walk, **RLHF** for chatbots (Lecture 4) |
+| **Self-supervised** | A right answer for every example, but **made from the data itself**, with no human | **Pre-training LLMs:** hide the next word of a sentence and guess it (Lecture 4) |
 
-> **In one line:** Supervised = a teacher with an answer key. Unsupervised = sorting things into groups on your own. Reinforcement = a puppy learning tricks with treats.
+> **In one line:** Supervised = a teacher with an answer key. Unsupervised = sorting things into groups on your own. Reinforcement = a puppy learning tricks with treats. Self-supervised = a book that quizzes you on its own next line.
+
+The picture shows the three classic types. The fourth, **self-supervised learning**, is the one that made ChatGPT possible. It trains exactly like supervised learning (guess, check against the right answer, adjust), but nobody writes the answers. The data creates them: cover the next word of a real sentence, and the real word is the answer. Because no person is needed, it can use trillions of words. Lecture 4 shows how.
 
 ---
 
@@ -312,7 +315,7 @@ How to read it:
 - **AI ⊃ ML ⊃ Deep Learning ⊃ GenAI ⊃ LLMs.** Each is a smaller part of the one around it.
 - **Traditional programming:** humans write rules. **Machine learning:** the computer learns rules from examples.
 - **Features** are inputs, **labels** are right answers. Test data checks if the model really learned, like an exam with new questions.
-- Machines learn in three ways: **supervised** (answer key), **unsupervised** (find groups), **reinforcement** (rewards).
+- Machines learn in three classic ways: **supervised** (answer key), **unsupervised** (find groups), **reinforcement** (rewards). A fourth, **self-supervised** (the data makes its own answer key), is how LLMs are pre-trained.
 - A **neuron** = multiply by weights, add a bias, apply an activation. A **layer** = many neurons at once = a matrix multiplication.
 - **Activations** add the bends that make depth useful. **Deep** = many hidden layers.
 - A network **learns** by guessing, measuring the error and nudging every weight, millions of times.

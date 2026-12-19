@@ -156,6 +156,64 @@ All the language models in this course use the transformer blocks from Lectures 
 
 Most chat LLMs today are **decoder-only**. Many large ones also use **Mixture of Experts (MoE)** layers (Lecture 8): the model has many expert feed-forward networks, but each token only uses a few of them, so a huge model runs at the cost of a smaller one.
 
+### Masked vs autoregressive language models
+
+The shape of a model decides which **guessing game** it is trained with. Lecture 4 showed the two games briefly. Here we compare them properly.
+
+- An **autoregressive language model** predicts the **next token**, using only the tokens to its **left**. Then it adds that token and repeats. GPT and almost every chat LLM work this way. They are decoder-only, with the causal mask from Lecture 5.
+- A **masked language model (MLM)** hides some tokens in the **middle** of the text, using a special `[MASK]` token, and predicts each hidden token from the words on **both sides**. BERT works this way. It is encoder-only, with no causal mask.
+
+Both games are **self-supervised** (Lecture 4): the right answers are words cut out of real text, so no person has to label anything.
+
+> **Analogy: the proofreader and the storyteller.** A proofreader gets a printed page with a few smudged words. To restore one, they read the whole line, before *and* after the smudge. A grandmother telling a bedtime story says one word at a time, and each word builds only on what she has already said.
+> - **Proofreader restoring a smudge** → **masked LM** filling a `[MASK]`
+> - **Storyteller adding the next word** → **autoregressive LM** generating the next token
+>
+> *Where it breaks:* the storyteller already has the whole plot in mind. A model only has the text so far and its training, and it decides one token at a time.
+
+> **Real-life example: the third umpire and the live commentator.** In cricket, the third umpire replays the footage before and after the moment, then decides whether it was out. The live commentator must describe each ball as it happens, without knowing what comes next.
+> - **Third umpire (sees both sides)** → **masked LM**
+> - **Live commentator (left to right only)** → **autoregressive LM**
+
+![Analogy diagram: a proofreader restoring a smudged word from both sides maps to a masked LM; a storyteller adding one word at a time maps to an autoregressive LM](/teaching/ai-agentic/images/models-masked-analogy.svg)
+
+#### Worked example: one sentence, two games
+
+Take the course's training sentence, "The cat sat on the mat" (6 tokens).
+
+- **Masked game.** BERT hides about **15%** of the tokens. With 6 tokens that is about 1 token, say "sat". The model sees `The cat [MASK] on the mat` and must output "sat". The words on both sides help: "cat" says an animal acts, "on the mat" says where. **1 prediction** to learn from.
+- **Autoregressive game.** GPT predicts at every position: "The" → "cat", "The cat" → "sat", and so on up to "The cat sat on the" → "mat". **5 predictions** to learn from, and none of them can see a later word.
+
+![Masked LM sees The cat MASK on the mat and predicts sat from words on both sides, giving 1 prediction; autoregressive LM predicts the next word at each of 5 positions from the left only](/teaching/ai-agentic/images/models-masked-vs-autoregressive.svg)
+
+*Notice the arrows: the masked model looks both ways at one gap, the autoregressive model only ever looks left, but learns at every position.*
+
+> **To feel the scale:** in a 1,000-token document, the masked game hides about 150 tokens, so it gives about **150** predictions to learn from. The autoregressive game gives **999**, one at every position after the first. The same data teaches GPT-style models more per pass.
+
+#### Why each one is good at its own job
+
+| | Masked LM (BERT) | Autoregressive LM (GPT) |
+|---|---|---|
+| Training question | Fill the hidden word | Write the next word |
+| Can each word see later words? | Yes, both sides | No, left side only |
+| Learning signal per sentence | About 15% of tokens | Every token |
+| Can write long new text? | Not well: it was never trained to write left to right | Yes: writing *is* its training game |
+| Best at | Classifying, tagging, search and embeddings | Chat, writing, code, answering questions |
+| Examples | BERT (2018), RoBERTa | GPT family and most chat LLMs |
+
+Two "why" questions freshers usually ask:
+
+- **Why can't BERT chat?** Chatting means writing new text from left to right. When BERT writes, there are no words on the right side yet, and it was trained to rely on them. It can fill one gap well, but it was never trained to write a long answer one word at a time.
+- **Why is "both sides" useful at all?** Take "I went to the bank to fish." The word "bank" means a riverbank only because of "fish", which comes **after** it. A masked model can use "fish" when it builds the meaning of "bank". A GPT-style model cannot, at the position of "bank". It only sees "I went to the bank".
+
+The third shape, **encoder-decoder** (T5), plays a mix of the two games: the encoder reads text with some spans hidden, and the decoder writes the missing spans left to right.
+
+> **Common mistake:** thinking that "masked" in BERT and the "causal mask" in GPT are the same thing. The **causal mask** (Lecture 5) is a rule inside attention that **hides future words**. **Masked language modelling** is a **training game** that hides words in the **input** and asks the model to guess them. GPT uses a mask, but it is *not* a masked language model.
+
+Today almost all chat LLMs are autoregressive, because writing is the job people want and the autoregressive game trains it directly. Masked models are still widely used behind the scenes: many embedding models that power search are built on BERT-style encoders (more on embeddings below).
+
+> **Key idea:** masked models fill gaps using both sides, so they understand text well. Autoregressive models predict the next word from the left, so they write text well. Chat LLMs are autoregressive.
+
 ---
 
 ## Models for images, video and audio
@@ -290,6 +348,8 @@ There is **no single best model**. The right question is: *best for which job, a
 | **Quantized** | Weights stored with fewer bits to save memory (Lecture 8) |
 | **MoE (Mixture of Experts)** | Many expert sub-networks; each token uses only a few |
 | **Encoder / decoder** | Transformer parts for understanding (encoder) and generating (decoder) |
+| **Autoregressive LM** | Predicts the next token from the tokens to its left, then repeats (GPT) |
+| **Masked LM (MLM)** | Hides some tokens with `[MASK]` and predicts them from both sides (BERT) |
 | **Multimodal** | Works with more than one kind of data: text, images, audio |
 | **Vision Transformer (ViT)** | A transformer that reads an image as a grid of patches |
 | **Diffusion model** | Creates images or video by removing noise step by step |
@@ -306,6 +366,7 @@ There is **no single best model**. The right question is: *best for which job, a
 - Models come as **base** (continues text), **instruct** (follows instructions) and **reasoning** (thinks step by step: slower, better on hard problems).
 - **Closed** models are used through an API. **Open-weight** models can be downloaded and run privately; always check the licence.
 - Transformers come in three shapes: **encoder-only** (understand), **decoder-only** (generate, most chat LLMs) and **encoder-decoder** (translate).
+- **Masked LMs** (BERT) fill hidden words using both sides and are good at understanding. **Autoregressive LMs** (GPT) predict the next word from the left and are good at writing. Chat LLMs are autoregressive.
 - **Diffusion models** make images and video by removing noise step by step. **Multimodal** models turn images and audio into tokens and read them alongside text.
 - There is **no single best model**. Start from the job, compare quality, cost, speed, context, privacy and licence, and test on your own examples.
 - That completes the **basics**. In the next part of the course we learn to **talk to models well (prompting)**, give them **our own knowledge (embeddings and RAG)**, and finally build **agents**: a model plus **tools** plus a **loop** that keeps going until the job is done.

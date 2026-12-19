@@ -38,7 +38,9 @@ Planned next (deferred by the user): prompting, embeddings, RAG, then agents (to
 | Activation / non-linearity | "Double then triple = ×6" (2) |
 | Layers build features | Face: edges → eyes/nose → face (2) |
 | Learning by adjusting weights | Tuning a recipe's salt (2) |
-| Pre-training | Fill-in-the-blank book with answer key (4) |
+| Pre-training (autoregressive) | Pile of stories, guess the next word, uncover to check (4). Don't call it "fill-in-the-blank": that is the masked game |
+| Supervised vs self-supervised | Cricket coach's verdict vs pausing match video to predict the shot (4); friend corrects your singing vs pause-and-sing the next line (4); "a book that quizzes you on its own next line" (2) |
+| Masked vs autoregressive LM | Newspaper fill-in-the-blank vs dictation (4); proofreader restoring smudges vs grandmother storyteller (11, diagram); third umpire replay vs live commentator (11) |
 | BPE tokenizer | Personal shorthand for frequent words (4) |
 | Next-token targets | Cover the sentence with your hand, slide right (4) |
 | Backpropagation | Music mixing desk with 175 billion knobs (4) |
@@ -80,6 +82,9 @@ Domains already "taken" for a specific concept: classroom = attention; restauran
 | GPT-3 | 175B parameters, 96 layers, 96 heads, d_model 12,288, context 2,048 |
 | Transformer paper | "Attention Is All You Need", 2017 |
 | Reading speed used by the site | 220 words/minute |
+| GPT-3 training data | ~300 billion tokens (Brown et al., 2020). Hand-labelling at 5 s each ≈ 47,000 years |
+| Learning types of GPT stages | Pre-training = self-supervised, SFT = supervised, RLHF = reinforcement |
+| BERT masking rate | ~15% of tokens hidden (Devlin et al., 2018). Course example: 6 tokens → 1 masked prediction vs 5 autoregressive |
 
 Add new facts here with their source when a lecture introduces them.
 

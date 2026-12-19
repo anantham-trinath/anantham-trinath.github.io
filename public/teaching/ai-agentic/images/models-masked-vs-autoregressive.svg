@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-label="Masked LM predicts a hidden word from both sides; autoregressive LM predicts the next word from the left only">
+<title>Masked LM predicts a hidden word from both sides; autoregressive LM predicts the next word from the left only</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+  <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#10b981"/></marker>
+  <marker id="arro" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f97316"/></marker>
+  <marker id="arrb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b82f6"/></marker>
+  <marker id="arrr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ef4444"/></marker>
+  <marker id="arrp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8b5cf6"/></marker>
+</defs>
+<rect width="900" height="500" rx="18" fill="#0f172a"/>
+<text x="450.0" y="42" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" fill="#f1f5f9" font-weight="700" text-anchor="middle" >Two ways to play the guessing game</text>
+<text x="450.0" y="66" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="400" text-anchor="middle" >Same sentence: “The cat sat on the mat”</text>
+<rect x="24" y="90" width="410" height="380" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="44" y="118" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">MASKED LM · BERT (ENCODER-ONLY)</text>
+<rect x="44" y="140" width="45" height="28" rx="8" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="66.5" y="158.9" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#ede9fe" font-weight="500" text-anchor="middle" >The</text>
+<rect x="97" y="140" width="45" height="28" rx="8" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="119.5" y="158.9" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#ede9fe" font-weight="500" text-anchor="middle" >cat</text>
+<rect x="150" y="140" width="70" height="28" rx="8" fill="#431407" stroke="#f97316" stroke-width="1.5" />
+<text x="185.0" y="158.9" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#fed7aa" font-weight="500" text-anchor="middle" >[MASK]</text>
+<rect x="228" y="140" width="36" height="28" rx="8" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="246.0" y="158.9" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#ede9fe" font-weight="500" text-anchor="middle" >on</text>
+<rect x="272" y="140" width="45" height="28" rx="8" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="294.5" y="158.9" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#ede9fe" font-weight="500" text-anchor="middle" >the</text>
+<rect x="325" y="140" width="45" height="28" rx="8" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="347.5" y="158.9" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#ede9fe" font-weight="500" text-anchor="middle" >mat</text>
+<line x1="66.5" y1="196" x2="177.0" y2="196" stroke="#8b5cf6" stroke-width="2" marker-end="url(#arrp)"/>
+<line x1="347.5" y1="196" x2="193.0" y2="196" stroke="#8b5cf6" stroke-width="2" marker-end="url(#arrp)"/>
+<text x="115.75" y="214" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#ede9fe" font-weight="500" text-anchor="middle" >words before</text>
+<text x="276.25" y="214" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#ede9fe" font-weight="500" text-anchor="middle" >words after</text>
+<line x1="185.0" y1="222" x2="185.0" y2="254" stroke="#10b981" stroke-width="2" marker-end="url(#arrg)"/>
+<rect x="162.5" y="258" width="45" height="28" rx="8" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<text x="185.0" y="276.9" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#d1fae5" font-weight="500" text-anchor="middle" >sat</text>
+<rect x="153.5" y="249" width="63" height="46" rx="14" fill="none" stroke="#10b981" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="44" y="320" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#cbd5e1" font-weight="400" text-anchor="start" >Hide about 15% of the tokens, then predict each</text>
+<text x="44" y="339" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#cbd5e1" font-weight="400" text-anchor="start" >hidden token using the words on BOTH sides.</text>
+<text x="44" y="370" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#cbd5e1" font-weight="400" text-anchor="start" >Here: 1 hidden word out of 6 → 1 prediction to</text>
+<text x="44" y="389" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#cbd5e1" font-weight="400" text-anchor="start" >learn from.</text>
+<text x="44" y="420" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">GOOD AT</text>
+<text x="44" y="444" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#d1fae5" font-weight="600" text-anchor="start" >Understanding: classify, tag, search</text>
+<rect x="466" y="90" width="410" height="380" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="486" y="118" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">AUTOREGRESSIVE LM · GPT (DECODER-ONLY)</text>
+<rect x="486" y="138" width="43" height="28" rx="8" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="507.5" y="156.55" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#ede9fe" font-weight="500" text-anchor="middle" >The</text>
+<line x1="535" y1="152" x2="700" y2="152" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="708" y="138" width="60" height="28" rx="8" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<text x="738.0" y="156.55" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#d1fae5" font-weight="500" text-anchor="middle" >cat</text>
+<rect x="486" y="176" width="74" height="28" rx="8" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="523.0" y="194.55" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#ede9fe" font-weight="500" text-anchor="middle" >The cat</text>
+<line x1="566" y1="190" x2="700" y2="190" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="708" y="176" width="60" height="28" rx="8" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<text x="738.0" y="194.55" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#d1fae5" font-weight="500" text-anchor="middle" >sat</text>
+<rect x="486" y="214" width="105" height="28" rx="8" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="538.5" y="232.55" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#ede9fe" font-weight="500" text-anchor="middle" >The cat sat</text>
+<line x1="597" y1="228" x2="700" y2="228" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="708" y="214" width="60" height="28" rx="8" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<text x="738.0" y="232.55" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#d1fae5" font-weight="500" text-anchor="middle" >on</text>
+<rect x="486" y="252" width="129" height="28" rx="8" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="550.5" y="270.55" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#ede9fe" font-weight="500" text-anchor="middle" >The cat sat on</text>
+<line x1="621" y1="266" x2="700" y2="266" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="708" y="252" width="60" height="28" rx="8" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<text x="738.0" y="270.55" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#d1fae5" font-weight="500" text-anchor="middle" >the</text>
+<rect x="486" y="290" width="160" height="28" rx="8" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="566.0" y="308.55" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#ede9fe" font-weight="500" text-anchor="middle" >The cat sat on the</text>
+<line x1="652" y1="304" x2="700" y2="304" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="708" y="290" width="60" height="28" rx="8" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<text x="738.0" y="308.55" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#d1fae5" font-weight="500" text-anchor="middle" >mat</text>
+<text x="486" y="345" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#cbd5e1" font-weight="400" text-anchor="start" >Predict the NEXT token at every position. Each one</text>
+<text x="486" y="364" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#cbd5e1" font-weight="400" text-anchor="start" >sees only the words to its LEFT (the causal mask).</text>
+<text x="486" y="395" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#cbd5e1" font-weight="400" text-anchor="start" >Here: 6 tokens → 5 predictions to learn from.</text>
+<text x="486" y="420" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">GOOD AT</text>
+<text x="486" y="444" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#d1fae5" font-weight="600" text-anchor="start" >Generating: writing, chat, code</text>
+</svg>

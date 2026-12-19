@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" width="880" height="420" role="img" aria-label="Analogy: a proofreader restoring smudged words is like a masked LM; a storyteller speaking word by word is like an autoregressive LM">
+<title>Analogy: a proofreader restoring smudged words is like a masked LM; a storyteller speaking word by word is like an autoregressive LM</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+  <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#10b981"/></marker>
+  <marker id="arro" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f97316"/></marker>
+  <marker id="arrb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b82f6"/></marker>
+  <marker id="arrr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ef4444"/></marker>
+  <marker id="arrp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8b5cf6"/></marker>
+</defs>
+<rect width="880" height="420" rx="18" fill="#0f172a"/>
+<text x="440.0" y="42" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" fill="#f1f5f9" font-weight="700" text-anchor="middle" >Proofreader vs storyteller</text>
+<text x="440.0" y="66" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="400" text-anchor="middle" >The everyday scene (left) and the model it stands for (right)</text>
+<rect x="24" y="96" width="380" height="140" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="44" y="124" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">THE PROOFREADER</text>
+<text x="44" y="152" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#cbd5e1" font-weight="400" text-anchor="start" >A printed page has a few smudged words. To</text>
+<text x="44" y="171" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#cbd5e1" font-weight="400" text-anchor="start" >restore one, the proofreader reads the whole</text>
+<text x="44" y="190" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#cbd5e1" font-weight="400" text-anchor="start" >line: words before AND after the smudge.</text>
+<rect x="504" y="96" width="352" height="140" rx="12" fill="#431407" stroke="#f97316" stroke-width="1.5" />
+<text x="524" y="124" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">MASKED LM (BERT)</text>
+<text x="524" y="152" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#fed7aa" font-weight="400" text-anchor="start" >Hides about 15% of tokens and predicts</text>
+<text x="524" y="172" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#fed7aa" font-weight="400" text-anchor="start" >each one from both sides.</text>
+<line x1="404" y1="166" x2="504" y2="166" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="454.0" y="160.0" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="middle" >maps to</text>
+<rect x="24" y="256" width="380" height="140" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="44" y="284" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">THE STORYTELLER</text>
+<text x="44" y="312" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#cbd5e1" font-weight="400" text-anchor="start" >A grandmother tells a bedtime story one word at</text>
+<text x="44" y="331" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#cbd5e1" font-weight="400" text-anchor="start" >a time. Each new word builds only on what she</text>
+<text x="44" y="350" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#cbd5e1" font-weight="400" text-anchor="start" >has already said.</text>
+<rect x="504" y="256" width="352" height="140" rx="12" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<text x="524" y="284" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">AUTOREGRESSIVE LM (GPT)</text>
+<text x="524" y="312" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#d1fae5" font-weight="400" text-anchor="start" >Predicts the next token from the tokens to</text>
+<text x="524" y="332" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#d1fae5" font-weight="400" text-anchor="start" >its left, then repeats.</text>
+<line x1="404" y1="326" x2="504" y2="326" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="454.0" y="320.0" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="middle" >maps to</text>
+</svg>

@@ -10,7 +10,7 @@ In the last lecture we saw that GPT is a stack of layers holding **billions of n
 
 The surprising part: the whole of pre-training is **one simple game played trillions of times**. The game is *guess the next token*. This lecture shows exactly how that game is played and how the model gets better at it.
 
-> **Real-life analogy:** imagine a student who is given a giant book of fill-in-the-blank questions with the answer key at the back. They guess a blank, check the answer, learn a little from the mistake, and move to the next one. Do that trillions of times and the student ends up knowing a lot about language, facts and reasoning. That student is GPT, and the "answer key" is simply the next word in real text.
+> **Real-life analogy:** imagine a student who is given a giant pile of stories, with the rest of each story hidden. They read the first few words, guess the next word, uncover it to check, learn a little from the mistake, and move one word forward. Do that trillions of times and the student ends up knowing a lot about language, facts and reasoning. That student is GPT, and the "answer key" is the next word in real text.
 
 ## The big picture
 
@@ -83,6 +83,65 @@ Two important details:
 
 - **All positions are trained at once.** One sentence of 6 tokens gives 5 predictions in a single pass. A real training sequence for GPT-3 is 2,048 tokens long, so one sequence gives **2,047 predictions**.
 - **No cheating.** A **causal mask** inside attention stops each position from looking at the words after it. Position 3 ("sat") can see "The cat sat", but not "on the mat". (Lecture 5 shows how the mask works.)
+
+### Supervised vs self-supervised learning
+
+Lecture 2 introduced **supervised learning**: every training example comes with a right answer (a **label**) that a **person** wrote. Next-token prediction also has a right answer for every example. The difference is **who writes it**. Here nobody does. The answer is already in the text. Learning where the labels come from the data itself is called **self-supervised learning**.
+
+![Supervised learning: a person reads an email and labels it spam. Self-supervised learning: the sentence The cat sat on the mat hides its last word, giving input The cat sat on the and label mat with no person needed](/teaching/ai-agentic/images/train-supervised-vs-self.svg)
+
+> **Analogy: the cricket coach and the match video.** A batter can learn from a coach who watches every shot and says "good" or "bad". Or the batter can watch old match videos, pause before each ball, predict the shot, then play the video to check.
+> - **Coach's verdict on each shot** → **a human-written label** (supervised)
+> - **Paused video** → **the input**
+> - **The next few seconds of video** → **a label taken from the data** (self-supervised)
+>
+> *Where it breaks:* watching videos gives knowledge, not good habits. The batter still needs a coach for that. LLMs are the same: pre-training gives knowledge, and fine-tuning teaches behaviour.
+
+> **Real-life example: singing the next line.** A friend who knows the song can tell you if you sang the next line right (supervised). Or you can pause the recording, sing the next line, then play it to check (self-supervised). The song is its own answer key.
+> - **Friend's correction** → **human label**
+> - **The recording itself** → **raw text that labels itself**
+
+Worked example, with the numbers:
+
+- **Supervised (spam filter).** To get 10,000 labelled emails, a person reads each one and marks it "spam" or "not spam". At about 5 seconds per email, that is 50,000 seconds, about **14 hours** of human work.
+- **Self-supervised (GPT).** The sentence "The cat sat on the mat" gives **5** labelled examples (the shift picture above) in zero seconds of human work. GPT-3 was trained on about **300 billion tokens**, so about 300 billion examples, all labelled for free.
+
+> **To feel the scale:** labelling 300 billion examples by hand at 5 seconds each would take one person about **47,000 years** (300 billion × 5 s = 1.5 trillion seconds). Self-supervised learning is the reason LLMs can learn from the whole internet.
+
+| | Supervised | Self-supervised |
+|---|---|---|
+| Is there a right answer per example? | Yes | Yes |
+| Who writes it? | A person | Nobody: it is cut out of the data |
+| Cost of labels | High: people, time, money | Free |
+| How much data it can use | Thousands to millions of examples | Billions to trillions of tokens |
+| Where GPT uses it | Stage 2: fine-tuning (SFT) | Stage 1: pre-training |
+
+The three training stages in this lecture use three different kinds of learning from Lecture 2:
+
+| Stage | Kind of learning | Where the "right answer" comes from |
+|---|---|---|
+| 1. Pre-training | **Self-supervised** | The next word in real text |
+| 2. Supervised fine-tuning (SFT) | **Supervised** | Answers written by people |
+| 3. RLHF | **Reinforcement** | A reward score learned from people's rankings |
+
+> **Common mistake:** calling self-supervised learning "unsupervised" because no human labels are involved. Unsupervised learning has **no right answer at all**; it only finds groups. Self-supervised learning has an **exact right answer** for every example. It trains like supervised learning; only the labels are made automatically.
+
+### Two ways to play the guessing game
+
+GPT's game, "guess the next word, left to right", is called **autoregressive** language modelling. *Auto* means "self" and *regressive* means "using earlier values": each new word is predicted from the words the model has already seen.
+
+There is a second popular game, called **masked** language modelling. It is also self-supervised. It hides a few words in the **middle** of a sentence and asks the model to fill them in, using the words on **both sides** of each gap.
+
+| | Autoregressive (GPT) | Masked (BERT) |
+|---|---|---|
+| The question | "The cat sat on the ___" | "The cat ___ on the mat" |
+| The model can see | Only the words to the left | Words on both sides of the gap |
+| Answers per sentence | One at every position | Only at the hidden words (about 15%) |
+| Good at | **Writing** new text | **Understanding** text that already exists |
+
+> **Real-life example:** a newspaper fill-in-the-blank puzzle is the masked game: you read the whole line around the gap before you answer. Dictation is the autoregressive game: you write each word as it comes, without knowing what the next word will be.
+
+This course follows GPT, so the rest of this lecture is about the **autoregressive** game. Lecture 11 compares the two games side by side and explains why chat models use the autoregressive one.
 
 ---
 
@@ -322,6 +381,8 @@ Writing perfect answers is slow, but **comparing** answers is easy. Like a manag
 - Training starts from **random numbers** and turns them into a capable model.
 - Data is **collected, heavily cleaned** and **tokenized** with a learned BPE tokenizer.
 - Pre-training plays one game: **predict the next token at every position**. The target is the input shifted by one, so no human labels are needed.
+- Learning where **the data makes its own labels** is **self-supervised**. Supervised learning needs a person to write each label; that is what SFT uses. RLHF is reinforcement learning.
+- This is the **autoregressive** game (left to right). BERT-style models play the **masked** game instead: fill hidden words using both sides (Lecture 11).
 - Each step: **forward pass → cross-entropy loss → backpropagation → update (gradient descent with Adam)**.
 - **Loss = −ln(probability of the correct token)**: confident and right is near 0, confident and wrong is large.
 - The **learning rate** controls step size: too small is slow, too big is unstable.
