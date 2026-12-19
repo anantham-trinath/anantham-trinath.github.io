@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 600" width="860" height="600" role="img" aria-label="The tiny GPT generating new delhi character by character with real probabilities, and its spread-out guess after the capital of">
+<title>The tiny GPT generating new delhi character by character with real probabilities, and its spread-out guess after the capital of</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+  </marker>
+  <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#10b981"/>
+  </marker>
+</defs>
+<rect width="860" height="600" rx="18" fill="#0f172a"/>
+<text x="430" y="42" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" fill="#f1f5f9" font-weight="700" text-anchor="middle" >Greedy generation, one character at a time (real numbers)</text>
+<text x="430" y="66" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="400" text-anchor="middle" >Prompt: “the capital of india is”. Each step: run the model, take the last row, pick the top character.</text>
+<text x="63.0" y="102" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" fill="#64748b" font-weight="500" text-anchor="middle" >step 1</text>
+<rect x="30" y="110" width="66" height="70" rx="10" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<text x="63.0" y="152" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="26" fill="#ffffff" font-weight="700" text-anchor="middle" >␣</text>
+<text x="63.0" y="200" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#d1fae5" font-weight="600" text-anchor="middle" >99.99%</text>
+<text x="63.0" y="222" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#94a3b8" font-weight="400" text-anchor="middle" >next: .</text>
+<text x="63.0" y="238" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#64748b" font-weight="400" text-anchor="middle" >0.01%</text>
+<text x="135.0" y="102" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" fill="#64748b" font-weight="500" text-anchor="middle" >step 2</text>
+<rect x="102" y="110" width="66" height="70" rx="10" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<text x="135.0" y="152" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="26" fill="#ffffff" font-weight="700" text-anchor="middle" >n</text>
+<text x="135.0" y="200" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#d1fae5" font-weight="600" text-anchor="middle" >99.93%</text>
+<text x="135.0" y="222" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#94a3b8" font-weight="400" text-anchor="middle" >next: r</text>
+<text x="135.0" y="238" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#64748b" font-weight="400" text-anchor="middle" >0.04%</text>
+<text x="207.0" y="102" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" fill="#64748b" font-weight="500" text-anchor="middle" >step 3</text>
+<rect x="174" y="110" width="66" height="70" rx="10" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<text x="207.0" y="152" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="26" fill="#ffffff" font-weight="700" text-anchor="middle" >e</text>
+<text x="207.0" y="200" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#d1fae5" font-weight="600" text-anchor="middle" >99.87%</text>
+<text x="207.0" y="222" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#94a3b8" font-weight="400" text-anchor="middle" >next: f</text>
+<text x="207.0" y="238" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#64748b" font-weight="400" text-anchor="middle" >0.04%</text>
+<text x="279.0" y="102" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" fill="#64748b" font-weight="500" text-anchor="middle" >step 4</text>
+<rect x="246" y="110" width="66" height="70" rx="10" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<text x="279.0" y="152" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="26" fill="#ffffff" font-weight="700" text-anchor="middle" >w</text>
+<text x="279.0" y="200" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#d1fae5" font-weight="600" text-anchor="middle" >99.74%</text>
+<text x="279.0" y="222" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#94a3b8" font-weight="400" text-anchor="middle" >next: j</text>
+<text x="279.0" y="238" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#64748b" font-weight="400" text-anchor="middle" >0.13%</text>
+<text x="351.0" y="102" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" fill="#64748b" font-weight="500" text-anchor="middle" >step 5</text>
+<rect x="318" y="110" width="66" height="70" rx="10" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<text x="351.0" y="152" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="26" fill="#ffffff" font-weight="700" text-anchor="middle" >␣</text>
+<text x="351.0" y="200" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#d1fae5" font-weight="600" text-anchor="middle" >99.98%</text>
+<text x="351.0" y="222" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#94a3b8" font-weight="400" text-anchor="middle" >next: p</text>
+<text x="351.0" y="238" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#64748b" font-weight="400" text-anchor="middle" >0.01%</text>
+<text x="423.0" y="102" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" fill="#64748b" font-weight="500" text-anchor="middle" >step 6</text>
+<rect x="390" y="110" width="66" height="70" rx="10" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<text x="423.0" y="152" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="26" fill="#ffffff" font-weight="700" text-anchor="middle" >d</text>
+<text x="423.0" y="200" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#d1fae5" font-weight="600" text-anchor="middle" >99.96%</text>
+<text x="423.0" y="222" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#94a3b8" font-weight="400" text-anchor="middle" >next: c</text>
+<text x="423.0" y="238" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#64748b" font-weight="400" text-anchor="middle" >0.02%</text>
+<text x="495.0" y="102" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" fill="#64748b" font-weight="500" text-anchor="middle" >step 7</text>
+<rect x="462" y="110" width="66" height="70" rx="10" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<text x="495.0" y="152" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="26" fill="#ffffff" font-weight="700" text-anchor="middle" >e</text>
+<text x="495.0" y="200" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#d1fae5" font-weight="600" text-anchor="middle" >99.76%</text>
+<text x="495.0" y="222" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#94a3b8" font-weight="400" text-anchor="middle" >next: .</text>
+<text x="495.0" y="238" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#64748b" font-weight="400" text-anchor="middle" >0.11%</text>
+<text x="567.0" y="102" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" fill="#64748b" font-weight="500" text-anchor="middle" >step 8</text>
+<rect x="534" y="110" width="66" height="70" rx="10" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<text x="567.0" y="152" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="26" fill="#ffffff" font-weight="700" text-anchor="middle" >l</text>
+<text x="567.0" y="200" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#d1fae5" font-weight="600" text-anchor="middle" >99.86%</text>
+<text x="567.0" y="222" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#94a3b8" font-weight="400" text-anchor="middle" >next: w</text>
+<text x="567.0" y="238" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#64748b" font-weight="400" text-anchor="middle" >0.09%</text>
+<text x="639.0" y="102" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" fill="#64748b" font-weight="500" text-anchor="middle" >step 9</text>
+<rect x="606" y="110" width="66" height="70" rx="10" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<text x="639.0" y="152" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="26" fill="#ffffff" font-weight="700" text-anchor="middle" >h</text>
+<text x="639.0" y="200" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#d1fae5" font-weight="600" text-anchor="middle" >99.98%</text>
+<text x="639.0" y="222" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#94a3b8" font-weight="400" text-anchor="middle" >next: y</text>
+<text x="639.0" y="238" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#64748b" font-weight="400" text-anchor="middle" >0.01%</text>
+<text x="711.0" y="102" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" fill="#64748b" font-weight="500" text-anchor="middle" >step 10</text>
+<rect x="678" y="110" width="66" height="70" rx="10" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<text x="711.0" y="152" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="26" fill="#ffffff" font-weight="700" text-anchor="middle" >i</text>
+<text x="711.0" y="200" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#d1fae5" font-weight="600" text-anchor="middle" >99.98%</text>
+<text x="711.0" y="222" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#94a3b8" font-weight="400" text-anchor="middle" >next: p</text>
+<text x="711.0" y="238" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#64748b" font-weight="400" text-anchor="middle" >0.01%</text>
+<text x="783.0" y="102" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" fill="#64748b" font-weight="500" text-anchor="middle" >step 11</text>
+<rect x="750" y="110" width="66" height="70" rx="10" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<text x="783.0" y="152" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="26" fill="#ffffff" font-weight="700" text-anchor="middle" >.</text>
+<text x="783.0" y="200" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#d1fae5" font-weight="600" text-anchor="middle" >99.93%</text>
+<text x="783.0" y="222" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#94a3b8" font-weight="400" text-anchor="middle" >next: ␣</text>
+<text x="783.0" y="238" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#64748b" font-weight="400" text-anchor="middle" >0.02%</text>
+<text x="30" y="272" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >␣ = space.  Green = picked character and its probability.  Grey = the runner-up.</text>
+<rect x="30" y="288" width="800" height="48" rx="10" fill="#020617" stroke="#334155" stroke-width="1.5" />
+<text x="50" y="318" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" fill="#f1f5f9" font-weight="500" text-anchor="start" >the capital of india is<tspan fill="#10b981" font-weight="700"> new delhi.</tspan></text>
+<rect x="30" y="356" width="800" height="220" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="50" y="382" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">WHERE THE MODEL IS UNSURE: NEXT CHARACTER AFTER “the capital of ”</text>
+<text x="70" y="411" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="middle" >i</text>
+<rect x="86" y="398" width="282" height="16" rx="4" fill="#10b981"/>
+<text x="375.6" y="411" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="600" text-anchor="start" >35.2%</text>
+<text x="431.6" y="411" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="start" >india, italy</text>
+<text x="70" y="433" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="middle" >e</text>
+<rect x="86" y="420" width="128" height="16" rx="4" fill="#3b82f6"/>
+<text x="222.0" y="433" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="600" text-anchor="start" >16.0%</text>
+<text x="278.0" y="433" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="start" >egypt</text>
+<text x="70" y="455" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="middle" >k</text>
+<rect x="86" y="442" width="109" height="16" rx="4" fill="#3b82f6"/>
+<text x="202.8" y="455" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="600" text-anchor="start" >13.6%</text>
+<text x="258.8" y="455" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="start" >kenya</text>
+<text x="70" y="477" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="middle" >s</text>
+<rect x="86" y="464" width="104" height="16" rx="4" fill="#3b82f6"/>
+<text x="198.0" y="477" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="600" text-anchor="start" >13.0%</text>
+<text x="254.0" y="477" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="start" >spain</text>
+<text x="70" y="499" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="middle" >j</text>
+<rect x="86" y="486" width="92" height="16" rx="4" fill="#3b82f6"/>
+<text x="186.0" y="499" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="600" text-anchor="start" >11.5%</text>
+<text x="242.0" y="499" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="start" >japan</text>
+<text x="70" y="521" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="middle" >f</text>
+<rect x="86" y="508" width="82" height="16" rx="4" fill="#3b82f6"/>
+<text x="175.6" y="521" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="600" text-anchor="start" >10.2%</text>
+<text x="231.6" y="521" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="start" >france</text>
+<text x="70" y="543" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="middle" >c</text>
+<rect x="86" y="530" width="4" height="16" rx="4" fill="#3b82f6"/>
+<text x="98.0" y="543" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="600" text-anchor="start" >0.5%</text>
+<text x="154.0" y="543" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="start" >china</text>
+<text x="565" y="420" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >Here 8 different countries can follow,</text>
+<text x="565" y="439" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >so the probability is spread out.</text>
+<text x="565" y="458" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >This is the uncertainty that keeps</text>
+<text x="565" y="477" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >the training loss above zero.</text>
+<text x="565" y="496" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >(The model under-rates “china”: tiny</text>
+<text x="565" y="515" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >models are not perfectly calibrated.)</text>
+</svg>

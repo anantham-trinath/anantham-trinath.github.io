@@ -2,6 +2,7 @@ import { Fragment, useEffect, type ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { ArrowLeft, ChevronRight } from "lucide-react";
 import ThemeToggle from "@/components/ThemeToggle";
+import InstructorMenu from "@/components/teaching/InstructorMenu";
 import { TEACHING_BASE } from "@/lib/teaching";
 
 export interface Crumb {
@@ -55,6 +56,7 @@ const TeachingShell = ({ title, crumbs = [], children }: TeachingShellProps) => 
               <ArrowLeft className="h-3.5 w-3.5" /> Portfolio
             </a>
             <ThemeToggle />
+            <InstructorMenu />
           </div>
         </div>
       </header>

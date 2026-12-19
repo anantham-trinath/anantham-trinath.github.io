@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 900" width="860" height="900" role="img" aria-label="The eight steps of one attention head: input, make Q K V, scores, scale, mask, softmax, weighted sum, output, with the table shape at each step">
+<title>The eight steps of one attention head: input, make Q K V, scores, scale, mask, softmax, weighted sum, output, with the table shape at each step</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+  </marker>
+  <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#10b981"/>
+  </marker>
+</defs>
+<rect width="860" height="900" rx="18" fill="#0f172a"/>
+<text x="430" y="42" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" fill="#f1f5f9" font-weight="700" text-anchor="middle" >One attention head, start to finish</text>
+<text x="430" y="68" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#fed7aa" font-weight="600" text-anchor="middle" >Attention(Q, K, V) = softmax( mask( Q·K<tspan baseline-shift="super" font-size="9">T</tspan> / √d ) ) · V</text>
+<rect x="40" y="96" width="780" height="76" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<circle cx="74" cy="134" r="16" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+<text x="74" y="139" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="middle" >1</text>
+<text x="104" y="128" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#f1f5f9" font-weight="700" text-anchor="start" >Input table X</text>
+<text x="104" y="150" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >one row per token (from the previous layer)</text>
+<rect x="560" y="110" width="11" height="10" rx="2" fill="#334155" fill-opacity="0.7"/>
+<rect x="573" y="110" width="11" height="10" rx="2" fill="#334155" fill-opacity="0.7"/>
+<rect x="586" y="110" width="11" height="10" rx="2" fill="#334155" fill-opacity="0.7"/>
+<rect x="560" y="122" width="11" height="10" rx="2" fill="#334155" fill-opacity="0.7"/>
+<rect x="573" y="122" width="11" height="10" rx="2" fill="#334155" fill-opacity="0.7"/>
+<rect x="586" y="122" width="11" height="10" rx="2" fill="#334155" fill-opacity="0.7"/>
+<rect x="560" y="134" width="11" height="10" rx="2" fill="#334155" fill-opacity="0.7"/>
+<rect x="573" y="134" width="11" height="10" rx="2" fill="#334155" fill-opacity="0.7"/>
+<rect x="586" y="134" width="11" height="10" rx="2" fill="#334155" fill-opacity="0.7"/>
+<rect x="560" y="146" width="11" height="10" rx="2" fill="#334155" fill-opacity="0.7"/>
+<rect x="573" y="146" width="11" height="10" rx="2" fill="#334155" fill-opacity="0.7"/>
+<rect x="586" y="146" width="11" height="10" rx="2" fill="#334155" fill-opacity="0.7"/>
+<text x="800" y="139" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="600" text-anchor="end" >4 × 3</text>
+<line x1="430" y1="172" x2="430" y2="192" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="40" y="192" width="780" height="76" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<circle cx="74" cy="230" r="16" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+<text x="74" y="235" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="middle" >2</text>
+<text x="104" y="224" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#f1f5f9" font-weight="700" text-anchor="start" >Make Q, K, V</text>
+<text x="104" y="246" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >X × Wq,  X × Wk,  X × Wv  (learned matrices)</text>
+<rect x="560" y="206" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="573" y="206" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="560" y="218" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="573" y="218" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="560" y="230" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="573" y="230" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="560" y="242" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="573" y="242" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="594" y="206" width="11" height="10" rx="2" fill="#8b5cf6" fill-opacity="0.7"/>
+<rect x="607" y="206" width="11" height="10" rx="2" fill="#8b5cf6" fill-opacity="0.7"/>
+<rect x="594" y="218" width="11" height="10" rx="2" fill="#8b5cf6" fill-opacity="0.7"/>
+<rect x="607" y="218" width="11" height="10" rx="2" fill="#8b5cf6" fill-opacity="0.7"/>
+<rect x="594" y="230" width="11" height="10" rx="2" fill="#8b5cf6" fill-opacity="0.7"/>
+<rect x="607" y="230" width="11" height="10" rx="2" fill="#8b5cf6" fill-opacity="0.7"/>
+<rect x="594" y="242" width="11" height="10" rx="2" fill="#8b5cf6" fill-opacity="0.7"/>
+<rect x="607" y="242" width="11" height="10" rx="2" fill="#8b5cf6" fill-opacity="0.7"/>
+<rect x="628" y="206" width="11" height="10" rx="2" fill="#10b981" fill-opacity="0.7"/>
+<rect x="641" y="206" width="11" height="10" rx="2" fill="#10b981" fill-opacity="0.7"/>
+<rect x="628" y="218" width="11" height="10" rx="2" fill="#10b981" fill-opacity="0.7"/>
+<rect x="641" y="218" width="11" height="10" rx="2" fill="#10b981" fill-opacity="0.7"/>
+<rect x="628" y="230" width="11" height="10" rx="2" fill="#10b981" fill-opacity="0.7"/>
+<rect x="641" y="230" width="11" height="10" rx="2" fill="#10b981" fill-opacity="0.7"/>
+<rect x="628" y="242" width="11" height="10" rx="2" fill="#10b981" fill-opacity="0.7"/>
+<rect x="641" y="242" width="11" height="10" rx="2" fill="#10b981" fill-opacity="0.7"/>
+<text x="800" y="235" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="600" text-anchor="end" >3 tables, 4 × 2</text>
+<line x1="430" y1="268" x2="430" y2="288" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="40" y="288" width="780" height="76" rx="12" fill="rgba(249,115,22,0.18)" stroke="#f97316" stroke-width="1.5" />
+<circle cx="74" cy="326" r="16" fill="#0f172a" stroke="#f97316" stroke-width="1.5"/>
+<text x="74" y="331" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#fed7aa" font-weight="700" text-anchor="middle" >3</text>
+<text x="104" y="320" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#fed7aa" font-weight="700" text-anchor="start" >Scores</text>
+<text x="104" y="342" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >every query · every key (dot product)</text>
+<rect x="560" y="302" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="573" y="302" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="586" y="302" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="599" y="302" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="560" y="314" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="573" y="314" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="586" y="314" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="599" y="314" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="560" y="326" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="573" y="326" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="586" y="326" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="599" y="326" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="560" y="338" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="573" y="338" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="586" y="338" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="599" y="338" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<text x="800" y="331" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="600" text-anchor="end" >4 × 4</text>
+<line x1="430" y1="364" x2="430" y2="384" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="40" y="384" width="780" height="76" rx="12" fill="rgba(249,115,22,0.18)" stroke="#f97316" stroke-width="1.5" />
+<circle cx="74" cy="422" r="16" fill="#0f172a" stroke="#f97316" stroke-width="1.5"/>
+<text x="74" y="427" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#fed7aa" font-weight="700" text-anchor="middle" >4</text>
+<text x="104" y="416" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#fed7aa" font-weight="700" text-anchor="start" >Scale</text>
+<text x="104" y="438" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >divide by √d so scores don’t get too big</text>
+<rect x="560" y="398" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="573" y="398" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="586" y="398" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="599" y="398" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="560" y="410" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="573" y="410" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="586" y="410" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="599" y="410" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="560" y="422" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="573" y="422" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="586" y="422" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="599" y="422" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="560" y="434" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="573" y="434" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="586" y="434" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="599" y="434" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<text x="800" y="427" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="600" text-anchor="end" >4 × 4</text>
+<line x1="430" y1="460" x2="430" y2="480" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="40" y="480" width="780" height="76" rx="12" fill="rgba(249,115,22,0.18)" stroke="#f97316" stroke-width="1.5" />
+<circle cx="74" cy="518" r="16" fill="#0f172a" stroke="#f97316" stroke-width="1.5"/>
+<text x="74" y="523" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#fed7aa" font-weight="700" text-anchor="middle" >5</text>
+<text x="104" y="512" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#fed7aa" font-weight="700" text-anchor="start" >Mask</text>
+<text x="104" y="534" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >hide future words (set their score to −∞)</text>
+<rect x="560" y="494" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="573" y="494" width="11" height="10" rx="2" fill="#1f2937" fill-opacity="1"/>
+<rect x="586" y="494" width="11" height="10" rx="2" fill="#1f2937" fill-opacity="1"/>
+<rect x="599" y="494" width="11" height="10" rx="2" fill="#1f2937" fill-opacity="1"/>
+<rect x="560" y="506" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="573" y="506" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="586" y="506" width="11" height="10" rx="2" fill="#1f2937" fill-opacity="1"/>
+<rect x="599" y="506" width="11" height="10" rx="2" fill="#1f2937" fill-opacity="1"/>
+<rect x="560" y="518" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="573" y="518" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="586" y="518" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="599" y="518" width="11" height="10" rx="2" fill="#1f2937" fill-opacity="1"/>
+<rect x="560" y="530" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="573" y="530" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="586" y="530" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<rect x="599" y="530" width="11" height="10" rx="2" fill="#f97316" fill-opacity="0.7"/>
+<text x="800" y="523" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="600" text-anchor="end" >4 × 4</text>
+<line x1="430" y1="556" x2="430" y2="576" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="40" y="576" width="780" height="76" rx="12" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<circle cx="74" cy="614" r="16" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
+<text x="74" y="619" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#d1fae5" font-weight="700" text-anchor="middle" >6</text>
+<text x="104" y="608" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#d1fae5" font-weight="700" text-anchor="start" >Softmax</text>
+<text x="104" y="630" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >each row → percentages adding up to 100%</text>
+<rect x="560" y="590" width="11" height="10" rx="2" fill="#10b981" fill-opacity="0.7"/>
+<rect x="573" y="590" width="11" height="10" rx="2" fill="#1f2937" fill-opacity="1"/>
+<rect x="586" y="590" width="11" height="10" rx="2" fill="#1f2937" fill-opacity="1"/>
+<rect x="599" y="590" width="11" height="10" rx="2" fill="#1f2937" fill-opacity="1"/>
+<rect x="560" y="602" width="11" height="10" rx="2" fill="#10b981" fill-opacity="0.7"/>
+<rect x="573" y="602" width="11" height="10" rx="2" fill="#10b981" fill-opacity="0.7"/>
+<rect x="586" y="602" width="11" height="10" rx="2" fill="#1f2937" fill-opacity="1"/>
+<rect x="599" y="602" width="11" height="10" rx="2" fill="#1f2937" fill-opacity="1"/>
+<rect x="560" y="614" width="11" height="10" rx="2" fill="#10b981" fill-opacity="0.7"/>
+<rect x="573" y="614" width="11" height="10" rx="2" fill="#10b981" fill-opacity="0.7"/>
+<rect x="586" y="614" width="11" height="10" rx="2" fill="#10b981" fill-opacity="0.7"/>
+<rect x="599" y="614" width="11" height="10" rx="2" fill="#1f2937" fill-opacity="1"/>
+<rect x="560" y="626" width="11" height="10" rx="2" fill="#10b981" fill-opacity="0.7"/>
+<rect x="573" y="626" width="11" height="10" rx="2" fill="#10b981" fill-opacity="0.7"/>
+<rect x="586" y="626" width="11" height="10" rx="2" fill="#10b981" fill-opacity="0.7"/>
+<rect x="599" y="626" width="11" height="10" rx="2" fill="#10b981" fill-opacity="0.7"/>
+<text x="800" y="619" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="600" text-anchor="end" >4 × 4</text>
+<line x1="430" y1="652" x2="430" y2="672" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="40" y="672" width="780" height="76" rx="12" fill="rgba(16,185,129,0.18)" stroke="#10b981" stroke-width="1.5" />
+<circle cx="74" cy="710" r="16" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
+<text x="74" y="715" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#d1fae5" font-weight="700" text-anchor="middle" >7</text>
+<text x="104" y="704" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#d1fae5" font-weight="700" text-anchor="start" >Weighted sum</text>
+<text x="104" y="726" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >weights × V: mix the value vectors</text>
+<rect x="560" y="686" width="11" height="10" rx="2" fill="#10b981" fill-opacity="0.7"/>
+<rect x="573" y="686" width="11" height="10" rx="2" fill="#10b981" fill-opacity="0.7"/>
+<rect x="560" y="698" width="11" height="10" rx="2" fill="#10b981" fill-opacity="0.7"/>
+<rect x="573" y="698" width="11" height="10" rx="2" fill="#10b981" fill-opacity="0.7"/>
+<rect x="560" y="710" width="11" height="10" rx="2" fill="#10b981" fill-opacity="0.7"/>
+<rect x="573" y="710" width="11" height="10" rx="2" fill="#10b981" fill-opacity="0.7"/>
+<rect x="560" y="722" width="11" height="10" rx="2" fill="#10b981" fill-opacity="0.7"/>
+<rect x="573" y="722" width="11" height="10" rx="2" fill="#10b981" fill-opacity="0.7"/>
+<text x="800" y="715" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="600" text-anchor="end" >4 × 2</text>
+<line x1="430" y1="748" x2="430" y2="768" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="40" y="768" width="780" height="76" rx="12" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<circle cx="74" cy="806" r="16" fill="#0f172a" stroke="#8b5cf6" stroke-width="1.5"/>
+<text x="74" y="811" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#ede9fe" font-weight="700" text-anchor="middle" >8</text>
+<text x="104" y="800" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#ede9fe" font-weight="700" text-anchor="start" >Output</text>
+<text x="104" y="822" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >one new, context-aware vector per token</text>
+<rect x="560" y="782" width="11" height="10" rx="2" fill="#8b5cf6" fill-opacity="0.7"/>
+<rect x="573" y="782" width="11" height="10" rx="2" fill="#8b5cf6" fill-opacity="0.7"/>
+<rect x="560" y="794" width="11" height="10" rx="2" fill="#8b5cf6" fill-opacity="0.7"/>
+<rect x="573" y="794" width="11" height="10" rx="2" fill="#8b5cf6" fill-opacity="0.7"/>
+<rect x="560" y="806" width="11" height="10" rx="2" fill="#8b5cf6" fill-opacity="0.7"/>
+<rect x="573" y="806" width="11" height="10" rx="2" fill="#8b5cf6" fill-opacity="0.7"/>
+<rect x="560" y="818" width="11" height="10" rx="2" fill="#8b5cf6" fill-opacity="0.7"/>
+<rect x="573" y="818" width="11" height="10" rx="2" fill="#8b5cf6" fill-opacity="0.7"/>
+<text x="800" y="811" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="600" text-anchor="end" >4 × 2</text>
+<text x="430" y="872" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#64748b" font-weight="400" text-anchor="middle" >Shapes use the 4-token example. The output has the same number of rows as the input, so layers can be stacked.</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 600" width="860" height="600" role="img" aria-label="Hub-and-spoke diagram: one foundation model pre-trained on broad data is adapted into a chat assistant, coding helper, summariser, translator, ticket sorter and medical and legal tools">
+<title>Hub-and-spoke diagram: one foundation model pre-trained on broad data is adapted into a chat assistant, coding helper, summariser, translator, ticket sorter and medical and legal tools</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+  </marker>
+  <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#10b981"/>
+  </marker>
+</defs>
+<rect width="860" height="600" rx="18" fill="#0f172a"/>
+<text x="430.0" y="42" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" fill="#f1f5f9" font-weight="700" text-anchor="middle" >A foundation model: train once, use for many jobs</text>
+<text x="430.0" y="66" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="400" text-anchor="middle" >Expensive pre-training happens once. Cheap adaptation (prompting or fine-tuning) happens many times.</text>
+<rect x="40" y="96" width="200" height="76" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="140" y="122" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="middle" >Huge, broad data</text>
+<text x="140" y="142" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#94a3b8" font-weight="400" text-anchor="middle" >web, books, code, images…</text>
+<text x="140" y="160" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#64748b" font-weight="400" text-anchor="middle" >(Lecture 4)</text>
+<path d="M240,134 H410 V270" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)"/>
+<text x="330" y="126" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="500" text-anchor="middle" >pre-training (weeks, very costly)</text>
+<circle cx="430" cy="330" r="78" fill="#2e1065" stroke="#8b5cf6" stroke-width="2"/>
+<text x="430" y="322" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="17" fill="#ede9fe" font-weight="800" text-anchor="middle" >Foundation</text>
+<text x="430" y="344" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="17" fill="#ede9fe" font-weight="800" text-anchor="middle" >model</text>
+<text x="430" y="366" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#c4b5fd" font-weight="400" text-anchor="middle" >general skills</text>
+<rect x="35.0" y="236" width="190" height="48" rx="10" fill="#0c2a4a" stroke="#3b82f6" stroke-width="1.5" />
+<line x1="350" y1="311" x2="229" y2="283" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<text x="130" y="256" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#dbeafe" font-weight="700" text-anchor="middle" >Chat assistant</text>
+<text x="130" y="274" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#93c5fd" font-weight="400" text-anchor="middle" >instruction tuning</text>
+<rect x="35.0" y="376" width="190" height="48" rx="10" fill="#0c2a4a" stroke="#3b82f6" stroke-width="1.5" />
+<line x1="350" y1="349" x2="229" y2="377" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<text x="130" y="396" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#dbeafe" font-weight="700" text-anchor="middle" >Coding helper</text>
+<text x="130" y="414" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#93c5fd" font-weight="400" text-anchor="middle" >fine-tuned on code</text>
+<rect x="635.0" y="196" width="190" height="48" rx="10" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<line x1="507" y1="302" x2="654" y2="248" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<text x="730" y="216" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#d1fae5" font-weight="700" text-anchor="middle" >Summarise reports</text>
+<text x="730" y="234" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#6ee7b7" font-weight="400" text-anchor="middle" >just a prompt</text>
+<rect x="635.0" y="306" width="190" height="48" rx="10" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<line x1="512" y1="330" x2="631" y2="330" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<text x="730" y="326" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#d1fae5" font-weight="700" text-anchor="middle" >Translate Hindi ↔ English</text>
+<text x="730" y="344" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#6ee7b7" font-weight="400" text-anchor="middle" >just a prompt</text>
+<rect x="635.0" y="416" width="190" height="48" rx="10" fill="#431407" stroke="#f97316" stroke-width="1.5" />
+<line x1="507" y1="358" x2="654" y2="412" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<text x="730" y="436" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#fed7aa" font-weight="700" text-anchor="middle" >Support-ticket sorter</text>
+<text x="730" y="454" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#fdba74" font-weight="400" text-anchor="middle" >small fine-tune</text>
+<rect x="205.0" y="496" width="190" height="48" rx="10" fill="#4a0d2e" stroke="#ec4899" stroke-width="1.5" />
+<line x1="384" y1="398" x2="319" y2="492" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<text x="300" y="516" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#fce7f3" font-weight="700" text-anchor="middle" >Medical Q and A</text>
+<text x="300" y="534" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#f9a8d4" font-weight="400" text-anchor="middle" >fine-tuned + checked</text>
+<rect x="465.0" y="496" width="190" height="48" rx="10" fill="#4a0d2e" stroke="#ec4899" stroke-width="1.5" />
+<line x1="476" y1="398" x2="541" y2="492" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<text x="560" y="516" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#fce7f3" font-weight="700" text-anchor="middle" >Legal document review</text>
+<text x="560" y="534" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#f9a8d4" font-weight="400" text-anchor="middle" >fine-tuned + checked</text>
+<text x="430" y="584" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#64748b" font-weight="400" text-anchor="middle" >Real-life example: one graduate (general degree) can become a doctor, lawyer or engineer with extra training.</text>
+</svg>

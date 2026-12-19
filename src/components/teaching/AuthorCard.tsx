@@ -1,18 +1,20 @@
-import { Github, Linkedin, Globe } from "lucide-react";
+import { Github, Linkedin, Globe, MapPin } from "lucide-react";
 import profile from "@/data/profile";
 import { cn } from "@/lib/utils";
 
 interface AuthorCardProps {
   compact?: boolean;
+  /** Also show the short bio and location under the name. */
+  showBio?: boolean;
   className?: string;
 }
 
-const AuthorCard = ({ compact = false, className }: AuthorCardProps) => {
+const AuthorCard = ({ compact = false, showBio = false, className }: AuthorCardProps) => {
   const { personal, socials, stats } = profile;
   const years = stats.find((s) => /years engineering/i.test(s.label));
 
   return (
-    <div className={cn("flex items-center gap-4", className)}>
+    <div className={cn("flex gap-4", showBio ? "items-start" : "items-center", className)}>
       <img
         src={personal.avatar}
         alt={personal.name}
@@ -27,6 +29,14 @@ const AuthorCard = ({ compact = false, className }: AuthorCardProps) => {
           {compact && years ? `${personal.title.split("·")[0].trim()} · ${years.value}${years.suffix} yrs` : personal.title}
         </p>
         {!compact && <p className="text-sm text-muted-foreground leading-snug">{personal.tagline}</p>}
+        {showBio && (
+          <>
+            <p className="mt-2 text-sm leading-relaxed text-foreground/90">{personal.shortBio}</p>
+            <p className="mt-1.5 inline-flex items-center gap-1 text-xs text-muted-foreground">
+              <MapPin className="h-3.5 w-3.5" /> {personal.location}
+            </p>
+          </>
+        )}
         <div className="mt-1.5 flex flex-wrap gap-3 text-xs">
           <a href={socials.github} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-primary hover:underline">
             <Github className="h-3.5 w-3.5" /> GitHub

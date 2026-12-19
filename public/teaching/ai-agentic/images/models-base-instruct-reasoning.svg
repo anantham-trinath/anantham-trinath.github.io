@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 540" width="860" height="540" role="img" aria-label="A base model continues the text with more questions, an instruct model answers 114 rupees directly, and a reasoning model writes its working before answering 114 rupees">
+<title>A base model continues the text with more questions, an instruct model answers 114 rupees directly, and a reasoning model writes its working before answering 114 rupees</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+  </marker>
+  <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#10b981"/>
+  </marker>
+</defs>
+<rect width="860" height="540" rx="18" fill="#0f172a"/>
+<text x="430.0" y="42" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" fill="#f1f5f9" font-weight="700" text-anchor="middle" >Same question, three kinds of model</text>
+<text x="430.0" y="66" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="400" text-anchor="middle" >Question: “A pen costs ₹12. How much do 7 pens and a ₹30 notebook cost?”</text>
+<rect x="30" y="90" width="250" height="400" rx="14" fill="#431407" stroke="#f97316" stroke-width="1.5" />
+<text x="48" y="116" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">BASE MODEL</text>
+<text x="48" y="136" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#fdba74" font-weight="400" text-anchor="start" >only pre-trained (Lecture 4)</text>
+<rect x="44" y="152" width="222" height="190" rx="10" fill="#0b1220" stroke="#334155" stroke-width="1.5" />
+<text x="58" y="180" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="500" text-anchor="start" >A pen costs ₹12. How much do</text>
+<text x="58" y="204" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="500" text-anchor="start" >8 pens cost? A pencil costs ₹5.</text>
+<text x="58" y="228" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="500" text-anchor="start" >How much do 3 pencils cost?</text>
+<text x="58" y="252" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="500" text-anchor="start" >A book costs…</text>
+<text x="48" y="372" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#fdba74" font-weight="500" text-anchor="start" >Continues the text. It looks</text>
+<text x="48" y="390" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#fdba74" font-weight="500" text-anchor="start" >like a worksheet, so it</text>
+<text x="48" y="408" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#fdba74" font-weight="500" text-anchor="start" >writes more questions.</text>
+<rect x="305" y="90" width="250" height="400" rx="14" fill="#0c2a4a" stroke="#3b82f6" stroke-width="1.5" />
+<text x="323" y="116" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">INSTRUCT / CHAT MODEL</text>
+<text x="323" y="136" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#93c5fd" font-weight="400" text-anchor="start" >+ instruction tuning + RLHF</text>
+<rect x="319" y="152" width="222" height="190" rx="10" fill="#0b1220" stroke="#334155" stroke-width="1.5" />
+<text x="333" y="180" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="500" text-anchor="start" >7 pens and a notebook cost ₹114.</text>
+<text x="323" y="372" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#93c5fd" font-weight="500" text-anchor="start" >Answers like an assistant.</text>
+<text x="323" y="390" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#93c5fd" font-weight="500" text-anchor="start" >Fast and cheap. Usually</text>
+<text x="323" y="408" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#93c5fd" font-weight="500" text-anchor="start" >right on easy maths.</text>
+<rect x="580" y="90" width="250" height="400" rx="14" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<text x="598" y="116" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">REASONING MODEL</text>
+<text x="598" y="136" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#6ee7b7" font-weight="400" text-anchor="start" >trained to think before answering</text>
+<rect x="594" y="152" width="222" height="190" rx="10" fill="#0b1220" stroke="#334155" stroke-width="1.5" />
+<text x="608" y="180" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#64748b" font-weight="500" text-anchor="start" >Thinking:</text>
+<text x="608" y="204" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#64748b" font-weight="500" text-anchor="start" >7 × ₹12 = ₹84</text>
+<text x="608" y="228" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#64748b" font-weight="500" text-anchor="start" >₹84 + ₹30 = ₹114</text>
+<text x="608" y="252" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="500" text-anchor="start" ></text>
+<text x="608" y="276" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="700" text-anchor="start" >Answer: ₹114.</text>
+<text x="598" y="372" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#6ee7b7" font-weight="500" text-anchor="start" >Writes its working first.</text>
+<text x="598" y="390" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#6ee7b7" font-weight="500" text-anchor="start" >Slower and costlier, but much</text>
+<text x="598" y="408" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#6ee7b7" font-weight="500" text-anchor="start" >better on hard, multi-step tasks.</text>
+<text x="155" y="450" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#fed7aa" font-weight="700" text-anchor="middle" >Not useful for chat</text>
+<text x="430" y="450" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#dbeafe" font-weight="700" text-anchor="middle" >Everyday chat and tasks</text>
+<text x="705" y="450" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#d1fae5" font-weight="700" text-anchor="middle" >Maths, code, planning</text>
+<text x="430" y="522" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#64748b" font-weight="400" text-anchor="middle" >Outputs are illustrative. 7 × 12 = 84, and 84 + 30 = 114.</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" width="860" height="560" role="img" aria-label="A neuron multiplies each input by a weight, adds a bias, and passes the total through sigmoid to decide whether to go to the cricket match">
+<title>A neuron multiplies each input by a weight, adds a bias, and passes the total through sigmoid to decide whether to go to the cricket match</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+  </marker>
+  <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#10b981"/>
+  </marker>
+</defs>
+<rect width="860" height="560" rx="18" fill="#0f172a"/>
+<text x="430" y="40" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" fill="#f1f5f9" font-weight="700" text-anchor="middle" >One artificial neuron: should I go to the cricket match?</text>
+<text x="430" y="64" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="400" text-anchor="middle" >Sunny day, friend is coming, ticket costs Rs 500</text>
+<text x="40" y="104" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">INPUTS</text>
+<text x="230" y="104" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">WEIGHTS (importance)</text>
+<rect x="40" y="120" width="160" height="56" rx="10" fill="#0c2a4a" stroke="#3b82f6" stroke-width="1.5" />
+<text x="56" y="144" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#dbeafe" font-weight="600" text-anchor="start" >Raining?</text>
+<text x="56" y="164" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="400" text-anchor="start" >x = 0  (no)</text>
+<path d="M200,148 H450 L514,218" fill="none" stroke="#f97316" stroke-width="2.5"/>
+<rect x="236" y="135" width="62" height="26" rx="13" fill="#111827" stroke="#f97316" stroke-width="1.5" />
+<text x="267" y="153" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="600" text-anchor="middle" >w −3.0</text>
+<text x="312" y="140" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >0 × −3.0 = 0.0</text>
+<rect x="40" y="198" width="160" height="56" rx="10" fill="#0c2a4a" stroke="#3b82f6" stroke-width="1.5" />
+<text x="56" y="222" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#dbeafe" font-weight="600" text-anchor="start" >Friend coming?</text>
+<text x="56" y="242" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="400" text-anchor="start" >x = 1  (yes)</text>
+<path d="M200,226 H450 L514,226" fill="none" stroke="#10b981" stroke-width="2.5"/>
+<rect x="236" y="213" width="62" height="26" rx="13" fill="#111827" stroke="#10b981" stroke-width="1.5" />
+<text x="267" y="231" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="600" text-anchor="middle" >w +2.0</text>
+<text x="312" y="218" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >1 × +2.0 = +2.0</text>
+<rect x="40" y="276" width="160" height="56" rx="10" fill="#0c2a4a" stroke="#3b82f6" stroke-width="1.5" />
+<text x="56" y="300" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#dbeafe" font-weight="600" text-anchor="start" >Ticket price</text>
+<text x="56" y="320" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="400" text-anchor="start" >x = 5  (Rs 500)</text>
+<path d="M200,304 H450 L514,234" fill="none" stroke="#f97316" stroke-width="2.5"/>
+<rect x="236" y="291" width="62" height="26" rx="13" fill="#111827" stroke="#f97316" stroke-width="1.5" />
+<text x="267" y="309" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="600" text-anchor="middle" >w −0.5</text>
+<text x="312" y="296" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >5 × −0.5 = −2.5</text>
+<rect x="40" y="360" width="160" height="56" rx="10" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="56" y="384" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#ede9fe" font-weight="600" text-anchor="start" >Bias = +1.5</text>
+<text x="56" y="404" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="400" text-anchor="start" >“I love cricket”</text>
+<path d="M200,388 H450 L520,252" fill="none" stroke="#8b5cf6" stroke-width="2.5"/>
+<circle cx="560" cy="230" r="46" fill="#111827" stroke="#f1f5f9" stroke-width="2"/>
+<text x="560" y="224" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="26" fill="#f1f5f9" font-weight="700" text-anchor="middle" >Σ</text>
+<text x="560" y="250" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="middle" >z = +1.0</text>
+<line x1="606" y1="230" x2="642" y2="230" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="646" y="196" width="120" height="68" rx="12" fill="#083344" stroke="#06b6d4" stroke-width="1.5" />
+<text x="706" y="222" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#cffafe" font-weight="700" text-anchor="middle" >sigmoid</text>
+<text x="706" y="246" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" fill="#f1f5f9" font-weight="700" text-anchor="middle" >0.731</text>
+<line x1="706" y1="264" x2="706" y2="310" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="656" y="314" width="100" height="40" rx="20" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<text x="706" y="340" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#d1fae5" font-weight="800" text-anchor="middle" >GO</text>
+<rect x="40" y="440" width="780" height="100" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="60" y="466" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="start" >z = 0.0 + 2.0 − 2.5 + 1.5 = +1.0   →   sigmoid(1.0) = 0.731   →   above 0.5, so GO</text>
+<text x="60" y="492" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >Now it rains (raining = 1):  z = −3.0 + 2.0 − 2.5 + 1.5 = −2.0  →  sigmoid = 0.119  →  stay home</text>
+<text x="60" y="518" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#94a3b8" font-weight="400" text-anchor="start" >Green line = pushes towards “go”. Orange = pushes against. Bigger weight = matters more.</text>
+</svg>

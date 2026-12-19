@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 620" width="860" height="620" role="img" aria-label="GPT generating New, then Delhi, then a full stop, by adding each picked token to the input and running again">
+<title>GPT generating New, then Delhi, then a full stop, by adding each picked token to the input and running again</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+  </marker>
+  <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#10b981"/>
+  </marker>
+</defs>
+<rect width="860" height="620" rx="18" fill="#0f172a"/>
+<text x="430" y="42" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" fill="#f1f5f9" font-weight="700" text-anchor="middle" >How GPT writes an answer, one token at a time</text>
+<text x="430" y="66" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="400" text-anchor="middle" >Question: “What is the capital of India?”  →  GPT continues: “The capital of India is …”</text>
+<text x="30" y="102" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">ROUND 1</text>
+<rect x="30" y="112" width="280" height="76" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="46" y="134" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >Input so far</text>
+<text x="46" y="162" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#f1f5f9" font-weight="500" text-anchor="start" >The capital of India is</text>
+<line x1="310" y1="150" x2="336" y2="150" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="338" y="112" width="96" height="76" rx="12" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="386" y="146" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" fill="#ede9fe" font-weight="800" text-anchor="middle" >GPT</text>
+<text x="386" y="166" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#c4b5fd" font-weight="400" text-anchor="middle" >all layers</text>
+<line x1="434" y1="150" x2="460" y2="150" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<text x="522" y="126" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="end" >New</text>
+<rect x="530" y="114" width="129" height="14" rx="3" fill="#10b981"/>
+<text x="664.8" y="126" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94a3b8" font-weight="500" text-anchor="start" >92%</text>
+<text x="522" y="144" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="end" >Delhi</text>
+<rect x="530" y="132" width="6" height="14" rx="3" fill="#475569"/>
+<text x="541.6" y="144" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94a3b8" font-weight="500" text-anchor="start" >4%</text>
+<text x="522" y="162" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="end" >the</text>
+<rect x="530" y="150" width="3" height="14" rx="3" fill="#475569"/>
+<text x="539" y="162" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94a3b8" font-weight="500" text-anchor="start" >2%</text>
+<text x="522" y="180" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="end" >a</text>
+<rect x="530" y="168" width="3" height="14" rx="3" fill="#475569"/>
+<text x="539" y="180" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94a3b8" font-weight="500" text-anchor="start" >1%</text>
+<line x1="700" y1="150" x2="726" y2="150" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="728" y="128" width="102" height="44" rx="22" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<text x="779" y="156" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#d1fae5" font-weight="700" text-anchor="middle" >“New”</text>
+<path d="M779,172 V208 H170 V250" fill="none" stroke="#10b981" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrg)"/>
+<text x="476" y="202" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#10b981" font-weight="500" text-anchor="middle" >add the picked token to the input, run again</text>
+<text x="30" y="242" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">ROUND 2</text>
+<rect x="30" y="252" width="280" height="76" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="46" y="274" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >Input so far</text>
+<text x="46" y="302" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#f1f5f9" font-weight="500" text-anchor="start" >The capital of India is <tspan fill="#10b981" font-weight="700">New</tspan></text>
+<line x1="310" y1="290" x2="336" y2="290" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="338" y="252" width="96" height="76" rx="12" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="386" y="286" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" fill="#ede9fe" font-weight="800" text-anchor="middle" >GPT</text>
+<text x="386" y="306" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#c4b5fd" font-weight="400" text-anchor="middle" >all layers</text>
+<line x1="434" y1="290" x2="460" y2="290" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<text x="522" y="266" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="end" >Delhi</text>
+<rect x="530" y="254" width="136" height="14" rx="3" fill="#10b981"/>
+<text x="671.8" y="266" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94a3b8" font-weight="500" text-anchor="start" >97%</text>
+<text x="522" y="284" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="end" >York</text>
+<rect x="530" y="272" width="3" height="14" rx="3" fill="#475569"/>
+<text x="539" y="284" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94a3b8" font-weight="500" text-anchor="start" >1%</text>
+<text x="522" y="302" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="end" >Zealand</text>
+<rect x="530" y="290" width="3" height="14" rx="3" fill="#475569"/>
+<text x="539" y="302" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94a3b8" font-weight="500" text-anchor="start" >1%</text>
+<text x="522" y="320" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="end" >city</text>
+<rect x="530" y="308" width="3" height="14" rx="3" fill="#475569"/>
+<text x="539" y="320" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94a3b8" font-weight="500" text-anchor="start" >1%</text>
+<line x1="700" y1="290" x2="726" y2="290" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="728" y="268" width="102" height="44" rx="22" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<text x="779" y="296" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#d1fae5" font-weight="700" text-anchor="middle" >“Delhi”</text>
+<path d="M779,312 V348 H170 V390" fill="none" stroke="#10b981" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrg)"/>
+<text x="476" y="342" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#10b981" font-weight="500" text-anchor="middle" >add the picked token to the input, run again</text>
+<text x="30" y="382" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">ROUND 3</text>
+<rect x="30" y="392" width="280" height="76" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="46" y="414" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >Input so far</text>
+<text x="46" y="442" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#f1f5f9" font-weight="500" text-anchor="start" >The capital of India is New <tspan fill="#10b981" font-weight="700">Delhi</tspan></text>
+<line x1="310" y1="430" x2="336" y2="430" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="338" y="392" width="96" height="76" rx="12" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="386" y="426" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" fill="#ede9fe" font-weight="800" text-anchor="middle" >GPT</text>
+<text x="386" y="446" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#c4b5fd" font-weight="400" text-anchor="middle" >all layers</text>
+<line x1="434" y1="430" x2="460" y2="430" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<text x="522" y="406" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="end" >.</text>
+<rect x="530" y="394" width="123" height="14" rx="3" fill="#10b981"/>
+<text x="659.2" y="406" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94a3b8" font-weight="500" text-anchor="start" >88%</text>
+<text x="522" y="424" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="end" >,</text>
+<rect x="530" y="412" width="8" height="14" rx="3" fill="#475569"/>
+<text x="544.4" y="424" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94a3b8" font-weight="500" text-anchor="start" >6%</text>
+<text x="522" y="442" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="end" >and</text>
+<rect x="530" y="430" width="4" height="14" rx="3" fill="#475569"/>
+<text x="540.2" y="442" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94a3b8" font-weight="500" text-anchor="start" >3%</text>
+<text x="522" y="460" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="end" >which</text>
+<rect x="530" y="448" width="3" height="14" rx="3" fill="#475569"/>
+<text x="539" y="460" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94a3b8" font-weight="500" text-anchor="start" >2%</text>
+<line x1="700" y1="430" x2="726" y2="430" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="728" y="408" width="102" height="44" rx="22" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<text x="779" y="436" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#d1fae5" font-weight="700" text-anchor="middle" >“.”</text>
+<rect x="30" y="520" width="800" height="70" rx="12" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<text x="50" y="548" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#d1fae5" font-weight="600" text-anchor="start" >Final answer:</text>
+<text x="150" y="548" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" >“The capital of India is New Delhi.”</text>
+<text x="50" y="574" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#a7f3d0" font-weight="400" text-anchor="start" >Each round is one full pass through every transformer layer. Percentages are illustrative.</text>
+</svg>

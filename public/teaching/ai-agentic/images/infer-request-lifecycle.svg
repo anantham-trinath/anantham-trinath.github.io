@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 722" width="760" height="722" role="img" aria-label="One ChatGPT request: you type, the app builds the prompt, the tokenizer makes token IDs, the model on a GPU produces probabilities, the sampler picks a token, the detokenizer turns it back into text, and it is streamed to your screen">
+<title>One ChatGPT request: you type, the app builds the prompt, the tokenizer makes token IDs, the model on a GPU produces probabilities, the sampler picks a token, the detokenizer turns it back into text, and it is streamed to your screen</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+  </marker>
+  <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#10b981"/>
+  </marker>
+</defs>
+<rect width="760" height="722" rx="18" fill="#0f172a"/>
+<text x="380" y="42" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" fill="#f1f5f9" font-weight="700" text-anchor="middle" >The life of one ChatGPT request</text>
+<text x="380" y="66" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="400" text-anchor="middle" >From pressing Enter to seeing the answer appear on screen</text>
+<rect x="64" y="92" width="412" height="62" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="82" y="114" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">STEP 1 · YOU TYPE</text>
+<text x="82" y="138" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#f1f5f9" font-weight="500" text-anchor="start" >“What is the capital of India?”</text>
+<text x="500" y="114" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >Your new message.</text>
+<line x1="270" y1="154" x2="270" y2="178" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="64" y="180" width="412" height="62" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="82" y="202" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">STEP 2 · APP BUILDS THE PROMPT</text>
+<text x="82" y="226" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#f1f5f9" font-weight="500" text-anchor="start" >[system] You are helpful.  [user] What is …</text>
+<text x="500" y="202" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >System prompt + whole chat</text>
+<text x="500" y="219" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >history + your new message,</text>
+<text x="500" y="236" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >in a fixed chat template.</text>
+<line x1="270" y1="242" x2="270" y2="266" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="64" y="268" width="412" height="62" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="82" y="290" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">STEP 3 · TOKENIZER</text>
+<text x="82" y="314" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#f1f5f9" font-weight="500" text-anchor="start" >text → token IDs   [3923, 374, 279, 6864, …]</text>
+<text x="500" y="290" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >Text becomes numbers.</text>
+<text x="500" y="307" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >(IDs here are made up.)</text>
+<line x1="270" y1="330" x2="270" y2="354" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="64" y="356" width="412" height="62" rx="12" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="82" y="378" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#ede9fe" font-weight="600" text-anchor="start" letter-spacing="1.2">STEP 4 · THE MODEL ON A GPU</text>
+<text x="82" y="402" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#ede9fe" font-weight="500" text-anchor="start" >all transformer layers → probabilities</text>
+<text x="500" y="378" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >First pass reads the whole</text>
+<text x="500" y="395" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >prompt (prefill). Later passes</text>
+<text x="500" y="412" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >add one token each (decode).</text>
+<line x1="270" y1="418" x2="270" y2="442" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="64" y="444" width="412" height="62" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="82" y="466" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">STEP 5 · SAMPLER</text>
+<text x="82" y="490" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#f1f5f9" font-weight="500" text-anchor="start" >picks one token  →  “New”</text>
+<text x="500" y="466" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >Chooses from the probabilities</text>
+<text x="500" y="483" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >(greedy, temperature, top-p…).</text>
+<line x1="270" y1="506" x2="270" y2="530" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="64" y="532" width="412" height="62" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="82" y="554" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">STEP 6 · DETOKENIZER</text>
+<text x="82" y="578" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#f1f5f9" font-weight="500" text-anchor="start" >token ID → text  “ New”</text>
+<text x="500" y="554" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >Numbers become text again.</text>
+<line x1="270" y1="594" x2="270" y2="618" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="64" y="620" width="412" height="62" rx="12" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<text x="82" y="642" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#d1fae5" font-weight="600" text-anchor="start" letter-spacing="1.2">STEP 7 · STREAMED TO YOUR SCREEN</text>
+<text x="82" y="666" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#d1fae5" font-weight="500" text-anchor="start" >“The capital of India is New Delhi.”</text>
+<text x="500" y="642" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >Each word is sent the moment</text>
+<text x="500" y="659" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >it is ready, so you see the</text>
+<text x="500" y="676" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >answer “typing” itself.</text>
+<path d="M64,563.0 H34 V387.0 H60" fill="none" stroke="#10b981" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arrg)"/>
+<text x="24" y="475.0" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#10b981" font-weight="600" text-anchor="middle" transform="rotate(-90 24 475.0)">repeat for every new token</text>
+<text x="380" y="706" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#64748b" font-weight="400" text-anchor="middle" >Steps 4 → 6 run again and again, once per output token, until a stop condition is hit.</text>
+</svg>

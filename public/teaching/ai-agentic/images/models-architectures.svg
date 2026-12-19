@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 574" width="860" height="574" role="img" aria-label="Comparison of encoder-only models like BERT for understanding, decoder-only models like GPT for generating text, and encoder-decoder models like T5 for translation">
+<title>Comparison of encoder-only models like BERT for understanding, decoder-only models like GPT for generating text, and encoder-decoder models like T5 for translation</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+  </marker>
+  <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#10b981"/>
+  </marker>
+</defs>
+<rect width="860" height="574" rx="18" fill="#0f172a"/>
+<text x="430.0" y="42" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" fill="#f1f5f9" font-weight="700" text-anchor="middle" >Three transformer shapes</text>
+<text x="430.0" y="66" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="400" text-anchor="middle" >Same building blocks (Lectures 5 and 6), arranged differently for different jobs.</text>
+<rect x="30" y="90" width="250" height="440" rx="14" fill="#0c2a4a" stroke="#3b82f6" stroke-width="1.5" />
+<text x="48" y="116" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">ENCODER-ONLY</text>
+<text x="48" y="136" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#93c5fd" font-weight="500" text-anchor="start" >e.g. BERT (2018)</text>
+<rect x="52" y="156" width="36" height="26" rx="6" fill="#334155" stroke="#475569" stroke-width="1.5" />
+<rect x="94" y="156" width="36" height="26" rx="6" fill="#334155" stroke="#475569" stroke-width="1.5" />
+<rect x="136" y="156" width="36" height="26" rx="6" fill="#334155" stroke="#475569" stroke-width="1.5" />
+<rect x="178" y="156" width="36" height="26" rx="6" fill="#334155" stroke="#475569" stroke-width="1.5" />
+<rect x="220" y="156" width="36" height="26" rx="6" fill="#334155" stroke="#475569" stroke-width="1.5" />
+<text x="155" y="202" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="middle" >input tokens</text>
+<line x1="155" y1="208" x2="155" y2="232" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="50" y="236" width="210" height="62" rx="10" fill="#1e293b" stroke="#3b82f6" stroke-width="1.5" />
+<text x="155" y="262" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#dbeafe" font-weight="700" text-anchor="middle" >Encoder blocks</text>
+<text x="155" y="282" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#93c5fd" font-weight="400" text-anchor="middle" >↔  reads the whole text</text>
+<line x1="155" y1="298" x2="155" y2="322" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<text x="155" y="342" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#dbeafe" font-weight="700" text-anchor="middle" >one understanding</text>
+<text x="155" y="362" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#93c5fd" font-weight="400" text-anchor="middle" >sees every word, before and after</text>
+<text x="48" y="400" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">GOOD FOR</text>
+<text x="48" y="424" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#dbeafe" font-weight="500" text-anchor="start" >• Classify: spam or not?</text>
+<text x="48" y="446" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#dbeafe" font-weight="500" text-anchor="start" >• Sentiment: happy / angry</text>
+<text x="48" y="468" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#dbeafe" font-weight="500" text-anchor="start" >• Embeddings for search</text>
+<rect x="305" y="90" width="250" height="440" rx="14" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="323" y="116" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">DECODER-ONLY</text>
+<text x="323" y="136" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#c4b5fd" font-weight="500" text-anchor="start" >e.g. GPT, most chat LLMs</text>
+<rect x="327" y="156" width="36" height="26" rx="6" fill="#334155" stroke="#475569" stroke-width="1.5" />
+<rect x="369" y="156" width="36" height="26" rx="6" fill="#334155" stroke="#475569" stroke-width="1.5" />
+<rect x="411" y="156" width="36" height="26" rx="6" fill="#334155" stroke="#475569" stroke-width="1.5" />
+<rect x="453" y="156" width="36" height="26" rx="6" fill="#334155" stroke="#475569" stroke-width="1.5" />
+<rect x="495" y="156" width="36" height="26" rx="6" fill="#334155" stroke="#475569" stroke-width="1.5" />
+<text x="430" y="202" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="middle" >input tokens</text>
+<line x1="430" y1="208" x2="430" y2="232" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="325" y="236" width="210" height="62" rx="10" fill="#1e293b" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="430" y="262" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#ede9fe" font-weight="700" text-anchor="middle" >Decoder blocks</text>
+<text x="430" y="282" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#c4b5fd" font-weight="400" text-anchor="middle" >→  reads left to right</text>
+<line x1="430" y1="298" x2="430" y2="322" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<text x="430" y="342" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#ede9fe" font-weight="700" text-anchor="middle" >next token, again and again</text>
+<text x="430" y="362" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#c4b5fd" font-weight="400" text-anchor="middle" >reads left to right, writes next token</text>
+<text x="323" y="400" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">GOOD FOR</text>
+<text x="323" y="424" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#ede9fe" font-weight="500" text-anchor="start" >• Chat and answer questions</text>
+<text x="323" y="446" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#ede9fe" font-weight="500" text-anchor="start" >• Write, summarise, code</text>
+<text x="323" y="468" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#ede9fe" font-weight="500" text-anchor="start" >• Most LLMs today</text>
+<rect x="580" y="90" width="250" height="440" rx="14" fill="#431407" stroke="#f97316" stroke-width="1.5" />
+<text x="598" y="116" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">ENCODER-DECODER</text>
+<text x="598" y="136" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#fdba74" font-weight="500" text-anchor="start" >e.g. T5 (2019)</text>
+<rect x="602" y="156" width="36" height="26" rx="6" fill="#334155" stroke="#475569" stroke-width="1.5" />
+<rect x="644" y="156" width="36" height="26" rx="6" fill="#334155" stroke="#475569" stroke-width="1.5" />
+<rect x="686" y="156" width="36" height="26" rx="6" fill="#334155" stroke="#475569" stroke-width="1.5" />
+<rect x="728" y="156" width="36" height="26" rx="6" fill="#334155" stroke="#475569" stroke-width="1.5" />
+<rect x="770" y="156" width="36" height="26" rx="6" fill="#334155" stroke="#475569" stroke-width="1.5" />
+<text x="705" y="202" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="middle" >input tokens</text>
+<line x1="705" y1="208" x2="705" y2="232" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="600" y="236" width="100" height="62" rx="10" fill="#1e293b" stroke="#f97316" stroke-width="1.5" />
+<text x="650" y="262" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#fed7aa" font-weight="700" text-anchor="middle" >Encoder</text>
+<text x="650" y="280" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#fdba74" font-weight="400" text-anchor="middle" >reads all</text>
+<line x1="700" y1="267" x2="712" y2="267" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="714" y="236" width="100" height="62" rx="10" fill="#1e293b" stroke="#f97316" stroke-width="1.5" />
+<text x="764" y="262" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#fed7aa" font-weight="700" text-anchor="middle" >Decoder</text>
+<text x="764" y="280" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#fdba74" font-weight="400" text-anchor="middle" >writes</text>
+<line x1="705" y1="298" x2="705" y2="322" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<text x="705" y="342" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#fed7aa" font-weight="700" text-anchor="middle" >a new text</text>
+<text x="705" y="362" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#fdba74" font-weight="400" text-anchor="middle" >encoder reads input, decoder writes output</text>
+<text x="598" y="400" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">GOOD FOR</text>
+<text x="598" y="424" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#fed7aa" font-weight="500" text-anchor="start" >• Translate English → Hindi</text>
+<text x="598" y="446" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#fed7aa" font-weight="500" text-anchor="start" >• Summarise a document</text>
+<text x="598" y="468" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#fed7aa" font-weight="500" text-anchor="start" >• Speech-to-text (Whisper)</text>
+<text x="430" y="558" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#64748b" font-weight="400" text-anchor="middle" >Most chat LLMs (e.g. GPT, Llama, Qwen, DeepSeek) are decoder-only; many also use Mixture of Experts layers (Lecture 8).</text>
+</svg>

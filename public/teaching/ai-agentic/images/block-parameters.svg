@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" width="760" height="560" role="img" aria-label="Parameter count of GPT-3: about 116 billion in feed-forward layers, 58 billion in attention and under 1 billion in embeddings, about 175 billion in total">
+<title>Parameter count of GPT-3: about 116 billion in feed-forward layers, 58 billion in attention and under 1 billion in embeddings, about 175 billion in total</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+  </marker>
+  <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#10b981"/>
+  </marker>
+</defs>
+<rect width="760" height="560" rx="18" fill="#0f172a"/>
+<text x="380" y="42" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" fill="#f1f5f9" font-weight="700" text-anchor="middle" >Where GPT-3’s 175 billion numbers live</text>
+<text x="380" y="66" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="400" text-anchor="middle" >d = 12,288 numbers per row · 96 blocks · 50,257-token vocabulary</text>
+<text x="40" y="104" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">ONE BLOCK</text>
+<rect x="40" y="114" width="226.7" height="44" rx="8" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5"/>
+<rect x="266.7" y="114" width="453.3" height="44" rx="8" fill="#431407" stroke="#f97316" stroke-width="1.5"/>
+<text x="153.33333333333331" y="134" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#ede9fe" font-weight="700" text-anchor="middle" >Attention: 4 × d²</text>
+<text x="153.33333333333331" y="150" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#c4b5fd" font-weight="400" text-anchor="middle" >≈ 0.60 billion</text>
+<text x="493.3333333333333" y="134" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#ffedd5" font-weight="700" text-anchor="middle" >Feed-forward: 8 × d²</text>
+<text x="493.3333333333333" y="150" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#fed7aa" font-weight="400" text-anchor="middle" >≈ 1.21 billion</text>
+<text x="380" y="182" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="middle" >One block ≈ 12 × d² ≈ 1.81 billion numbers</text>
+<text x="40" y="224" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">WHOLE MODEL</text>
+<text x="230" y="259" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="end" >Feed-forward (96 blocks)</text>
+<rect x="242" y="244" width="380.0" height="22" rx="5" fill="#f97316" fill-opacity="0.85"/>
+<text x="630.0" y="260" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="600" text-anchor="start" >115.96 B · 66.4%</text>
+<text x="230" y="303" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="end" >Attention (96 blocks)</text>
+<rect x="242" y="288" width="190.0" height="22" rx="5" fill="#8b5cf6" fill-opacity="0.85"/>
+<text x="440.0" y="304" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="600" text-anchor="start" >57.98 B · 33.2%</text>
+<text x="230" y="347" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="end" >Token embeddings</text>
+<rect x="242" y="332" width="3.0" height="22" rx="5" fill="#3b82f6" fill-opacity="0.85"/>
+<text x="253" y="348" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="600" text-anchor="start" >0.618 B · 0.35%</text>
+<text x="230" y="391" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="end" >Position embeddings</text>
+<rect x="242" y="376" width="3.0" height="22" rx="5" fill="#3b82f6" fill-opacity="0.85"/>
+<text x="253" y="392" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="600" text-anchor="start" >0.025 B · 0.01%</text>
+<line x1="40" y1="420" x2="720" y2="420" stroke="#334155"/>
+<text x="230" y="446" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#f1f5f9" font-weight="800" text-anchor="end" >Total</text>
+<text x="242" y="446" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#a7f3d0" font-weight="700" text-anchor="start" >≈ 174.6 billion ≈ 175 billion</text>
+<text x="242" y="466" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#64748b" font-weight="400" text-anchor="start" >LayerNorm and bias numbers add only a tiny bit more</text>
+<rect x="40" y="486" width="680" height="50" rx="12" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<text x="380" y="516" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#d1fae5" font-weight="700" text-anchor="middle" >Two-thirds of all the numbers sit in the feed-forward layers.</text>
+</svg>

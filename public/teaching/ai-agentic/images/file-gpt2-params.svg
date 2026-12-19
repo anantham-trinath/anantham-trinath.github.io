@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 620" width="860" height="620" role="img" aria-label="GPT-2 small's 124 million parameters split into embeddings, attention, feed-forward and LayerNorm, and a log-scale size comparison from the tiny GPT to a trillion-parameter model">
+<title>GPT-2 small's 124 million parameters split into embeddings, attention, feed-forward and LayerNorm, and a log-scale size comparison from the tiny GPT to a trillion-parameter model</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+  </marker>
+  <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#10b981"/>
+  </marker>
+</defs>
+<rect width="860" height="620" rx="18" fill="#0f172a"/>
+<text x="430" y="42" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" fill="#f1f5f9" font-weight="700" text-anchor="middle" >Where GPT-2 small’s 124 million numbers live</text>
+<text x="430" y="66" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="400" text-anchor="middle" >Same tensor names as our tiny model, just bigger: 768 numbers per vector, 12 blocks.</text>
+<rect x="30.0" y="96" width="248.1" height="40" fill="#10b981"/>
+<rect x="278.1" y="96" width="5.1" height="40" fill="#34d399"/>
+<rect x="283.2" y="96" width="182.2" height="40" fill="#8b5cf6"/>
+<rect x="465.4" y="96" width="364.3" height="40" fill="#f97316"/>
+<rect x="829.8" y="96" width="1.5" height="40" fill="#3b82f6"/>
+<rect x="30" y="96" width="800" height="40" rx="4" fill="none" stroke="#334155"/>
+<rect x="30" y="154" width="14" height="14" rx="3" fill="#10b981"/>
+<text x="54" y="166" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="500" text-anchor="start" >Token embeddings (wte)</text>
+<text x="420" y="166" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="end" >38,597,376</text>
+<text x="440" y="166" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="500" text-anchor="start" >31.0%</text>
+<rect x="30" y="182" width="14" height="14" rx="3" fill="#34d399"/>
+<text x="54" y="194" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="500" text-anchor="start" >Position embeddings (wpe)</text>
+<text x="420" y="194" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="end" >786,432</text>
+<text x="440" y="194" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="500" text-anchor="start" >0.6%</text>
+<rect x="30" y="210" width="14" height="14" rx="3" fill="#8b5cf6"/>
+<text x="54" y="222" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="500" text-anchor="start" >Attention × 12 blocks</text>
+<text x="420" y="222" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="end" >28,348,416</text>
+<text x="440" y="222" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="500" text-anchor="start" >22.8%</text>
+<rect x="30" y="238" width="14" height="14" rx="3" fill="#f97316"/>
+<text x="54" y="250" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="500" text-anchor="start" >Feed-forward × 12 blocks</text>
+<text x="420" y="250" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="end" >56,669,184</text>
+<text x="440" y="250" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="500" text-anchor="start" >45.5%</text>
+<rect x="30" y="266" width="14" height="14" rx="3" fill="#3b82f6"/>
+<text x="54" y="278" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="500" text-anchor="start" >LayerNorms (all)</text>
+<text x="420" y="278" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="end" >38,400</text>
+<text x="440" y="278" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="500" text-anchor="start" >0.03%</text>
+<text x="54" y="306" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="700" text-anchor="start" >Total (lm_head reuses wte, so it adds 0)</text>
+<text x="420" y="306" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#f1f5f9" font-weight="700" text-anchor="end" >124,439,808</text>
+<rect x="500" y="150" width="330" height="150" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="518" y="174" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">ONE GPT-2 BLOCK</text>
+<text x="518" y="200" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="start" >h.0.attn.c_attn.weight</text>
+<text x="812" y="200" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="500" text-anchor="end" >[768, 2304]</text>
+<text x="518" y="222" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="start" >h.0.attn.c_proj.weight</text>
+<text x="812" y="222" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="500" text-anchor="end" >[768, 768]</text>
+<text x="518" y="244" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="start" >h.0.mlp.c_fc.weight</text>
+<text x="812" y="244" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="500" text-anchor="end" >[768, 3072]</text>
+<text x="518" y="266" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="start" >h.0.mlp.c_proj.weight</text>
+<text x="812" y="266" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="500" text-anchor="end" >[3072, 768]</text>
+<text x="518" y="290" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#cbd5e1" font-weight="400" text-anchor="start" >≈ 7.09M numbers per block (with biases, LN)</text>
+<text x="30" y="360" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">HOW BIG IS “BIG”? (log scale, so huge differences fit on one page)</text>
+<text x="170" y="403" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="end" >Our tiny GPT</text>
+<rect x="182" y="388" width="66" height="22" rx="4" fill="#8b5cf6"/>
+<text x="256.48863639449223" y="404" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#cbd5e1" font-weight="600" text-anchor="start" >105 thousand</text>
+<text x="170" y="443" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="end" >GPT-2 small</text>
+<rect x="182" y="428" width="266" height="22" rx="4" fill="#8b5cf6"/>
+<text x="456.3859835018433" y="444" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#cbd5e1" font-weight="600" text-anchor="start" >124 million</text>
+<text x="170" y="483" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="end" >Llama-style 7B</text>
+<rect x="182" y="468" width="380" height="22" rx="4" fill="#8b5cf6"/>
+<text x="570.2363011886971" y="484" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#cbd5e1" font-weight="600" text-anchor="start" >7 billion</text>
+<text x="170" y="523" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="end" >GPT-3</text>
+<rect x="182" y="508" width="471" height="22" rx="4" fill="#8b5cf6"/>
+<text x="661.1753298486602" y="524" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#cbd5e1" font-weight="600" text-anchor="start" >175 billion</text>
+<text x="170" y="563" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="end" >1T-class model</text>
+<rect x="182" y="548" width="520" height="22" rx="4" fill="#f59e0b"/>
+<text x="710.4173460710947" y="564" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#cbd5e1" font-weight="600" text-anchor="start" >~1 trillion</text>
+<text x="430" y="602" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#94a3b8" font-weight="400" text-anchor="middle" >The number in a model’s name (7B, 70B) is simply how many numbers its tensors hold in total.</text>
+</svg>

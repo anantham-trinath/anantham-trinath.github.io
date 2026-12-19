@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" width="860" height="560" role="img" aria-label="XOR points cannot be split by one straight line, but a two-layer network learns them; real training run results">
+<title>XOR points cannot be split by one straight line, but a two-layer network learns them; real training run results</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+  </marker>
+  <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#10b981"/>
+  </marker>
+</defs>
+<rect width="860" height="560" rx="18" fill="#0f172a"/>
+<text x="430" y="40" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" fill="#f1f5f9" font-weight="700" text-anchor="middle" >Why one neuron is not enough: the XOR problem</text>
+<text x="430" y="64" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="400" text-anchor="middle" >XOR = “exactly one of the two inputs is 1”</text>
+<rect x="30" y="86" width="390" height="300" rx="14" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="225" y="112" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#f1f5f9" font-weight="700" text-anchor="middle" >One neuron = one straight line</text>
+<text x="225" y="132" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f97316" font-weight="600" text-anchor="middle" >cannot separate 1s from 0s</text>
+<line x1="120" y1="330" x2="340" y2="330" stroke="#475569" stroke-width="1"/>
+<line x1="140" y1="140" x2="140" y2="350" stroke="#475569" stroke-width="1"/>
+<text x="340" y="354" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" fill="#64748b" font-weight="400" text-anchor="end" >input 1 →</text>
+<text x="106" y="245.0" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" fill="#64748b" font-weight="400" text-anchor="middle" transform="rotate(-90 106 245.0)">input 2</text>
+<circle cx="140" cy="330" r="13" fill="#431407" stroke="#f97316" stroke-width="2"/>
+<text x="140" y="335" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="700" text-anchor="middle" >0</text>
+<circle cx="140" cy="160" r="13" fill="#064e3b" stroke="#10b981" stroke-width="2"/>
+<text x="140" y="165" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="700" text-anchor="middle" >1</text>
+<circle cx="310" cy="330" r="13" fill="#064e3b" stroke="#10b981" stroke-width="2"/>
+<text x="310" y="335" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="700" text-anchor="middle" >1</text>
+<circle cx="310" cy="160" r="13" fill="#431407" stroke="#f97316" stroke-width="2"/>
+<text x="310" y="165" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="700" text-anchor="middle" >0</text>
+<line x1="114.5" y1="270.5" x2="335.5" y2="185.5" stroke="#f97316" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="225" y="372" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="middle" >any line leaves a 1 and a 0 on the same side</text>
+<rect x="440" y="86" width="390" height="300" rx="14" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="635" y="112" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#f1f5f9" font-weight="700" text-anchor="middle" >Two layers = two lines</text>
+<text x="635" y="132" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#10b981" font-weight="600" text-anchor="middle" >1s in the middle band, 0s outside</text>
+<line x1="530" y1="330" x2="750" y2="330" stroke="#475569" stroke-width="1"/>
+<line x1="550" y1="140" x2="550" y2="350" stroke="#475569" stroke-width="1"/>
+<text x="750" y="354" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" fill="#64748b" font-weight="400" text-anchor="end" >input 1 →</text>
+<text x="516" y="245.0" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" fill="#64748b" font-weight="400" text-anchor="middle" transform="rotate(-90 516 245.0)">input 2</text>
+<circle cx="550" cy="330" r="13" fill="#431407" stroke="#f97316" stroke-width="2"/>
+<text x="550" y="335" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="700" text-anchor="middle" >0</text>
+<circle cx="550" cy="160" r="13" fill="#064e3b" stroke="#10b981" stroke-width="2"/>
+<text x="550" y="165" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="700" text-anchor="middle" >1</text>
+<circle cx="720" cy="330" r="13" fill="#064e3b" stroke="#10b981" stroke-width="2"/>
+<text x="720" y="335" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="700" text-anchor="middle" >1</text>
+<circle cx="720" cy="160" r="13" fill="#431407" stroke="#f97316" stroke-width="2"/>
+<text x="720" y="165" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="700" text-anchor="middle" >0</text>
+<line x1="524.5" y1="219.5" x2="660.5" y2="355.5" stroke="#10b981" stroke-width="2.5" stroke-dasharray="6 4"/>
+<line x1="609.5" y1="134.5" x2="745.5" y2="270.5" stroke="#10b981" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="635" y="372" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="middle" >hidden neurons draw the lines, output combines</text>
+<rect x="30" y="404" width="800" height="136" rx="14" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="50" y="430" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">REAL RUN · neural_net_basics.py · 2-2-1 network, 10,000 epochs</text>
+<rect x="50" y="450.0" width="44" height="70.0" rx="3" fill="#8b5cf6"/>
+<text x="72" y="534" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#64748b" font-weight="400" text-anchor="middle" >0</text>
+<text x="72" y="444.0" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#94a3b8" font-weight="400" text-anchor="middle" >0.2623</text>
+<rect x="122" y="518.0" width="44" height="2.0" rx="3" fill="#8b5cf6"/>
+<text x="144" y="534" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#64748b" font-weight="400" text-anchor="middle" >2k</text>
+<text x="144" y="512" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#94a3b8" font-weight="400" text-anchor="middle" >0.0031</text>
+<rect x="194" y="518.0" width="44" height="2.0" rx="3" fill="#8b5cf6"/>
+<text x="216" y="534" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#64748b" font-weight="400" text-anchor="middle" >4k</text>
+<text x="216" y="512" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#94a3b8" font-weight="400" text-anchor="middle" >0.0009</text>
+<rect x="266" y="518.0" width="44" height="2.0" rx="3" fill="#8b5cf6"/>
+<text x="288" y="534" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#64748b" font-weight="400" text-anchor="middle" >6k</text>
+<text x="288" y="512" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#94a3b8" font-weight="400" text-anchor="middle" >0.0005</text>
+<rect x="338" y="518.0" width="44" height="2.0" rx="3" fill="#8b5cf6"/>
+<text x="360" y="534" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#64748b" font-weight="400" text-anchor="middle" >8k</text>
+<text x="360" y="512" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#94a3b8" font-weight="400" text-anchor="middle" >0.0004</text>
+<rect x="410" y="518.0" width="44" height="2.0" rx="3" fill="#8b5cf6"/>
+<text x="432" y="534" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#64748b" font-weight="400" text-anchor="middle" >10k</text>
+<text x="432" y="512" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#94a3b8" font-weight="400" text-anchor="middle" >0.0003</text>
+<text x="200" y="470" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#c4b5fd" font-weight="500" text-anchor="start" >loss falls fast, then slowly</text>
+<text x="520" y="456" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="400" text-anchor="start" >input</text>
+<text x="610" y="456" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="400" text-anchor="start" >target</text>
+<text x="690" y="456" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="400" text-anchor="start" >prediction</text>
+<text x="520" y="478" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="600" text-anchor="start" >[0, 0]</text>
+<text x="630" y="478" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="600" text-anchor="start" >0</text>
+<text x="700" y="478" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#d1fae5" font-weight="600" text-anchor="start" >0.019  → 0</text>
+<text x="520" y="496" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="600" text-anchor="start" >[0, 1]</text>
+<text x="630" y="496" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="600" text-anchor="start" >1</text>
+<text x="700" y="496" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#d1fae5" font-weight="600" text-anchor="start" >0.984  → 1</text>
+<text x="520" y="514" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="600" text-anchor="start" >[1, 0]</text>
+<text x="630" y="514" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="600" text-anchor="start" >1</text>
+<text x="700" y="514" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#d1fae5" font-weight="600" text-anchor="start" >0.984  → 1</text>
+<text x="520" y="532" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="600" text-anchor="start" >[1, 1]</text>
+<text x="630" y="532" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="600" text-anchor="start" >0</text>
+<text x="700" y="532" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#d1fae5" font-weight="600" text-anchor="start" >0.017  → 0</text>
+</svg>

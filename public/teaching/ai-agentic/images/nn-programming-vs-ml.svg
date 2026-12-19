@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" width="860" height="560" role="img" aria-label="Traditional programming takes rules and data to give answers; machine learning takes data and answers to learn the rules">
+<title>Traditional programming takes rules and data to give answers; machine learning takes data and answers to learn the rules</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+  </marker>
+  <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#10b981"/>
+  </marker>
+</defs>
+<rect width="860" height="560" rx="18" fill="#0f172a"/>
+<text x="430" y="40" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" fill="#f1f5f9" font-weight="700" text-anchor="middle" >Traditional programming vs machine learning</text>
+<text x="430" y="64" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="400" text-anchor="middle" >Example: deciding if an email is spam</text>
+<text x="40" y="104" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">TRADITIONAL PROGRAMMING · a human writes the rules</text>
+<rect x="40" y="118" width="200" height="62" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="140.0" y="145" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#f1f5f9" font-weight="700" text-anchor="middle" >Rules</text>
+<text x="140.0" y="165" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="middle" >IF subject has “lottery”…</text>
+<rect x="40" y="192" width="200" height="62" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="140.0" y="219" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#f1f5f9" font-weight="700" text-anchor="middle" >Data</text>
+<text x="140.0" y="239" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="middle" >a new email</text>
+<path d="M240,149 H290 V190 H316" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M240,223 H290 V200 H316" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<rect x="320" y="164" width="200" height="62" rx="12" fill="#111827" stroke="#64748b" stroke-width="1.5" />
+<text x="420.0" y="191" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#f1f5f9" font-weight="700" text-anchor="middle" >Program</text>
+<text x="420.0" y="211" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="middle" >runs the rules</text>
+<line x1="520" y1="195" x2="596" y2="195" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="600" y="164" width="220" height="62" rx="12" fill="#431407" stroke="#f97316" stroke-width="1.5" />
+<text x="710.0" y="191" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#fed7aa" font-weight="700" text-anchor="middle" >Answer</text>
+<text x="710.0" y="211" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="middle" >spam / not spam</text>
+<text x="40" y="298" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">MACHINE LEARNING · the computer finds the rules</text>
+<rect x="40" y="312" width="200" height="62" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="140.0" y="339" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#f1f5f9" font-weight="700" text-anchor="middle" >Data</text>
+<text x="140.0" y="359" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="middle" >50,000 old emails</text>
+<rect x="40" y="386" width="200" height="62" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="140.0" y="413" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#f1f5f9" font-weight="700" text-anchor="middle" >Answers</text>
+<text x="140.0" y="433" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="middle" >each marked spam / not</text>
+<path d="M240,343 H290 V384 H316" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M240,417 H290 V394 H316" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<rect x="320" y="358" width="200" height="62" rx="12" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="420.0" y="385" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#ede9fe" font-weight="700" text-anchor="middle" >Training</text>
+<text x="420.0" y="405" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="middle" >finds the patterns</text>
+<line x1="520" y1="389" x2="596" y2="389" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="600" y="358" width="220" height="62" rx="12" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<text x="710.0" y="385" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#d1fae5" font-weight="700" text-anchor="middle" >Rules = a model</text>
+<text x="710.0" y="405" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="middle" >learned, not hand-written</text>
+<rect x="40" y="476" width="780" height="62" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="60" y="502" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="start" >Then the model is used like a program:</text>
+<text x="60" y="524" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >new email → model → “spam (97%)”.  Spammers change tricks? Retrain on new examples, no rewriting.</text>
+</svg>

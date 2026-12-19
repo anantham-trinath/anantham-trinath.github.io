@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 660" width="860" height="660" role="img" aria-label="Side by side comparison of the same five steps for the tiny GPT and GPT-2: tokenizer, model, encode, forward pass and generate loop, with real numbers">
+<title>Side by side comparison of the same five steps for the tiny GPT and GPT-2: tokenizer, model, encode, forward pass and generate loop, with real numbers</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+  </marker>
+  <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#10b981"/>
+  </marker>
+</defs>
+<rect width="860" height="660" rx="18" fill="#0f172a"/>
+<text x="430" y="42" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" fill="#f1f5f9" font-weight="700" text-anchor="middle" >Same 5 steps: our tiny GPT and the real GPT-2</text>
+<text x="430" y="66" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="400" text-anchor="middle" >Only the size changes. Every number below is real output.</text>
+<text x="395" y="102" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#fed7aa" font-weight="700" text-anchor="middle" >TINY GPT (Lecture 9)</text>
+<text x="675" y="102" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#dbeafe" font-weight="700" text-anchor="middle" >GPT-2 from Hugging Face</text>
+<text x="30" y="146" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="start" >1. Tokenizer</text>
+<text x="30" y="164" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >text → token ids</text>
+<rect x="260" y="122" width="270" height="64" rx="10" fill="#431407" stroke="#f97316" stroke-width="1.5" />
+<text x="276" y="148" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#fed7aa" font-weight="400" text-anchor="start" >vocab.json · 24 characters</text>
+<text x="276" y="168" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#fed7aa" font-weight="400" text-anchor="start" >one token per letter</text>
+<rect x="545" y="122" width="285" height="64" rx="10" fill="#0c2a4a" stroke="#3b82f6" stroke-width="1.5" />
+<text x="561" y="148" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#dbeafe" font-weight="400" text-anchor="start" >tokenizer.json · 50,257 tokens</text>
+<text x="561" y="168" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#dbeafe" font-weight="400" text-anchor="start" >pieces of words (BPE)</text>
+<text x="30" y="230" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="start" >2. Model</text>
+<text x="30" y="248" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >config + weights</text>
+<rect x="260" y="206" width="270" height="64" rx="10" fill="#431407" stroke="#f97316" stroke-width="1.5" />
+<text x="276" y="232" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#fed7aa" font-weight="400" text-anchor="start" >105,216 parameters</text>
+<text x="276" y="252" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#fed7aa" font-weight="400" text-anchor="start" >model.safetensors 423 KB</text>
+<rect x="545" y="206" width="285" height="64" rx="10" fill="#0c2a4a" stroke="#3b82f6" stroke-width="1.5" />
+<text x="561" y="232" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#dbeafe" font-weight="400" text-anchor="start" >124,439,808 parameters</text>
+<text x="561" y="252" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#dbeafe" font-weight="400" text-anchor="start" >model.safetensors 548 MB</text>
+<text x="30" y="314" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="start" >3. Encode</text>
+<text x="30" y="332" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >the prompt</text>
+<rect x="260" y="290" width="270" height="64" rx="10" fill="#431407" stroke="#f97316" stroke-width="1.5" />
+<text x="276" y="316" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#fed7aa" font-weight="400" text-anchor="start" >"the capital of india is"</text>
+<text x="276" y="336" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#fed7aa" font-weight="400" text-anchor="start" >→ 23 ids: [21, 10, 7, 1, …]</text>
+<rect x="545" y="290" width="285" height="64" rx="10" fill="#0c2a4a" stroke="#3b82f6" stroke-width="1.5" />
+<text x="561" y="316" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#dbeafe" font-weight="400" text-anchor="start" >"The capital of India is"</text>
+<text x="561" y="336" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#dbeafe" font-weight="400" text-anchor="start" >→ 5 ids: [464, 3139, 286, 3794, 318]</text>
+<text x="30" y="398" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="start" >4. Forward pass</text>
+<text x="30" y="416" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >last row → next token</text>
+<rect x="260" y="374" width="270" height="64" rx="10" fill="#431407" stroke="#f97316" stroke-width="1.5" />
+<text x="276" y="400" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#fed7aa" font-weight="400" text-anchor="start" >" " 99.99%</text>
+<text x="276" y="420" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#fed7aa" font-weight="400" text-anchor="start" >then "n" 99.93% …</text>
+<rect x="545" y="374" width="285" height="64" rx="10" fill="#0c2a4a" stroke="#3b82f6" stroke-width="1.5" />
+<text x="561" y="400" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#dbeafe" font-weight="400" text-anchor="start" >" the" 11.3%  " a" 5.8%</text>
+<text x="561" y="420" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#dbeafe" font-weight="400" text-anchor="start" >" home" 4.2%  " India" 4.1%</text>
+<text x="30" y="482" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="start" >5. Loop</text>
+<text x="30" y="500" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >append and repeat (greedy)</text>
+<rect x="260" y="458" width="270" height="64" rx="10" fill="#431407" stroke="#f97316" stroke-width="1.5" />
+<text x="276" y="484" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#fed7aa" font-weight="400" text-anchor="start" >…india is new delhi.</text>
+<text x="276" y="504" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#fed7aa" font-weight="400" text-anchor="start" >stops at the end token</text>
+<rect x="545" y="458" width="285" height="64" rx="10" fill="#0c2a4a" stroke="#3b82f6" stroke-width="1.5" />
+<text x="561" y="484" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#dbeafe" font-weight="400" text-anchor="start" >…India is the capital of the world.</text>
+<text x="561" y="504" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#dbeafe" font-weight="400" text-anchor="start" >It is the capital of the  (12 tokens)</text>
+<rect x="30" y="554" width="800" height="92" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="50" y="580" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >Why does GPT-2 say “the capital of the world”? It is a small base model: it was only trained to continue</text>
+<text x="50" y="602" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >internet text, with no instruction tuning or RLHF (Lecture 4). Greedy picking also tends to repeat itself (Lecture 7).</text>
+<text x="50" y="624" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >Our tiny GPT “knows” new delhi only because it memorised 8 sentences.</text>
+</svg>

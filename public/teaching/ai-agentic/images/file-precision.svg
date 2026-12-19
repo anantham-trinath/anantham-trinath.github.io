@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" width="860" height="560" role="img" aria-label="File size of a 7 billion parameter model at fp32, fp16, int8 and 4-bit precision">
+<title>File size of a 7 billion parameter model at fp32, fp16, int8 and 4-bit precision</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+  </marker>
+  <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#10b981"/>
+  </marker>
+</defs>
+<rect width="860" height="560" rx="18" fill="#0f172a"/>
+<text x="430" y="42" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" fill="#f1f5f9" font-weight="700" text-anchor="middle" >Same model, different number sizes</text>
+<text x="430" y="66" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="400" text-anchor="middle" >File size ≈ parameters × bytes per number. Here: a 7-billion-parameter model.</text>
+<text x="30" y="122" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#f1f5f9" font-weight="700" text-anchor="start" >fp32</text>
+<text x="30" y="142" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >32-bit float</text>
+<rect x="150" y="108" width="5" height="14" rx="1" fill="#3b82f6"/>
+<rect x="157" y="108" width="5" height="14" rx="1" fill="#3b82f6"/>
+<rect x="164" y="108" width="5" height="14" rx="1" fill="#3b82f6"/>
+<rect x="171" y="108" width="5" height="14" rx="1" fill="#3b82f6"/>
+<rect x="178" y="108" width="5" height="14" rx="1" fill="#3b82f6"/>
+<rect x="185" y="108" width="5" height="14" rx="1" fill="#3b82f6"/>
+<rect x="192" y="108" width="5" height="14" rx="1" fill="#3b82f6"/>
+<rect x="199" y="108" width="5" height="14" rx="1" fill="#3b82f6"/>
+<rect x="206" y="108" width="5" height="14" rx="1" fill="#3b82f6"/>
+<rect x="213" y="108" width="5" height="14" rx="1" fill="#3b82f6"/>
+<rect x="220" y="108" width="5" height="14" rx="1" fill="#3b82f6"/>
+<rect x="227" y="108" width="5" height="14" rx="1" fill="#3b82f6"/>
+<rect x="234" y="108" width="5" height="14" rx="1" fill="#3b82f6"/>
+<rect x="241" y="108" width="5" height="14" rx="1" fill="#3b82f6"/>
+<rect x="248" y="108" width="5" height="14" rx="1" fill="#3b82f6"/>
+<rect x="255" y="108" width="5" height="14" rx="1" fill="#3b82f6"/>
+<rect x="262" y="108" width="5" height="14" rx="1" fill="#3b82f6"/>
+<rect x="269" y="108" width="5" height="14" rx="1" fill="#3b82f6"/>
+<rect x="276" y="108" width="5" height="14" rx="1" fill="#3b82f6"/>
+<rect x="283" y="108" width="5" height="14" rx="1" fill="#3b82f6"/>
+<rect x="290" y="108" width="5" height="14" rx="1" fill="#3b82f6"/>
+<rect x="297" y="108" width="5" height="14" rx="1" fill="#3b82f6"/>
+<rect x="304" y="108" width="5" height="14" rx="1" fill="#3b82f6"/>
+<rect x="311" y="108" width="5" height="14" rx="1" fill="#3b82f6"/>
+<rect x="318" y="108" width="5" height="14" rx="1" fill="#3b82f6"/>
+<rect x="325" y="108" width="5" height="14" rx="1" fill="#3b82f6"/>
+<rect x="332" y="108" width="5" height="14" rx="1" fill="#3b82f6"/>
+<rect x="339" y="108" width="5" height="14" rx="1" fill="#3b82f6"/>
+<rect x="346" y="108" width="5" height="14" rx="1" fill="#3b82f6"/>
+<rect x="353" y="108" width="5" height="14" rx="1" fill="#3b82f6"/>
+<rect x="360" y="108" width="5" height="14" rx="1" fill="#3b82f6"/>
+<rect x="367" y="108" width="5" height="14" rx="1" fill="#3b82f6"/>
+<text x="150" y="142" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#cbd5e1" font-weight="400" text-anchor="start" >4 bytes per number</text>
+<rect x="390" y="106" width="330" height="30" rx="6" fill="#3b82f6"/>
+<text x="728.0" y="127" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="start" >28 GB</text>
+<text x="390" y="156" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >training, full precision</text>
+<text x="30" y="206" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#f1f5f9" font-weight="700" text-anchor="start" >fp16 / bf16</text>
+<text x="30" y="226" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >16-bit float</text>
+<rect x="150" y="192" width="5" height="14" rx="1" fill="#10b981"/>
+<rect x="157" y="192" width="5" height="14" rx="1" fill="#10b981"/>
+<rect x="164" y="192" width="5" height="14" rx="1" fill="#10b981"/>
+<rect x="171" y="192" width="5" height="14" rx="1" fill="#10b981"/>
+<rect x="178" y="192" width="5" height="14" rx="1" fill="#10b981"/>
+<rect x="185" y="192" width="5" height="14" rx="1" fill="#10b981"/>
+<rect x="192" y="192" width="5" height="14" rx="1" fill="#10b981"/>
+<rect x="199" y="192" width="5" height="14" rx="1" fill="#10b981"/>
+<rect x="206" y="192" width="5" height="14" rx="1" fill="#10b981"/>
+<rect x="213" y="192" width="5" height="14" rx="1" fill="#10b981"/>
+<rect x="220" y="192" width="5" height="14" rx="1" fill="#10b981"/>
+<rect x="227" y="192" width="5" height="14" rx="1" fill="#10b981"/>
+<rect x="234" y="192" width="5" height="14" rx="1" fill="#10b981"/>
+<rect x="241" y="192" width="5" height="14" rx="1" fill="#10b981"/>
+<rect x="248" y="192" width="5" height="14" rx="1" fill="#10b981"/>
+<rect x="255" y="192" width="5" height="14" rx="1" fill="#10b981"/>
+<text x="150" y="226" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#cbd5e1" font-weight="400" text-anchor="start" >2 bytes per number</text>
+<rect x="390" y="190" width="165" height="30" rx="6" fill="#10b981"/>
+<text x="563.0" y="211" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="start" >14 GB</text>
+<text x="390" y="240" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >the usual download</text>
+<text x="30" y="290" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#f1f5f9" font-weight="700" text-anchor="start" >int8</text>
+<text x="30" y="310" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >8-bit integer</text>
+<rect x="150" y="276" width="5" height="14" rx="1" fill="#f59e0b"/>
+<rect x="157" y="276" width="5" height="14" rx="1" fill="#f59e0b"/>
+<rect x="164" y="276" width="5" height="14" rx="1" fill="#f59e0b"/>
+<rect x="171" y="276" width="5" height="14" rx="1" fill="#f59e0b"/>
+<rect x="178" y="276" width="5" height="14" rx="1" fill="#f59e0b"/>
+<rect x="185" y="276" width="5" height="14" rx="1" fill="#f59e0b"/>
+<rect x="192" y="276" width="5" height="14" rx="1" fill="#f59e0b"/>
+<rect x="199" y="276" width="5" height="14" rx="1" fill="#f59e0b"/>
+<text x="150" y="310" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#cbd5e1" font-weight="400" text-anchor="start" >1 byte per number</text>
+<rect x="390" y="274" width="82" height="30" rx="6" fill="#f59e0b"/>
+<text x="480.5" y="295" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="start" >7 GB</text>
+<text x="390" y="324" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >quantized, tiny quality loss</text>
+<text x="30" y="374" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#f1f5f9" font-weight="700" text-anchor="start" >4-bit</text>
+<text x="30" y="394" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >4-bit integer</text>
+<rect x="150" y="360" width="5" height="14" rx="1" fill="#f97316"/>
+<rect x="157" y="360" width="5" height="14" rx="1" fill="#f97316"/>
+<rect x="164" y="360" width="5" height="14" rx="1" fill="#f97316"/>
+<rect x="171" y="360" width="5" height="14" rx="1" fill="#f97316"/>
+<text x="150" y="394" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#cbd5e1" font-weight="400" text-anchor="start" >0.5 bytes per number</text>
+<rect x="390" y="358" width="41" height="30" rx="6" fill="#f97316"/>
+<text x="439.25" y="379" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="start" >3.5 GB</text>
+<text x="390" y="408" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >quantized, runs on a laptop</text>
+<rect x="30" y="446" width="800" height="92" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="50" y="470" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">SAME MATHS FOR OTHER MODELS</text>
+<text x="50" y="496" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >Our tiny GPT: 105,216 × 4 bytes = 420,864 bytes (fp32).   GPT-2 small in fp32: ≈ 498 MB.</text>
+<text x="50" y="518" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >GPT-3 (175B) in fp16: 350 GB, more than one GPU can hold, so it is split across many GPUs.</text>
+</svg>

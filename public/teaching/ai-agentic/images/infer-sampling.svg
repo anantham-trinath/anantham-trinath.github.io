@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 470" width="860" height="470" role="img" aria-label="Greedy keeps only New; top-k with k equals 3 keeps New, Delhi and the; top-p with p equals 0.9 keeps New and Delhi because together they reach 91.7 percent">
+<title>Greedy keeps only New; top-k with k equals 3 keeps New, Delhi and the; top-p with p equals 0.9 keeps New and Delhi because together they reach 91.7 percent</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+  </marker>
+  <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#10b981"/>
+  </marker>
+</defs>
+<rect width="860" height="470" rx="18" fill="#0f172a"/>
+<text x="430" y="42" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" fill="#f1f5f9" font-weight="700" text-anchor="middle" >Three ways to pick the next token</text>
+<text x="430" y="66" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="400" text-anchor="middle" >All start from the same probabilities (T = 1). Greyed-out words can never be picked.</text>
+<rect x="30" y="90" width="256" height="250" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="46" y="116" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#f1f5f9" font-weight="700" text-anchor="start" >Greedy</text>
+<text x="46" y="136" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >always take the top word</text>
+<text x="112" y="169" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="end" >New</text>
+<rect x="120" y="157" width="92.5" height="15" rx="3" fill="#10b981"/>
+<text x="218.4652377558245" y="169" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94a3b8" font-weight="500" text-anchor="start" >84.1%</text>
+<text x="112" y="195" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#64748b" font-weight="500" text-anchor="end" >Delhi</text>
+<rect x="120" y="183" width="8.4" height="15" rx="3" fill="#334155"/>
+<text x="134.3882571196273" y="195" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#64748b" font-weight="500" text-anchor="start" >7.6%</text>
+<line x1="60" y1="191" x2="114" y2="191" stroke="#64748b" stroke-width="1.5"/>
+<text x="112" y="221" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#64748b" font-weight="500" text-anchor="end" >the</text>
+<rect x="120" y="209" width="4.2" height="15" rx="3" fill="#334155"/>
+<text x="130.16548521003057" y="221" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#64748b" font-weight="500" text-anchor="start" >3.8%</text>
+<line x1="60" y1="217" x2="114" y2="217" stroke="#64748b" stroke-width="1.5"/>
+<text x="112" y="247" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#64748b" font-weight="500" text-anchor="end" >a</text>
+<rect x="120" y="235" width="2.5" height="15" rx="3" fill="#334155"/>
+<text x="128.52649449246306" y="247" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#64748b" font-weight="500" text-anchor="start" >2.3%</text>
+<line x1="60" y1="243" x2="114" y2="243" stroke="#64748b" stroke-width="1.5"/>
+<text x="112" y="273" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#64748b" font-weight="500" text-anchor="end" >located</text>
+<rect x="120" y="261" width="2.0" height="15" rx="3" fill="#334155"/>
+<text x="128" y="273" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#64748b" font-weight="500" text-anchor="start" >1.5%</text>
+<line x1="60" y1="269" x2="114" y2="269" stroke="#64748b" stroke-width="1.5"/>
+<text x="112" y="299" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#64748b" font-weight="500" text-anchor="end" >Mumbai</text>
+<rect x="120" y="287" width="2.0" height="15" rx="3" fill="#334155"/>
+<text x="128" y="299" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#64748b" font-weight="500" text-anchor="start" >0.7%</text>
+<line x1="60" y1="295" x2="114" y2="295" stroke="#64748b" stroke-width="1.5"/>
+<rect x="302" y="90" width="256" height="250" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="318" y="116" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#f1f5f9" font-weight="700" text-anchor="start" >Top-k  (k = 3)</text>
+<text x="318" y="136" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >keep only the 3 most likely words</text>
+<text x="384" y="169" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="end" >New</text>
+<rect x="392" y="157" width="92.5" height="15" rx="3" fill="#10b981"/>
+<text x="490.4652377558245" y="169" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94a3b8" font-weight="500" text-anchor="start" >84.1%</text>
+<text x="384" y="195" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="end" >Delhi</text>
+<rect x="392" y="183" width="8.4" height="15" rx="3" fill="#7c3aed"/>
+<text x="406.3882571196273" y="195" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94a3b8" font-weight="500" text-anchor="start" >7.6%</text>
+<text x="384" y="221" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="end" >the</text>
+<rect x="392" y="209" width="4.2" height="15" rx="3" fill="#7c3aed"/>
+<text x="402.16548521003057" y="221" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94a3b8" font-weight="500" text-anchor="start" >3.8%</text>
+<text x="384" y="247" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#64748b" font-weight="500" text-anchor="end" >a</text>
+<rect x="392" y="235" width="2.5" height="15" rx="3" fill="#334155"/>
+<text x="400.5264944924631" y="247" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#64748b" font-weight="500" text-anchor="start" >2.3%</text>
+<line x1="332" y1="243" x2="386" y2="243" stroke="#64748b" stroke-width="1.5"/>
+<text x="384" y="273" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#64748b" font-weight="500" text-anchor="end" >located</text>
+<rect x="392" y="261" width="2.0" height="15" rx="3" fill="#334155"/>
+<text x="400" y="273" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#64748b" font-weight="500" text-anchor="start" >1.5%</text>
+<line x1="332" y1="269" x2="386" y2="269" stroke="#64748b" stroke-width="1.5"/>
+<text x="384" y="299" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#64748b" font-weight="500" text-anchor="end" >Mumbai</text>
+<rect x="392" y="287" width="2.0" height="15" rx="3" fill="#334155"/>
+<text x="400" y="299" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#64748b" font-weight="500" text-anchor="start" >0.7%</text>
+<line x1="332" y1="295" x2="386" y2="295" stroke="#64748b" stroke-width="1.5"/>
+<rect x="574" y="90" width="256" height="250" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="590" y="116" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#f1f5f9" font-weight="700" text-anchor="start" >Top-p  (p = 0.9)</text>
+<text x="590" y="136" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >keep the fewest words that add to ≥ 90%</text>
+<text x="656" y="169" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="end" >New</text>
+<rect x="664" y="157" width="92.5" height="15" rx="3" fill="#10b981"/>
+<text x="762.4652377558245" y="169" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94a3b8" font-weight="500" text-anchor="start" >84.1%</text>
+<text x="656" y="195" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="end" >Delhi</text>
+<rect x="664" y="183" width="8.4" height="15" rx="3" fill="#7c3aed"/>
+<text x="678.3882571196273" y="195" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94a3b8" font-weight="500" text-anchor="start" >7.6%</text>
+<text x="656" y="221" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#64748b" font-weight="500" text-anchor="end" >the</text>
+<rect x="664" y="209" width="4.2" height="15" rx="3" fill="#334155"/>
+<text x="674.1654852100306" y="221" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#64748b" font-weight="500" text-anchor="start" >3.8%</text>
+<line x1="604" y1="217" x2="658" y2="217" stroke="#64748b" stroke-width="1.5"/>
+<text x="656" y="247" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#64748b" font-weight="500" text-anchor="end" >a</text>
+<rect x="664" y="235" width="2.5" height="15" rx="3" fill="#334155"/>
+<text x="672.526494492463" y="247" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#64748b" font-weight="500" text-anchor="start" >2.3%</text>
+<line x1="604" y1="243" x2="658" y2="243" stroke="#64748b" stroke-width="1.5"/>
+<text x="656" y="273" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#64748b" font-weight="500" text-anchor="end" >located</text>
+<rect x="664" y="261" width="2.0" height="15" rx="3" fill="#334155"/>
+<text x="672" y="273" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#64748b" font-weight="500" text-anchor="start" >1.5%</text>
+<line x1="604" y1="269" x2="658" y2="269" stroke="#64748b" stroke-width="1.5"/>
+<text x="656" y="299" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#64748b" font-weight="500" text-anchor="end" >Mumbai</text>
+<rect x="664" y="287" width="2.0" height="15" rx="3" fill="#334155"/>
+<text x="672" y="299" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#64748b" font-weight="500" text-anchor="start" >0.7%</text>
+<line x1="604" y1="295" x2="658" y2="295" stroke="#64748b" stroke-width="1.5"/>
+<rect x="30" y="352" width="256" height="96" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="46" y="376" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >Result: “New”, every time.</text>
+<text x="46" y="398" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >Same input → same output.</text>
+<text x="46" y="420" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >Good for facts and code.</text>
+<rect x="302" y="352" width="256" height="96" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="318" y="376" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >Re-scaled to 100%:</text>
+<text x="318" y="398" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >New 88% · Delhi 8% · the 4%</text>
+<text x="318" y="420" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >Then pick randomly by those odds.</text>
+<rect x="574" y="352" width="256" height="96" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="590" y="376" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >New 84.1 + Delhi 7.6 = 91.7% ≥ 90%</text>
+<text x="590" y="398" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >Re-scaled: New 91.7% · Delhi 8.3%</text>
+<text x="590" y="420" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >Keeps more words when unsure.</text>
+</svg>

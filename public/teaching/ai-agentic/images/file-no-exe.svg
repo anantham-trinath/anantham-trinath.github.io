@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 500" width="860" height="500" role="img" aria-label="Weights file, model code and tokenizer go into an inference engine, which produces text">
+<title>Weights file, model code and tokenizer go into an inference engine, which produces text</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+  </marker>
+  <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#10b981"/>
+  </marker>
+</defs>
+<rect width="860" height="500" rx="18" fill="#0f172a"/>
+<text x="430" y="42" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" fill="#f1f5f9" font-weight="700" text-anchor="middle" >There is no .exe: a model needs a program to run it</text>
+<text x="430" y="66" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="400" text-anchor="middle" >The weights file is only numbers. An inference engine reads them and does the maths.</text>
+<rect x="30" y="96" width="250" height="74" rx="12" fill="#431407" stroke="#f97316" stroke-width="1.5" />
+<text x="48" y="122" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#fed7aa" font-weight="700" text-anchor="start" >model.safetensors</text>
+<text x="48" y="142" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#fed7aa" font-weight="600" text-anchor="start" >the numbers</text>
+<text x="48" y="159" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >105,216 learned weights</text>
+<path d="M280,133 C320,133 320,224 356,224" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="30" y="188" width="250" height="74" rx="12" fill="#0c2a4a" stroke="#3b82f6" stroke-width="1.5" />
+<text x="48" y="214" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#dbeafe" font-weight="700" text-anchor="start" >model code</text>
+<text x="48" y="234" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#dbeafe" font-weight="600" text-anchor="start" >the recipe</text>
+<text x="48" y="251" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >embeddings → blocks → output</text>
+<path d="M280,225 C320,225 320,224 356,224" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="30" y="280" width="250" height="74" rx="12" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<text x="48" y="306" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#d1fae5" font-weight="700" text-anchor="start" >tokenizer</text>
+<text x="48" y="326" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#d1fae5" font-weight="600" text-anchor="start" >the dictionary</text>
+<text x="48" y="343" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >text ⇄ token IDs</text>
+<path d="M280,317 C320,317 320,224 356,224" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="360" y="150" width="210" height="148" rx="14" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="465" y="182" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#ede9fe" font-weight="700" text-anchor="middle" >Inference engine</text>
+<text x="465" y="208" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#c4b5fd" font-weight="400" text-anchor="middle" >PyTorch / Transformers</text>
+<text x="465" y="227" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#c4b5fd" font-weight="400" text-anchor="middle" >llama.cpp · Ollama</text>
+<text x="465" y="246" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#c4b5fd" font-weight="400" text-anchor="middle" >vLLM</text>
+<text x="465" y="282" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#c4b5fd" font-weight="400" text-anchor="middle" >loads numbers, runs the maths</text>
+<line x1="570" y1="224" x2="610" y2="224" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="612" y="176" width="218" height="96" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="630" y="200" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >Prompt</text>
+<text x="630" y="220" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="500" text-anchor="start" >the capital of india is</text>
+<text x="630" y="246" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >Output</text>
+<text x="630" y="264" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#10b981" font-weight="700" text-anchor="start" >new delhi.</text>
+<rect x="30" y="384" width="800" height="92" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="50" y="408" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">ANALOGY</text>
+<text x="50" y="434" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#fed7aa" font-weight="700" text-anchor="start" >song.mp3</text>
+<text x="140" y="434" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#f1f5f9" font-weight="500" text-anchor="start" >+ a music player → music</text>
+<text x="50" y="458" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#cbd5e1" font-weight="400" text-anchor="start" >model.safetensors + an inference engine → text. Neither file does anything on its own.</text>
+</svg>

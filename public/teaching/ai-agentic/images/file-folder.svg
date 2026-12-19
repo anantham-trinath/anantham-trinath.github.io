@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" width="860" height="560" role="img" aria-label="A model download is a folder with config, tokenizer and weights files, shown for a 7B model and for our tiny GPT">
+<title>A model download is a folder with config, tokenizer and weights files, shown for a 7B model and for our tiny GPT</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+  </marker>
+  <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#10b981"/>
+  </marker>
+</defs>
+<rect width="860" height="560" rx="18" fill="#0f172a"/>
+<text x="430" y="42" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" fill="#f1f5f9" font-weight="700" text-anchor="middle" >What you actually download</text>
+<text x="430" y="66" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="400" text-anchor="middle" >A model is a folder of ordinary files: settings, a tokenizer, and the weights.</text>
+<rect x="30" y="90" width="430" height="380" rx="14" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="50" y="116" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">A REAL 7B MODEL (FP16)</text>
+<text x="50" y="136" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#94a3b8" font-weight="400" text-anchor="start" >e.g. a Llama-style model on Hugging Face</text>
+<path d="M50,156 h14 l6,6 v18 h-20 z" fill="none" stroke="#3b82f6" stroke-width="1.6"/><path d="M64,156 v6 h6" fill="none" stroke="#3b82f6" stroke-width="1.6"/>
+<text x="82" y="169" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="start" >config.json</text>
+<text x="440" y="169" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#3b82f6" font-weight="600" text-anchor="end" >~0.6 KB</text>
+<text x="82" y="187" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >the shape: layers, heads, vector size</text>
+<path d="M50,200 h14 l6,6 v18 h-20 z" fill="none" stroke="#3b82f6" stroke-width="1.6"/><path d="M64,200 v6 h6" fill="none" stroke="#3b82f6" stroke-width="1.6"/>
+<text x="82" y="213" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="start" >generation_config.json</text>
+<text x="440" y="213" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#3b82f6" font-weight="600" text-anchor="end" >~0.2 KB</text>
+<text x="82" y="231" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >default settings for writing text</text>
+<path d="M50,244 h14 l6,6 v18 h-20 z" fill="none" stroke="#10b981" stroke-width="1.6"/><path d="M64,244 v6 h6" fill="none" stroke="#10b981" stroke-width="1.6"/>
+<text x="82" y="257" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="start" >tokenizer.json</text>
+<text x="440" y="257" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#10b981" font-weight="600" text-anchor="end" >~1.8 MB</text>
+<text x="82" y="275" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >the token dictionary</text>
+<path d="M50,288 h14 l6,6 v18 h-20 z" fill="none" stroke="#10b981" stroke-width="1.6"/><path d="M64,288 v6 h6" fill="none" stroke="#10b981" stroke-width="1.6"/>
+<text x="82" y="301" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="start" >tokenizer_config.json</text>
+<text x="440" y="301" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#10b981" font-weight="600" text-anchor="end" >~1 KB</text>
+<text x="82" y="319" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >tokenizer settings, chat template</text>
+<path d="M50,332 h14 l6,6 v18 h-20 z" fill="none" stroke="#f97316" stroke-width="1.6"/><path d="M64,332 v6 h6" fill="none" stroke="#f97316" stroke-width="1.6"/>
+<text x="82" y="345" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="start" >model-00001-of-00002.safetensors</text>
+<text x="440" y="345" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f97316" font-weight="600" text-anchor="end" >9.98 GB</text>
+<text x="82" y="363" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >weights, part 1</text>
+<path d="M50,376 h14 l6,6 v18 h-20 z" fill="none" stroke="#f97316" stroke-width="1.6"/><path d="M64,376 v6 h6" fill="none" stroke="#f97316" stroke-width="1.6"/>
+<text x="82" y="389" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="start" >model-00002-of-00002.safetensors</text>
+<text x="440" y="389" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f97316" font-weight="600" text-anchor="end" >3.50 GB</text>
+<text x="82" y="407" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >weights, part 2</text>
+<path d="M50,420 h14 l6,6 v18 h-20 z" fill="none" stroke="#f97316" stroke-width="1.6"/><path d="M64,420 v6 h6" fill="none" stroke="#f97316" stroke-width="1.6"/>
+<text x="82" y="433" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="start" >model.safetensors.index.json</text>
+<text x="440" y="433" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f97316" font-weight="600" text-anchor="end" >~27 KB</text>
+<text x="82" y="451" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >which tensor is in which part</text>
+<rect x="480" y="90" width="350" height="380" rx="14" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="500" y="116" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">OUR TINY GPT (LECTURE 08)</text>
+<text x="500" y="136" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#94a3b8" font-weight="400" text-anchor="start" >the same idea, just tiny</text>
+<path d="M500,156 h14 l6,6 v18 h-20 z" fill="none" stroke="#3b82f6" stroke-width="1.6"/><path d="M514,156 v6 h6" fill="none" stroke="#3b82f6" stroke-width="1.6"/>
+<text x="532" y="169" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="start" >config.json</text>
+<text x="810" y="169" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#3b82f6" font-weight="600" text-anchor="end" >89 B</text>
+<text x="532" y="187" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >vocab 24, 2 layers, 4 heads, 64 numbers</text>
+<path d="M500,200 h14 l6,6 v18 h-20 z" fill="none" stroke="#10b981" stroke-width="1.6"/><path d="M514,200 v6 h6" fill="none" stroke="#10b981" stroke-width="1.6"/>
+<text x="532" y="213" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="start" >vocab.json</text>
+<text x="810" y="213" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#10b981" font-weight="600" text-anchor="end" >257 B</text>
+<text x="532" y="231" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >our tokenizer: one token per character</text>
+<path d="M500,244 h14 l6,6 v18 h-20 z" fill="none" stroke="#f97316" stroke-width="1.6"/><path d="M514,244 v6 h6" fill="none" stroke="#f97316" stroke-width="1.6"/>
+<text x="532" y="257" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="start" >model.safetensors</text>
+<text x="810" y="257" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f97316" font-weight="600" text-anchor="end" >423,328 B</text>
+<text x="532" y="275" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >all 105,216 learned numbers</text>
+<text x="500" y="330" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >Same three kinds of file:</text>
+<text x="500" y="348" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >settings + tokenizer + weights.</text>
+<text x="500" y="366" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" ></text>
+<text x="500" y="384" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >Big models split the weights</text>
+<text x="500" y="402" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >into several “shard” files plus</text>
+<text x="500" y="420" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >an index that says which is where.</text>
+<rect x="140" y="498" width="14" height="14" rx="3" fill="#3b82f6"/>
+<text x="162" y="510" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="400" text-anchor="start" >settings</text>
+<rect x="340" y="498" width="14" height="14" rx="3" fill="#10b981"/>
+<text x="362" y="510" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="400" text-anchor="start" >tokenizer</text>
+<rect x="540" y="498" width="14" height="14" rx="3" fill="#f97316"/>
+<text x="562" y="510" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="400" text-anchor="start" >weights (99%+ of the size)</text>
+<text x="430" y="540" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#64748b" font-weight="400" text-anchor="middle" >Sizes for the 7B model are approximate.</text>
+</svg>

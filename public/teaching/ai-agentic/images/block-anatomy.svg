@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 720" width="760" height="720" role="img" aria-label="One transformer block: LayerNorm then multi-head attention added back to the residual stream, then LayerNorm then feed-forward network added back again">
+<title>One transformer block: LayerNorm then multi-head attention added back to the residual stream, then LayerNorm then feed-forward network added back again</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+  </marker>
+  <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#10b981"/>
+  </marker>
+</defs>
+<rect width="760" height="720" rx="18" fill="#0f172a"/>
+<text x="380" y="42" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" fill="#f1f5f9" font-weight="700" text-anchor="middle" >Inside one transformer block (GPT-2 / GPT-3 style)</text>
+<text x="380" y="66" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="400" text-anchor="middle" >Two sub-layers. Each one gets its own LayerNorm and a “+” shortcut back to the main stream.</text>
+<rect x="60" y="88" width="220" height="50" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="170" y="110" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="middle" >Input table</text>
+<text x="170" y="128" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="middle" >5 × 12,288 · one row per token</text>
+<line x1="170" y1="138" x2="170" y2="320" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<circle cx="170" cy="334" r="14" fill="#0f172a" stroke="#10b981" stroke-width="2"/><text x="170" y="340" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" fill="#10b981" font-weight="800" text-anchor="middle" >+</text>
+<line x1="170" y1="348" x2="170" y2="548" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<circle cx="170" cy="562" r="14" fill="#0f172a" stroke="#10b981" stroke-width="2"/><text x="170" y="568" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" fill="#10b981" font-weight="800" text-anchor="middle" >+</text>
+<line x1="170" y1="576" x2="170" y2="618" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<text x="40" y="350" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#10b981" font-weight="700" text-anchor="middle" letter-spacing="1.2" transform="rotate(-90 40 350)">RESIDUAL STREAM · the main highway</text>
+<circle cx="170" cy="176" r="5" fill="#94a3b8"/>
+<line x1="170" y1="176" x2="318" y2="176" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<text x="244" y="168" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#64748b" font-weight="400" text-anchor="middle" >copy</text>
+<rect x="320" y="154" width="300" height="44" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="470" y="176" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="middle" >LayerNorm 1</text>
+<text x="470" y="192" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="middle" >tidy each row’s numbers</text>
+<line x1="470" y1="198" x2="470" y2="220" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="320" y="222" width="300" height="72" rx="12" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="470" y="250" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#ede9fe" font-weight="700" text-anchor="middle" >Multi-head self-attention</text>
+<text x="470" y="270" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#c4b5fd" font-weight="400" text-anchor="middle" >tokens look at earlier tokens</text>
+<text x="470" y="285" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#c4b5fd" font-weight="400" text-anchor="middle" >(Lecture 5)</text>
+<path d="M470,294 V334 H186" fill="none" stroke="#8b5cf6" stroke-width="2" marker-end="url(#arr)"/>
+<text x="330" y="326" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#c4b5fd" font-weight="500" text-anchor="middle" >attention’s edit</text>
+<text x="192" y="372" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#d1fae5" font-weight="600" text-anchor="start" >① row = row + attention’s edit</text>
+<circle cx="170" cy="410" r="5" fill="#94a3b8"/>
+<line x1="170" y1="410" x2="318" y2="410" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<text x="244" y="402" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#64748b" font-weight="400" text-anchor="middle" >copy</text>
+<rect x="320" y="388" width="300" height="44" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="470" y="410" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="middle" >LayerNorm 2</text>
+<text x="470" y="426" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="middle" >tidy each row’s numbers</text>
+<line x1="470" y1="432" x2="470" y2="454" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="320" y="456" width="300" height="72" rx="12" fill="#431407" stroke="#f97316" stroke-width="1.5" />
+<text x="470" y="484" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#ffedd5" font-weight="700" text-anchor="middle" >Feed-forward network</text>
+<text x="470" y="503" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#fed7aa" font-weight="400" text-anchor="middle" >each row thinks on its own</text>
+<text x="470" y="518" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#fed7aa" font-weight="400" text-anchor="middle" >12,288 → 49,152 → 12,288</text>
+<path d="M470,528 V562 H186" fill="none" stroke="#f97316" stroke-width="2" marker-end="url(#arr)"/>
+<text x="330" y="554" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#fed7aa" font-weight="500" text-anchor="middle" >feed-forward’s edit</text>
+<text x="192" y="600" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#d1fae5" font-weight="600" text-anchor="start" >② row = row + feed-forward’s edit</text>
+<rect x="60" y="620" width="220" height="56" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="170" y="643" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="middle" >Output table</text>
+<text x="170" y="662" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="middle" >5 × 12,288 · same shape, richer</text>
+<rect x="320" y="620" width="400" height="56" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="340" y="643" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#f1f5f9" font-weight="500" text-anchor="start" >x = x + Attention( LayerNorm1(x) )</text>
+<text x="340" y="664" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#f1f5f9" font-weight="500" text-anchor="start" >x = x + FFN( LayerNorm2(x) )</text>
+</svg>

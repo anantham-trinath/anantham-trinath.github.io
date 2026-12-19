@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" width="860" height="560" role="img" aria-label="Workflow: tiny_gpt.py trains and saves a tiny-gpt folder with config.json, vocab.json and model.safetensors; run_saved.py loads it and generates text; inspect_model.py reads the raw bytes">
+<title>Workflow: tiny_gpt.py trains and saves a tiny-gpt folder with config.json, vocab.json and model.safetensors; run_saved.py loads it and generates text; inspect_model.py reads the raw bytes</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+  </marker>
+  <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#10b981"/>
+  </marker>
+</defs>
+<rect width="860" height="560" rx="18" fill="#0f172a"/>
+<text x="430" y="42" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" fill="#f1f5f9" font-weight="700" text-anchor="middle" >Three small scripts, one model folder</text>
+<text x="430" y="66" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="400" text-anchor="middle" >Train once, save the numbers to files, then load and run them as often as you like.</text>
+<rect x="30" y="110" width="230" height="190" rx="12" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="50" y="136" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">STEP 1 · TRAIN</text>
+<text x="50" y="164" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" fill="#ede9fe" font-weight="700" text-anchor="start" >tiny_gpt.py</text>
+<text x="50" y="192" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#c4b5fd" font-weight="400" text-anchor="start" >• builds the model</text>
+<text x="50" y="211" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#c4b5fd" font-weight="400" text-anchor="start" >• trains 1,500 steps</text>
+<text x="50" y="230" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#c4b5fd" font-weight="400" text-anchor="start" >  (≈ 20 s on a laptop)</text>
+<text x="50" y="249" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#c4b5fd" font-weight="400" text-anchor="start" >• saves 3 files</text>
+<line x1="260" y1="205" x2="312" y2="205" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="314" y="100" width="250" height="210" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="334" y="126" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">THE MODEL FOLDER</text>
+<text x="334" y="154" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" fill="#f1f5f9" font-weight="700" text-anchor="start" >tiny-gpt/</text>
+<rect x="330" y="172" width="218" height="38" rx="8" fill="#0f172a" stroke="#475569" stroke-width="1.5" />
+<text x="342" y="188" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="600" text-anchor="start" >config.json</text>
+<text x="342" y="203" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" fill="#94a3b8" font-weight="400" text-anchor="start" >89 bytes · the model’s shape</text>
+<rect x="330" y="216" width="218" height="38" rx="8" fill="#0f172a" stroke="#475569" stroke-width="1.5" />
+<text x="342" y="232" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="600" text-anchor="start" >vocab.json</text>
+<text x="342" y="247" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" fill="#94a3b8" font-weight="400" text-anchor="start" >257 bytes · the tokenizer</text>
+<rect x="330" y="260" width="218" height="38" rx="8" fill="#431407" stroke="#f97316" stroke-width="1.5" />
+<text x="342" y="276" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#fed7aa" font-weight="600" text-anchor="start" >model.safetensors</text>
+<text x="342" y="291" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" fill="#94a3b8" font-weight="400" text-anchor="start" >423,328 bytes · 105,216 learned numbers</text>
+<path d="M564,175 H600 V160 H624" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M564,250 H600 V300 H624" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="626" y="100" width="204" height="120" rx="12" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<text x="642" y="124" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">STEP 2 · RUN</text>
+<text x="642" y="150" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#d1fae5" font-weight="700" text-anchor="start" >run_saved.py</text>
+<text x="642" y="174" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#a7f3d0" font-weight="400" text-anchor="start" >loads the 3 files,</text>
+<text x="642" y="192" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#a7f3d0" font-weight="400" text-anchor="start" >writes the answer</text>
+<text x="642" y="210" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#a7f3d0" font-weight="400" text-anchor="start" >no training at all</text>
+<rect x="626" y="240" width="204" height="120" rx="12" fill="#0c2a4a" stroke="#3b82f6" stroke-width="1.5" />
+<text x="642" y="264" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">STEP 3 · LOOK INSIDE</text>
+<text x="642" y="290" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#dbeafe" font-weight="700" text-anchor="start" >inspect_model.py</text>
+<text x="642" y="314" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#bfdbfe" font-weight="400" text-anchor="start" >reads the raw bytes</text>
+<text x="642" y="332" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#bfdbfe" font-weight="400" text-anchor="start" >with plain Python</text>
+<text x="642" y="350" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#bfdbfe" font-weight="400" text-anchor="start" >(Lecture 8)</text>
+<rect x="30" y="384" width="800" height="150" rx="12" fill="#020617" stroke="#334155" stroke-width="1.5" />
+<text x="50" y="408" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">WHAT YOU SEE IN THE TERMINAL</text>
+<text x="50" y="436" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#f1f5f9" font-weight="500" text-anchor="start" >$ python tiny_gpt.py</text>
+<text x="50" y="460" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#10b981" font-weight="500" text-anchor="start" >after training:  'the capital of india is new delhi.\n'</text>
+<text x="50" y="484" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#f1f5f9" font-weight="500" text-anchor="start" >$ python run_saved.py "the capital of kenya is"</text>
+<text x="50" y="508" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#10b981" font-weight="500" text-anchor="start" >the capital of kenya is nairobi.</text>
+</svg>

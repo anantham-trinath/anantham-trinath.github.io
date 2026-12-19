@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 700" width="860" height="700" role="img" aria-label="Training loop: forward pass, measure the loss, backward pass to compute gradients, update the weights, repeat">
+<title>Training loop: forward pass, measure the loss, backward pass to compute gradients, update the weights, repeat</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+  </marker>
+  <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#10b981"/>
+  </marker>
+</defs>
+<rect width="860" height="700" rx="18" fill="#0f172a"/>
+<text x="430.0" y="42" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" fill="#f1f5f9" font-weight="700" text-anchor="middle" >The training loop: one training step</text>
+<text x="430.0" y="66" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="400" text-anchor="middle" >Repeated again and again (about 94,000 times for GPT-3). Each step makes the model a little less wrong.</text>
+<rect x="290" y="92" width="280" height="136" rx="14" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="308" y="118" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#c4b5fd" font-weight="700" text-anchor="start" letter-spacing="1.2">STEP 1</text>
+<text x="308" y="142" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" >Forward pass</text>
+<text x="308" y="164" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#c4b5fd" font-weight="400" text-anchor="start" >Feed a batch of text in.</text>
+<text x="308" y="181" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#c4b5fd" font-weight="400" text-anchor="start" >Predict the next token everywhere.</text>
+<text x="308" y="214" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#ffffff" font-weight="600" text-anchor="start" >“…on the” → mat: 20%</text>
+<rect x="566" y="272" width="274" height="136" rx="14" fill="#431407" stroke="#f97316" stroke-width="1.5" />
+<text x="584" y="298" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#fed7aa" font-weight="700" text-anchor="start" letter-spacing="1.2">STEP 2</text>
+<text x="584" y="322" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" >Measure the loss</text>
+<text x="584" y="344" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#fed7aa" font-weight="400" text-anchor="start" >Compare with the real next tokens.</text>
+<text x="584" y="361" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#fed7aa" font-weight="400" text-anchor="start" >One number: how wrong were we?</text>
+<text x="584" y="394" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#ffffff" font-weight="600" text-anchor="start" >loss = −ln(0.20) = 1.61</text>
+<rect x="290" y="452" width="280" height="136" rx="14" fill="#0c2a4d" stroke="#3b82f6" stroke-width="1.5" />
+<text x="308" y="478" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#dbeafe" font-weight="700" text-anchor="start" letter-spacing="1.2">STEP 3</text>
+<text x="308" y="502" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" >Backward pass</text>
+<text x="308" y="524" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#dbeafe" font-weight="400" text-anchor="start" >Backpropagation: work backwards</text>
+<text x="308" y="541" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#dbeafe" font-weight="400" text-anchor="start" >through every layer to get a gradient</text>
+<text x="308" y="574" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#ffffff" font-weight="600" text-anchor="start" >one gradient per weight</text>
+<rect x="20" y="272" width="274" height="136" rx="14" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<text x="38" y="298" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#a7f3d0" font-weight="700" text-anchor="start" letter-spacing="1.2">STEP 4</text>
+<text x="38" y="322" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#ffffff" font-weight="700" text-anchor="start" >Update the weights</text>
+<text x="38" y="344" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#a7f3d0" font-weight="400" text-anchor="start" >Optimizer nudges every weight</text>
+<text x="38" y="361" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#a7f3d0" font-weight="400" text-anchor="start" >a tiny step “downhill”.</text>
+<text x="38" y="394" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#ffffff" font-weight="600" text-anchor="start" >w ← w − lr × gradient</text>
+<path d="M570,160 Q703,160 703,266" fill="none" stroke="#94a3b8" stroke-width="2"  marker-end="url(#arr)"/>
+<path d="M703,408 Q703,520 576,520" fill="none" stroke="#94a3b8" stroke-width="2"  marker-end="url(#arr)"/>
+<path d="M290,520 Q157,520 157,414" fill="none" stroke="#94a3b8" stroke-width="2"  marker-end="url(#arr)"/>
+<path d="M157,272 Q157,160 284,160" fill="none" stroke="#94a3b8" stroke-width="2"  marker-end="url(#arr)"/>
+<circle cx="430" cy="340" r="78" fill="#0b1220" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="430" y="326" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#f1f5f9" font-weight="700" text-anchor="middle" >repeat</text>
+<text x="430" y="348" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#94a3b8" font-weight="500" text-anchor="middle" >≈ 94,000 steps</text>
+<text x="430" y="366" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#94a3b8" font-weight="500" text-anchor="middle" >for GPT-3</text>
+<rect x="20" y="612" width="820" height="70" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="40" y="638" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="start" >Next time the model sees “…on the”, “mat” might get 21% instead of 20%.</text>
+<text x="40" y="662" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#94a3b8" font-weight="400" text-anchor="start" >Tiny improvements × many steps = a capable model. (Percentages are illustrative.)</text>
+</svg>

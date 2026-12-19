@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 520" width="860" height="520" role="img" aria-label="Prefill reads all five prompt tokens in one parallel pass and produces New; decode then adds one token per step: Delhi, a full stop, then the end token">
+<title>Prefill reads all five prompt tokens in one parallel pass and produces New; decode then adds one token per step: Delhi, a full stop, then the end token</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+  </marker>
+  <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#10b981"/>
+  </marker>
+</defs>
+<rect width="860" height="520" rx="18" fill="#0f172a"/>
+<text x="430" y="42" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" fill="#f1f5f9" font-weight="700" text-anchor="middle" >Two phases: prefill, then decode</text>
+<text x="430" y="66" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="400" text-anchor="middle" >Prompt: “The capital of India is”  →  answer: “New Delhi.”</text>
+<rect x="30" y="100" width="320" height="160" rx="12" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="46" y="124" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#ede9fe" font-weight="700" text-anchor="start" letter-spacing="1">PREFILL · one pass</text>
+<rect x="58.0" y="140" width="44" height="28" rx="8" fill="#3b0764" stroke="#6d28d9" stroke-width="1.5" /><text x="80.0" y="158.64285714285714" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#ede9fe" font-weight="600" text-anchor="middle" >The</text>
+<rect x="110.0" y="140" width="66" height="28" rx="8" fill="#3b0764" stroke="#6d28d9" stroke-width="1.5" /><text x="143.0" y="158.64285714285714" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#ede9fe" font-weight="600" text-anchor="middle" >capital</text>
+<rect x="184.0" y="140" width="34" height="28" rx="8" fill="#3b0764" stroke="#6d28d9" stroke-width="1.5" /><text x="201.0" y="158.64285714285714" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#ede9fe" font-weight="600" text-anchor="middle" >of</text>
+<rect x="226.0" y="140" width="54" height="28" rx="8" fill="#3b0764" stroke="#6d28d9" stroke-width="1.5" /><text x="253.0" y="158.64285714285714" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#ede9fe" font-weight="600" text-anchor="middle" >India</text>
+<rect x="288.0" y="140" width="34" height="28" rx="8" fill="#3b0764" stroke="#6d28d9" stroke-width="1.5" /><text x="305.0" y="158.64285714285714" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#ede9fe" font-weight="600" text-anchor="middle" >is</text>
+<text x="190" y="188" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#c4b5fd" font-weight="400" text-anchor="middle" >all 5 prompt tokens at the same time</text>
+<line x1="190" y1="194" x2="190" y2="216" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="150.0" y="218" width="80" height="30" rx="15.0" fill="#064e3b" stroke="#10b981" stroke-width="1.5" /><text x="190" y="238.0" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#d1fae5" font-weight="700" text-anchor="middle" >New</text>
+<rect x="390" y="100" width="130" height="160" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="455" y="124" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="middle" letter-spacing="1">DECODE · STEP 1</text>
+<rect x="420" y="140" width="70" height="28" rx="8" fill="#334155" stroke="#475569" stroke-width="1.5" /><text x="455.0" y="158.64285714285714" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="middle" >New</text>
+<text x="455" y="188" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="middle" >only 1 new token</text>
+<line x1="455" y1="194" x2="455" y2="216" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="415.0" y="218" width="80" height="30" rx="15.0" fill="#064e3b" stroke="#10b981" stroke-width="1.5" /><text x="455" y="238.0" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#d1fae5" font-weight="700" text-anchor="middle" >Delhi</text>
+<rect x="545" y="100" width="130" height="160" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="610" y="124" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="middle" letter-spacing="1">DECODE · STEP 2</text>
+<rect x="575" y="140" width="70" height="28" rx="8" fill="#334155" stroke="#475569" stroke-width="1.5" /><text x="610.0" y="158.64285714285714" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="middle" >Delhi</text>
+<text x="610" y="188" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="middle" >only 1 new token</text>
+<line x1="610" y1="194" x2="610" y2="216" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="570.0" y="218" width="80" height="30" rx="15.0" fill="#064e3b" stroke="#10b981" stroke-width="1.5" /><text x="610" y="238.0" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#d1fae5" font-weight="700" text-anchor="middle" >.</text>
+<rect x="700" y="100" width="130" height="160" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="765" y="124" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="middle" letter-spacing="1">DECODE · STEP 3</text>
+<rect x="730" y="140" width="70" height="28" rx="8" fill="#334155" stroke="#475569" stroke-width="1.5" /><text x="765.0" y="158.64285714285714" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="middle" >.</text>
+<text x="765" y="188" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="middle" >only 1 new token</text>
+<line x1="765" y1="194" x2="765" y2="216" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="725.0" y="218" width="80" height="30" rx="15.0" fill="#064e3b" stroke="#10b981" stroke-width="1.5" /><text x="765" y="238.0" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#d1fae5" font-weight="700" text-anchor="middle" >&lt;end&gt;</text>
+<path d="M230,233 H372 V154 H418" fill="none" stroke="#10b981" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<path d="M495,233 H527 V154 H573" fill="none" stroke="#10b981" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<path d="M650,233 H682 V154 H728" fill="none" stroke="#10b981" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<line x1="30" y1="294" x2="836" y2="294" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<text x="836" y="314" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="500" text-anchor="end" >time</text>
+<path d="M30,284 V290 H350 V284" fill="none" stroke="#8b5cf6" stroke-width="1.5"/>
+<text x="190" y="278" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#c4b5fd" font-weight="500" text-anchor="middle" >one big parallel step</text>
+<path d="M390,284 V290 H830 V284" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="610" y="278" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#cbd5e1" font-weight="500" text-anchor="middle" >small steps, one after another (each must wait for the previous one)</text>
+<rect x="30" y="324" width="800" height="150" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="50" y="352" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#94a3b8" font-weight="600" text-anchor="start" ></text>
+<text x="190" y="352" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#ede9fe" font-weight="700" text-anchor="start" >Prefill</text>
+<text x="500" y="352" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="700" text-anchor="start" >Decode</text>
+<line x1="46" y1="361" x2="814" y2="361" stroke="#334155" stroke-width="1"/>
+<text x="50" y="380" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#94a3b8" font-weight="600" text-anchor="start" >Input</text>
+<text x="190" y="380" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="400" text-anchor="start" >the whole prompt</text>
+<text x="500" y="380" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="400" text-anchor="start" >only the newest token</text>
+<text x="50" y="408" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#94a3b8" font-weight="600" text-anchor="start" >Parallel?</text>
+<text x="190" y="408" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="400" text-anchor="start" >yes, all tokens at once</text>
+<text x="500" y="408" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="400" text-anchor="start" >no, strictly one by one</text>
+<text x="50" y="436" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#94a3b8" font-weight="600" text-anchor="start" >How often</text>
+<text x="190" y="436" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="400" text-anchor="start" >once per request</text>
+<text x="500" y="436" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="400" text-anchor="start" >once per output token</text>
+<text x="50" y="464" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#94a3b8" font-weight="600" text-anchor="start" >Speed feel</text>
+<text x="190" y="464" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="400" text-anchor="start" >fast, sets time to first token</text>
+<text x="500" y="464" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="400" text-anchor="start" >sets how fast text streams</text>
+</svg>

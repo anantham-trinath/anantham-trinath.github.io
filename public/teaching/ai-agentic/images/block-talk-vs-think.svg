@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" width="760" height="500" role="img" aria-label="Attention lets tokens exchange information between rows, while the feed-forward network processes each token's row on its own">
+<title>Attention lets tokens exchange information between rows, while the feed-forward network processes each token's row on its own</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+  </marker>
+  <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#10b981"/>
+  </marker>
+</defs>
+<rect width="760" height="500" rx="18" fill="#0f172a"/>
+<text x="380" y="42" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" fill="#f1f5f9" font-weight="700" text-anchor="middle" >Attention talks, feed-forward thinks</text>
+<text x="380" y="66" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="400" text-anchor="middle" >The two halves of every block do very different jobs.</text>
+<rect x="30" y="90" width="340" height="310" rx="14" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="200" y="118" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#ede9fe" font-weight="800" text-anchor="middle" >Attention = tokens TALK</text>
+<text x="200" y="138" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#c4b5fd" font-weight="400" text-anchor="middle" >information moves BETWEEN rows</text>
+<rect x="77.0" y="290" width="40" height="26" rx="7" fill="#334155" stroke="#475569" stroke-width="1.5" />
+<text x="97.0" y="308" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="600" text-anchor="middle" >The</text>
+<rect x="125.0" y="290" width="64" height="26" rx="7" fill="#334155" stroke="#475569" stroke-width="1.5" />
+<text x="157.0" y="308" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="600" text-anchor="middle" >capital</text>
+<rect x="197.0" y="290" width="30" height="26" rx="7" fill="#334155" stroke="#475569" stroke-width="1.5" />
+<text x="212.0" y="308" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="600" text-anchor="middle" >of</text>
+<rect x="235.0" y="290" width="50" height="26" rx="7" fill="#334155" stroke="#475569" stroke-width="1.5" />
+<text x="260.0" y="308" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="600" text-anchor="middle" >India</text>
+<rect x="293.0" y="290" width="30" height="26" rx="7" fill="rgba(249,115,22,0.25)" stroke="#f97316" stroke-width="1.5" />
+<text x="308.0" y="308" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#fed7aa" font-weight="600" text-anchor="middle" >is</text>
+<path d="M97.0,288 Q202.5,153.1 308.0,288" fill="none" stroke="#c4b5fd" stroke-width="1.2" stroke-opacity="0.53"/>
+<path d="M157.0,288 Q232.5,180.1 308.0,288" fill="none" stroke="#c4b5fd" stroke-width="4.5" stroke-opacity="1.00"/>
+<path d="M212.0,288 Q260.0,204.8 308.0,288" fill="none" stroke="#c4b5fd" stroke-width="1.0" stroke-opacity="0.50"/>
+<path d="M260.0,288 Q284.0,226.4 308.0,288" fill="none" stroke="#c4b5fd" stroke-width="4.5" stroke-opacity="1.00"/>
+<text x="200" y="344" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#ede9fe" font-weight="400" text-anchor="middle" >“is” pulls in meaning from</text>
+<text x="200" y="362" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#ede9fe" font-weight="400" text-anchor="middle" >“capital” and “India” (thick lines)</text>
+<rect x="390" y="90" width="340" height="310" rx="14" fill="#431407" stroke="#f97316" stroke-width="1.5" />
+<text x="560" y="118" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#ffedd5" font-weight="800" text-anchor="middle" >Feed-forward = each token THINKS</text>
+<text x="560" y="138" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#fed7aa" font-weight="400" text-anchor="middle" >no information moves between rows</text>
+<rect x="437.0" y="290" width="40" height="26" rx="7" fill="#334155" stroke="#475569" stroke-width="1.5" />
+<text x="457.0" y="308" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="600" text-anchor="middle" >The</text>
+<rect x="485.0" y="290" width="64" height="26" rx="7" fill="#334155" stroke="#475569" stroke-width="1.5" />
+<text x="517.0" y="308" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="600" text-anchor="middle" >capital</text>
+<rect x="557.0" y="290" width="30" height="26" rx="7" fill="#334155" stroke="#475569" stroke-width="1.5" />
+<text x="572.0" y="308" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="600" text-anchor="middle" >of</text>
+<rect x="595.0" y="290" width="50" height="26" rx="7" fill="#334155" stroke="#475569" stroke-width="1.5" />
+<text x="620.0" y="308" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="600" text-anchor="middle" >India</text>
+<rect x="653.0" y="290" width="30" height="26" rx="7" fill="rgba(249,115,22,0.25)" stroke="#f97316" stroke-width="1.5" />
+<text x="668.0" y="308" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#fed7aa" font-weight="600" text-anchor="middle" >is</text>
+<rect x="437.0" y="200" width="40" height="34" rx="7" fill="#7c2d12" stroke="#f97316" stroke-width="1.5" />
+<text x="457.0" y="222" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" fill="#ffedd5" font-weight="700" text-anchor="middle" >FFN</text>
+<line x1="457.0" y1="288" x2="457.0" y2="238" stroke="#f97316" stroke-width="2" marker-end="url(#arr)" />
+<rect x="497.0" y="200" width="40" height="34" rx="7" fill="#7c2d12" stroke="#f97316" stroke-width="1.5" />
+<text x="517.0" y="222" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" fill="#ffedd5" font-weight="700" text-anchor="middle" >FFN</text>
+<line x1="517.0" y1="288" x2="517.0" y2="238" stroke="#f97316" stroke-width="2" marker-end="url(#arr)" />
+<rect x="552.0" y="200" width="40" height="34" rx="7" fill="#7c2d12" stroke="#f97316" stroke-width="1.5" />
+<text x="572.0" y="222" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" fill="#ffedd5" font-weight="700" text-anchor="middle" >FFN</text>
+<line x1="572.0" y1="288" x2="572.0" y2="238" stroke="#f97316" stroke-width="2" marker-end="url(#arr)" />
+<rect x="600.0" y="200" width="40" height="34" rx="7" fill="#7c2d12" stroke="#f97316" stroke-width="1.5" />
+<text x="620.0" y="222" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" fill="#ffedd5" font-weight="700" text-anchor="middle" >FFN</text>
+<line x1="620.0" y1="288" x2="620.0" y2="238" stroke="#f97316" stroke-width="2" marker-end="url(#arr)" />
+<rect x="648.0" y="200" width="40" height="34" rx="7" fill="#7c2d12" stroke="#f97316" stroke-width="1.5" />
+<text x="668.0" y="222" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" fill="#ffedd5" font-weight="700" text-anchor="middle" >FFN</text>
+<line x1="668.0" y1="288" x2="668.0" y2="238" stroke="#f97316" stroke-width="2" marker-end="url(#arr)" />
+<text x="560" y="344" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#ffedd5" font-weight="400" text-anchor="middle" >the same small network runs on</text>
+<text x="560" y="362" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#ffedd5" font-weight="400" text-anchor="middle" >every row, one row at a time</text>
+<rect x="30" y="420" width="700" height="54" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="380" y="453" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#f1f5f9" font-weight="700" text-anchor="middle" >One block = talk, then think.  GPT-3 repeats this 96 times.</text>
+</svg>

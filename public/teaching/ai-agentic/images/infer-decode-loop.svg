@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 600" width="760" height="600" role="img" aria-label="Decode loop: the model runs a step, produces probabilities, the sampler picks a token, then it checks the stop rules: end token, max tokens or stop string. If not stopping, the token is appended and streamed and the loop repeats">
+<title>Decode loop: the model runs a step, produces probabilities, the sampler picks a token, then it checks the stop rules: end token, max tokens or stop string. If not stopping, the token is appended and streamed and the loop repeats</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+  </marker>
+  <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#10b981"/>
+  </marker>
+</defs>
+<rect width="760" height="600" rx="18" fill="#0f172a"/>
+<text x="380" y="42" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" fill="#f1f5f9" font-weight="700" text-anchor="middle" >The decode loop: when does the model stop?</text>
+<text x="380" y="66" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="400" text-anchor="middle" >One trip round the loop = one new token</text>
+<rect x="110" y="92" width="300" height="56" rx="12" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="260" y="116" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#ede9fe" font-weight="700" text-anchor="middle" >Model runs one decode step</text>
+<text x="260" y="135" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#c4b5fd" font-weight="400" text-anchor="middle" >uses the KV cache + the newest token</text>
+<line x1="260" y1="148" x2="260" y2="174" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="110" y="176" width="300" height="56" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="260" y="200" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#f1f5f9" font-weight="600" text-anchor="middle" >Probabilities for the next token</text>
+<text x="260" y="219" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="middle" >New 84% · Delhi 8% · the 4% · …</text>
+<line x1="260" y1="232" x2="260" y2="258" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="110" y="260" width="300" height="56" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="260" y="284" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#f1f5f9" font-weight="600" text-anchor="middle" >Sampler picks one token</text>
+<text x="260" y="303" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#10b981" font-weight="600" text-anchor="middle" >picked: “New”</text>
+<line x1="260" y1="316" x2="260" y2="344" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<path d="M260,346 L370,396 L260,446 L150,396 Z" fill="#1e293b" stroke="#f97316" stroke-width="1.5"/>
+<text x="260" y="394" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#fed7aa" font-weight="700" text-anchor="middle" >Stop now?</text>
+<text x="260" y="413" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="middle" >check the 3 rules</text>
+<line x1="370" y1="396" x2="466" y2="396" stroke="#10b981" stroke-width="2" marker-end="url(#arrg)" />
+<text x="410" y="388" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#10b981" font-weight="700" text-anchor="middle" >yes</text>
+<rect x="468" y="368" width="262" height="56" rx="12" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<text x="599" y="392" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#d1fae5" font-weight="700" text-anchor="middle" >Done</text>
+<text x="599" y="411" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#a7f3d0" font-weight="400" text-anchor="middle" >answer complete</text>
+<line x1="260" y1="446" x2="260" y2="482" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<text x="272" y="468" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#94a3b8" font-weight="700" text-anchor="start" >no</text>
+<rect x="110" y="484" width="300" height="56" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="260" y="508" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#f1f5f9" font-weight="600" text-anchor="middle" >Append the token + stream it</text>
+<text x="260" y="527" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="middle" >“New” appears on your screen</text>
+<path d="M110,512 H62 V120 H106" fill="none" stroke="#10b981" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arrg)"/>
+<text x="48" y="316" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#10b981" font-weight="600" text-anchor="middle" transform="rotate(-90 48 316)">next step</text>
+<rect x="468" y="92" width="262" height="240" rx="12" fill="#1e293b" stroke="#f97316" stroke-width="1.5" />
+<text x="486" y="118" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#fed7aa" font-weight="700" text-anchor="start" letter-spacing="1.2">STOP WHEN ANY IS TRUE</text>
+<text x="486" y="148" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="700" text-anchor="start" >1. End token</text>
+<text x="486" y="167" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#cbd5e1" font-weight="400" text-anchor="start" >The model picks its special</text>
+<text x="486" y="183" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#cbd5e1" font-weight="400" text-anchor="start" >“end of answer” token.</text>
+<text x="486" y="210" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="700" text-anchor="start" >2. Max tokens reached</text>
+<text x="486" y="229" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#cbd5e1" font-weight="400" text-anchor="start" >A limit set by the app,</text>
+<text x="486" y="245" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#cbd5e1" font-weight="400" text-anchor="start" >e.g. at most 1,000 tokens.</text>
+<text x="486" y="272" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="700" text-anchor="start" >3. Stop string appears</text>
+<text x="486" y="291" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#cbd5e1" font-weight="400" text-anchor="start" >Text the app asked to stop</text>
+<text x="486" y="307" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#cbd5e1" font-weight="400" text-anchor="start" >at, e.g. “User:”.</text>
+<text x="380" y="582" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#64748b" font-weight="400" text-anchor="middle" >For “The capital of India is …” the loop runs for “New”, “Delhi”, “.” and stops at the end token.</text>
+</svg>

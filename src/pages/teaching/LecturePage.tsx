@@ -6,6 +6,7 @@ import { cn } from "@/lib/utils";
 import profile from "@/data/profile";
 import TeachingShell from "@/components/teaching/TeachingShell";
 import CourseMark from "@/components/teaching/CourseMark";
+import AuthorCard from "@/components/teaching/AuthorCard";
 import LectureMarkdown from "@/components/teaching/LectureMarkdown";
 import TableOfContents from "@/components/teaching/TableOfContents";
 import ReadingProgress from "@/components/teaching/ReadingProgress";
@@ -209,6 +210,13 @@ const LecturePage = () => {
               <span className="font-semibold">{next ? next.title : `Back to ${course.title}`}</span>
             </Link>
           </nav>
+
+          <section aria-labelledby="about-instructor" className="mt-10 max-w-[70ch] rounded-2xl border border-border bg-card p-5">
+            <h2 id="about-instructor" className="mb-4 font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground">
+              About the instructor
+            </h2>
+            <AuthorCard showBio />
+          </section>
         </article>
 
         <aside className="hidden lg:sticky lg:top-20 lg:block lg:max-h-[calc(100vh-6rem)] lg:self-start lg:overflow-auto">

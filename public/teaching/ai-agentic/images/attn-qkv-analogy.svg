@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" width="860" height="560" role="img" aria-label="Analogy: the query from bank is matched against the key of every earlier word, and the best match Money contributes most of its value">
+<title>Analogy: the query from bank is matched against the key of every earlier word, and the best match Money contributes most of its value</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+  </marker>
+  <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#10b981"/>
+  </marker>
+</defs>
+<rect width="860" height="560" rx="18" fill="#0f172a"/>
+<text x="430" y="42" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" fill="#f1f5f9" font-weight="700" text-anchor="middle" >Query, Key, Value: attention is a smart search</text>
+<text x="430" y="66" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="400" text-anchor="middle" >The word “bank” searches the earlier words, like searching a shelf of labelled books</text>
+<rect x="30" y="150" width="220" height="190" rx="14" fill="rgba(249,115,22,0.18)" stroke="#f97316" stroke-width="1.5" />
+<text x="48" y="176" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">QUERY · from “bank”</text>
+<text x="48" y="204" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#fed7aa" font-weight="500" text-anchor="start" >What am I looking for?</text>
+<text x="48" y="223" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#fed7aa" font-weight="500" text-anchor="start" ></text>
+<text x="48" y="242" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#fed7aa" font-weight="500" text-anchor="start" >“Is there a word before</text>
+<text x="48" y="261" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#fed7aa" font-weight="500" text-anchor="start" >me that tells me which</text>
+<text x="48" y="280" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#fed7aa" font-weight="500" text-anchor="start" >kind of bank I am?”</text>
+<text x="345" y="104" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="middle" >how well key matches</text>
+<text x="520" y="104" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#ede9fe" font-weight="700" text-anchor="middle" letter-spacing="1">KEY · the label</text>
+<text x="735" y="104" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#d1fae5" font-weight="700" text-anchor="middle" letter-spacing="1">VALUE · the content</text>
+<path d="M250,245 C270,245 268,158 288,158" fill="none" stroke="#f97316" stroke-width="6.2" stroke-opacity="0.80"/>
+<rect x="292" y="148" width="106" height="20" rx="5" fill="#1f2937"/>
+<rect x="292" y="148" width="79" height="20" rx="5" fill="#10b981"/>
+<text x="345" y="184" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="700" text-anchor="middle" >74.4%</text>
+<rect x="420" y="126" width="200" height="64" rx="10" fill="rgba(139,92,246,0.22)" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="436" y="148" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="start" >Money</text>
+<text x="436" y="170" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#ede9fe" font-weight="500" text-anchor="start" >“I am a money word”</text>
+<rect x="636" y="126" width="196" height="64" rx="10" fill="rgba(16,185,129,0.18)" stroke="#10b981" stroke-width="1.5" />
+<text x="650" y="151" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#d1fae5" font-weight="500" text-anchor="start" >meaning: finance, cash</text>
+<path d="M250,245 C270,245 268,258 288,258" fill="none" stroke="#f97316" stroke-width="1.3" stroke-opacity="0.38"/>
+<rect x="292" y="248" width="106" height="20" rx="5" fill="#1f2937"/>
+<rect x="292" y="248" width="5" height="20" rx="5" fill="#64748b"/>
+<text x="345" y="284" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="500" text-anchor="middle" >4.4%</text>
+<rect x="420" y="226" width="200" height="64" rx="10" fill="rgba(139,92,246,0.22)" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="436" y="248" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="start" >in</text>
+<text x="436" y="270" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#ede9fe" font-weight="500" text-anchor="start" >“I am a linking word”</text>
+<rect x="636" y="226" width="196" height="64" rx="10" fill="rgba(16,185,129,0.18)" stroke="#10b981" stroke-width="1.5" />
+<text x="650" y="251" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#d1fae5" font-weight="500" text-anchor="start" >meaning: inside / at</text>
+<path d="M250,245 C270,245 268,358 288,358" fill="none" stroke="#f97316" stroke-width="1.2" stroke-opacity="0.37"/>
+<rect x="292" y="348" width="106" height="20" rx="5" fill="#1f2937"/>
+<rect x="292" y="348" width="3" height="20" rx="5" fill="#64748b"/>
+<text x="345" y="384" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="500" text-anchor="middle" >3.1%</text>
+<rect x="420" y="326" width="200" height="64" rx="10" fill="rgba(139,92,246,0.22)" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="436" y="348" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="start" >the</text>
+<text x="436" y="370" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#ede9fe" font-weight="500" text-anchor="start" >“I point to a noun”</text>
+<rect x="636" y="326" width="196" height="64" rx="10" fill="rgba(16,185,129,0.18)" stroke="#10b981" stroke-width="1.5" />
+<text x="650" y="351" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#d1fae5" font-weight="500" text-anchor="start" >meaning: a specific thing</text>
+<path d="M250,245 C270,245 268,458 288,458" fill="none" stroke="#f97316" stroke-width="2.3" stroke-opacity="0.46"/>
+<rect x="292" y="448" width="106" height="20" rx="5" fill="#1f2937"/>
+<rect x="292" y="448" width="19" height="20" rx="5" fill="#64748b"/>
+<text x="345" y="484" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="500" text-anchor="middle" >18.1%</text>
+<rect x="420" y="426" width="200" height="64" rx="10" fill="rgba(139,92,246,0.22)" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="436" y="448" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="start" >bank</text>
+<text x="436" y="470" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#ede9fe" font-weight="500" text-anchor="start" >“I am a bank word”</text>
+<rect x="636" y="426" width="196" height="64" rx="10" fill="rgba(16,185,129,0.18)" stroke="#10b981" stroke-width="1.5" />
+<text x="650" y="451" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#d1fae5" font-weight="500" text-anchor="start" >meaning: money bank</text>
+<text x="650" y="468" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#d1fae5" font-weight="500" text-anchor="start" >or river bank?</text>
+<rect x="30" y="508" width="802" height="40" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="431" y="533" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="middle" >Result: “bank” takes 74.4% of Money’s VALUE, a little of the others → it now leans towards finance.</text>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 900" width="860" height="900" role="img" aria-label="Map from tiny_gpt.py classes to the transformer diagram, with tensor shapes for a 23-character prompt">
+<title>Map from tiny_gpt.py classes to the transformer diagram, with tensor shapes for a 23-character prompt</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+  </marker>
+  <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#10b981"/>
+  </marker>
+</defs>
+<rect width="860" height="900" rx="18" fill="#0f172a"/>
+<text x="430" y="42" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" fill="#f1f5f9" font-weight="700" text-anchor="middle" >Every class in the code is a box from the diagrams</text>
+<text x="430" y="66" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="400" text-anchor="middle" >Shapes for the prompt “the capital of india is” (23 characters = 23 tokens)</text>
+<text x="40" y="100" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">DIAGRAM BOX</text>
+<text x="430" y="100" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">CODE</text>
+<text x="680" y="100" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">SHAPE OUT</text>
+<rect x="40" y="112" width="360" height="52" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="56" y="134" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="start" >Tokenizer</text>
+<text x="56" y="152" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >one token per character</text>
+<text x="430" y="143" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="start" >encode(prompt)</text>
+<text x="680" y="143" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#94a3b8" font-weight="600" text-anchor="start" >1 × 23</text>
+<rect x="40" y="174" width="360" height="52" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="56" y="196" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="start" >Token embedding</text>
+<text x="56" y="214" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >table: 24 rows × 64 numbers</text>
+<text x="430" y="205" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="start" >self.wte</text>
+<text x="680" y="205" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#94a3b8" font-weight="600" text-anchor="start" >1 × 23 × 64</text>
+<rect x="40" y="236" width="360" height="52" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="56" y="258" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="start" >+ Position embedding</text>
+<text x="56" y="276" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >table: 32 rows × 64 numbers</text>
+<text x="430" y="267" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="start" >self.wpe</text>
+<text x="680" y="267" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#94a3b8" font-weight="600" text-anchor="start" >1 × 23 × 64</text>
+<rect x="28" y="302" width="804" height="364" rx="16" fill="none" stroke="#8b5cf6" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="46" y="326" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#c4b5fd" font-weight="700" text-anchor="start" >Block × 2  (n_layer = 2)</text>
+<text x="430" y="326" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#c4b5fd" font-weight="600" text-anchor="start" >for block in self.blocks:</text>
+<rect x="52" y="340" width="348" height="46" rx="10" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="68" y="362" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#ede9fe" font-weight="700" text-anchor="start" >LayerNorm 1</text>
+<text x="68" y="380" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#c4b5fd" font-weight="400" text-anchor="start" >tidy each row</text>
+<text x="430" y="371" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#ede9fe" font-weight="600" text-anchor="start" >block.ln_1</text>
+<text x="680" y="371" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#94a3b8" font-weight="600" text-anchor="start" >1 × 23 × 64</text>
+<rect x="52" y="394" width="348" height="46" rx="10" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="68" y="416" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#ede9fe" font-weight="700" text-anchor="start" >Q, K, V in one go</text>
+<text x="68" y="434" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#c4b5fd" font-weight="400" text-anchor="start" >64 → 192, split into 3 × 64</text>
+<text x="430" y="425" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#ede9fe" font-weight="600" text-anchor="start" >attn.c_attn</text>
+<text x="680" y="425" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#94a3b8" font-weight="600" text-anchor="start" >3 × (1 × 23 × 64)</text>
+<rect x="52" y="448" width="348" height="46" rx="10" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="68" y="470" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#ede9fe" font-weight="700" text-anchor="start" >4 heads · scores · mask · softmax</text>
+<text x="68" y="488" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#c4b5fd" font-weight="400" text-anchor="start" >each head uses 16 numbers</text>
+<text x="430" y="479" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#ede9fe" font-weight="600" text-anchor="start" >SelfAttention.forward</text>
+<text x="680" y="479" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#94a3b8" font-weight="600" text-anchor="start" >1 × 4 × 23 × 23</text>
+<rect x="52" y="502" width="348" height="46" rx="10" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="68" y="524" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#ede9fe" font-weight="700" text-anchor="start" >Mix heads + add back</text>
+<text x="68" y="542" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#c4b5fd" font-weight="400" text-anchor="start" >x = x + attn(...)</text>
+<text x="430" y="533" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#ede9fe" font-weight="600" text-anchor="start" >attn.c_proj</text>
+<text x="680" y="533" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#94a3b8" font-weight="600" text-anchor="start" >1 × 23 × 64</text>
+<rect x="52" y="556" width="348" height="46" rx="10" fill="#431407" stroke="#f97316" stroke-width="1.5" />
+<text x="68" y="578" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#fed7aa" font-weight="700" text-anchor="start" >LayerNorm 2 + feed-forward</text>
+<text x="68" y="596" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#fdba74" font-weight="400" text-anchor="start" >64 → 256 → GELU → 64</text>
+<text x="430" y="587" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#fed7aa" font-weight="600" text-anchor="start" >ln_2, mlp.c_fc, mlp.c_proj</text>
+<text x="680" y="587" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#94a3b8" font-weight="600" text-anchor="start" >1 × 23 × 64</text>
+<rect x="52" y="610" width="348" height="46" rx="10" fill="#431407" stroke="#f97316" stroke-width="1.5" />
+<text x="68" y="632" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#fed7aa" font-weight="700" text-anchor="start" >Add back</text>
+<text x="68" y="650" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#fdba74" font-weight="400" text-anchor="start" >x = x + mlp(...)</text>
+<text x="430" y="641" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#fed7aa" font-weight="600" text-anchor="start" >Block.forward</text>
+<text x="680" y="641" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#94a3b8" font-weight="600" text-anchor="start" >1 × 23 × 64</text>
+<rect x="40" y="678" width="360" height="52" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="56" y="700" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="start" >Final LayerNorm</text>
+<text x="56" y="718" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >tidy once more</text>
+<text x="430" y="709" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="start" >self.ln_f</text>
+<text x="680" y="709" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#94a3b8" font-weight="600" text-anchor="start" >1 × 23 × 64</text>
+<rect x="40" y="740" width="360" height="52" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="56" y="762" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="start" >Output head</text>
+<text x="56" y="780" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >64 numbers → 24 scores</text>
+<text x="430" y="771" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="start" >self.lm_head</text>
+<text x="680" y="771" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#94a3b8" font-weight="600" text-anchor="start" >1 × 23 × 24</text>
+<rect x="40" y="802" width="360" height="52" rx="10" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<text x="56" y="824" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#d1fae5" font-weight="700" text-anchor="start" >Last row → softmax → pick</text>
+<text x="56" y="842" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#a7f3d0" font-weight="400" text-anchor="start" >“is” row → ‘ ’ at 99.99%</text>
+<text x="430" y="833" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#d1fae5" font-weight="600" text-anchor="start" >generate()</text>
+<text x="680" y="833" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#94a3b8" font-weight="600" text-anchor="start" >1 × 24 → ' '</text>
+</svg>

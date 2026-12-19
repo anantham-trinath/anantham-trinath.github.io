@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 690" width="860" height="690" role="img" aria-label="The 29 tensors in the tiny GPT file grouped into embeddings, two transformer blocks and output, with the attention matrix split into Wq, Wk and Wv">
+<title>The 29 tensors in the tiny GPT file grouped into embeddings, two transformer blocks and output, with the attention matrix split into Wq, Wk and Wv</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+  </marker>
+  <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#10b981"/>
+  </marker>
+</defs>
+<rect width="860" height="690" rx="18" fill="#0f172a"/>
+<text x="430" y="42" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" fill="#f1f5f9" font-weight="700" text-anchor="middle" >Every tensor name is a part of the architecture</text>
+<text x="430" y="66" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="400" text-anchor="middle" >All 29 tensors in our tiny GPT, grouped by where they sit in the model.</text>
+<rect x="30" y="90" width="520" height="90" rx="12" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<text x="48" y="114" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="start" >Embeddings (the input tables)</text>
+<text x="532" y="114" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#10b981" font-weight="700" text-anchor="end" >3,584</text>
+<text x="48" y="138" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="start" >wte.weight</text>
+<text x="300" y="138" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="500" text-anchor="start" >[24, 64]</text>
+<text x="390" y="138" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#cbd5e1" font-weight="400" text-anchor="start" >token table: 1 row per token</text>
+<text x="48" y="160" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="start" >wpe.weight</text>
+<text x="300" y="160" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="500" text-anchor="start" >[32, 64]</text>
+<text x="390" y="160" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#cbd5e1" font-weight="400" text-anchor="start" >position table: 1 row per slot</text>
+<rect x="30" y="196" width="520" height="196" rx="12" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="48" y="220" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="start" >blocks.0  (transformer block 1)</text>
+<text x="532" y="220" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#8b5cf6" font-weight="700" text-anchor="end" >49,984</text>
+<text x="48" y="244" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="start" >ln_1.weight / .bias</text>
+<text x="300" y="244" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="500" text-anchor="start" >[64]</text>
+<text x="390" y="244" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#cbd5e1" font-weight="400" text-anchor="start" >LayerNorm γ and β</text>
+<text x="48" y="266" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="start" >attn.c_attn.weight</text>
+<text x="300" y="266" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="500" text-anchor="start" >[192, 64]</text>
+<text x="390" y="266" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#cbd5e1" font-weight="400" text-anchor="start" >Wq, Wk, Wv stacked</text>
+<text x="48" y="288" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="start" >attn.c_attn.bias</text>
+<text x="300" y="288" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="500" text-anchor="start" >[192]</text>
+<text x="390" y="288" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#cbd5e1" font-weight="400" text-anchor="start" ></text>
+<text x="48" y="310" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="start" >attn.c_proj.weight / .bias</text>
+<text x="300" y="310" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="500" text-anchor="start" >[64, 64]</text>
+<text x="390" y="310" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#cbd5e1" font-weight="400" text-anchor="start" >Wo: mixes the heads</text>
+<text x="48" y="332" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="start" >ln_2.weight / .bias</text>
+<text x="300" y="332" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="500" text-anchor="start" >[64]</text>
+<text x="390" y="332" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#cbd5e1" font-weight="400" text-anchor="start" >LayerNorm γ and β</text>
+<text x="48" y="354" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="start" >mlp.c_fc.weight / .bias</text>
+<text x="300" y="354" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="500" text-anchor="start" >[256, 64]</text>
+<text x="390" y="354" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#cbd5e1" font-weight="400" text-anchor="start" >expand 64 → 256</text>
+<text x="48" y="376" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="start" >mlp.c_proj.weight / .bias</text>
+<text x="300" y="376" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="500" text-anchor="start" >[64, 256]</text>
+<text x="390" y="376" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#cbd5e1" font-weight="400" text-anchor="start" >shrink 256 → 64</text>
+<rect x="30" y="408" width="520" height="44" rx="12" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="48" y="435" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="start" >blocks.1  (same 12 tensors, its own numbers)</text>
+<text x="532" y="435" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#8b5cf6" font-weight="700" text-anchor="end" >49,984</text>
+<rect x="30" y="468" width="520" height="90" rx="12" fill="#431407" stroke="#f97316" stroke-width="1.5" />
+<text x="48" y="492" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="start" >Output</text>
+<text x="532" y="492" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f97316" font-weight="700" text-anchor="end" >1,664</text>
+<text x="48" y="516" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="start" >ln_f.weight / .bias</text>
+<text x="300" y="516" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="500" text-anchor="start" >[64]</text>
+<text x="390" y="516" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#cbd5e1" font-weight="400" text-anchor="start" >final LayerNorm</text>
+<text x="48" y="538" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="start" >lm_head.weight</text>
+<text x="300" y="538" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8" font-weight="500" text-anchor="start" >[24, 64]</text>
+<text x="390" y="538" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#cbd5e1" font-weight="400" text-anchor="start" >vector → score per token</text>
+<rect x="30" y="574" width="520" height="46" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="48" y="602" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="start" >TOTAL</text>
+<text x="532" y="602" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#f1f5f9" font-weight="700" text-anchor="end" >105,216</text>
+<rect x="580" y="196" width="250" height="300" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="598" y="220" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">ZOOM: attn.c_attn.weight</text>
+<text x="598" y="240" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="400" text-anchor="start" >one matrix, 192 rows × 64 columns</text>
+<rect x="598" y="256" width="110" height="56" rx="6" fill="#7c3aed" opacity="0.85"/>
+<text x="653" y="290" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#ffffff" font-weight="800" text-anchor="middle" >Wq</text>
+<text x="720" y="290" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#cbd5e1" font-weight="500" text-anchor="start" >rows 0–63</text>
+<rect x="598" y="318" width="110" height="56" rx="6" fill="#2563eb" opacity="0.85"/>
+<text x="653" y="352" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#ffffff" font-weight="800" text-anchor="middle" >Wk</text>
+<text x="720" y="352" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#cbd5e1" font-weight="500" text-anchor="start" >rows 64–127</text>
+<rect x="598" y="380" width="110" height="56" rx="6" fill="#059669" opacity="0.85"/>
+<text x="653" y="414" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#ffffff" font-weight="800" text-anchor="middle" >Wv</text>
+<text x="720" y="414" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#cbd5e1" font-weight="500" text-anchor="start" >rows 128–191</text>
+<text x="598" y="456" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#cbd5e1" font-weight="400" text-anchor="start" >Stored together so one</text>
+<text x="598" y="472" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#cbd5e1" font-weight="400" text-anchor="start" >multiplication makes Q, K, V.</text>
+<text x="580" y="520" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >Shapes are [out, in]:</text>
+<text x="580" y="538" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >PyTorch’s Linear layer stores</text>
+<text x="580" y="556" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >one row per output number.</text>
+<text x="580" y="574" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" ></text>
+<text x="580" y="592" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >GPT-2 reuses wte as lm_head</text>
+<text x="580" y="610" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >(“tied” weights). We kept</text>
+<text x="580" y="628" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >them separate to keep it clear.</text>
+<text x="430" y="662" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#64748b" font-weight="400" text-anchor="middle" >“/ .bias” rows: a weight and a bias tensor with the same name prefix, counted together.</text>
+</svg>

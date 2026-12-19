@@ -1,0 +1,344 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 1182" width="760" height="1182" role="img" aria-label="The full table of vectors for I deposited money in the bank passing through transformer layers, every row updated each time">
+<title>The full table of vectors for I deposited money in the bank passing through transformer layers, every row updated each time</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+  </marker>
+  <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#10b981"/>
+  </marker>
+</defs>
+<rect width="760" height="1182" rx="18" fill="#0f172a"/>
+<text x="380" y="42" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" fill="#f1f5f9" font-weight="700" text-anchor="middle" >The whole table goes through every layer</text>
+<text x="380" y="66" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="400" text-anchor="middle" >A layer takes in a table and gives back a table of the same size, with every row updated.</text>
+<text x="40" y="104" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">EMBEDDING TABLE · input to Layer 1</text>
+<rect x="30" y="108" width="450" height="156" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="122" y="129" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="end" >I</text>
+<rect x="132" y="114" width="56" height="20" rx="4" fill="rgba(249,115,22,0.37)"/>
+<text x="160" y="128" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.25</text>
+<rect x="192" y="114" width="56" height="20" rx="4" fill="rgba(59,130,246,0.82)"/>
+<text x="220" y="128" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.85</text>
+<rect x="252" y="114" width="56" height="20" rx="4" fill="rgba(59,130,246,0.48)"/>
+<text x="280" y="128" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.40</text>
+<rect x="312" y="114" width="56" height="20" rx="4" fill="rgba(59,130,246,0.55)"/>
+<text x="340" y="128" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.50</text>
+<rect x="372" y="114" width="56" height="20" rx="4" fill="rgba(249,115,22,0.50)"/>
+<text x="400" y="128" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.43</text>
+<text x="436" y="129" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="700" text-anchor="start" >…</text>
+<text x="122" y="153" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="end" >deposited</text>
+<rect x="132" y="138" width="56" height="20" rx="4" fill="rgba(249,115,22,0.42)"/>
+<text x="160" y="152" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.32</text>
+<rect x="192" y="138" width="56" height="20" rx="4" fill="rgba(249,115,22,0.71)"/>
+<text x="220" y="152" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.71</text>
+<rect x="252" y="138" width="56" height="20" rx="4" fill="rgba(59,130,246,0.73)"/>
+<text x="280" y="152" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.74</text>
+<rect x="312" y="138" width="56" height="20" rx="4" fill="rgba(59,130,246,0.29)"/>
+<text x="340" y="152" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.14</text>
+<rect x="372" y="138" width="56" height="20" rx="4" fill="rgba(59,130,246,0.82)"/>
+<text x="400" y="152" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.85</text>
+<text x="436" y="153" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="700" text-anchor="start" >…</text>
+<text x="122" y="177" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="end" >money</text>
+<rect x="132" y="162" width="56" height="20" rx="4" fill="rgba(59,130,246,0.56)"/>
+<text x="160" y="176" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.51</text>
+<rect x="192" y="162" width="56" height="20" rx="4" fill="rgba(249,115,22,0.19)"/>
+<text x="220" y="176" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.01</text>
+<rect x="252" y="162" width="56" height="20" rx="4" fill="rgba(59,130,246,0.82)"/>
+<text x="280" y="176" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.85</text>
+<rect x="312" y="162" width="56" height="20" rx="4" fill="rgba(59,130,246,0.58)"/>
+<text x="340" y="176" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.54</text>
+<rect x="372" y="162" width="56" height="20" rx="4" fill="rgba(249,115,22,0.38)"/>
+<text x="400" y="176" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.27</text>
+<text x="436" y="177" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="700" text-anchor="start" >…</text>
+<text x="122" y="201" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="end" >in</text>
+<rect x="132" y="186" width="56" height="20" rx="4" fill="rgba(249,115,22,0.24)"/>
+<text x="160" y="200" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.08</text>
+<rect x="192" y="186" width="56" height="20" rx="4" fill="rgba(59,130,246,0.55)"/>
+<text x="220" y="200" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.50</text>
+<rect x="252" y="186" width="56" height="20" rx="4" fill="rgba(249,115,22,0.30)"/>
+<text x="280" y="200" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.16</text>
+<rect x="312" y="186" width="56" height="20" rx="4" fill="rgba(249,115,22,0.60)"/>
+<text x="340" y="200" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.56</text>
+<rect x="372" y="186" width="56" height="20" rx="4" fill="rgba(59,130,246,0.85)"/>
+<text x="400" y="200" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.89</text>
+<text x="436" y="201" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="700" text-anchor="start" >…</text>
+<text x="122" y="225" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="end" >the</text>
+<rect x="132" y="210" width="56" height="20" rx="4" fill="rgba(249,115,22,0.59)"/>
+<text x="160" y="224" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.55</text>
+<rect x="192" y="210" width="56" height="20" rx="4" fill="rgba(249,115,22,0.45)"/>
+<text x="220" y="224" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.36</text>
+<rect x="252" y="210" width="56" height="20" rx="4" fill="rgba(59,130,246,0.40)"/>
+<text x="280" y="224" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.29</text>
+<rect x="312" y="210" width="56" height="20" rx="4" fill="rgba(59,130,246,0.65)"/>
+<text x="340" y="224" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.62</text>
+<rect x="372" y="210" width="56" height="20" rx="4" fill="rgba(249,115,22,0.79)"/>
+<text x="400" y="224" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.82</text>
+<text x="436" y="225" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="700" text-anchor="start" >…</text>
+<rect x="36" y="231" width="438" height="26" rx="6" fill="none" stroke="#f97316" stroke-width="2"/>
+<text x="122" y="249" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#fed7aa" font-weight="600" text-anchor="end" >bank</text>
+<rect x="132" y="234" width="56" height="20" rx="4" fill="rgba(59,130,246,0.40)"/>
+<text x="160" y="248" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.29</text>
+<rect x="192" y="234" width="56" height="20" rx="4" fill="rgba(59,130,246,0.73)"/>
+<text x="220" y="248" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.73</text>
+<rect x="252" y="234" width="56" height="20" rx="4" fill="rgba(59,130,246,0.73)"/>
+<text x="280" y="248" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.73</text>
+<rect x="312" y="234" width="56" height="20" rx="4" fill="rgba(249,115,22,0.65)"/>
+<text x="340" y="248" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.63</text>
+<rect x="372" y="234" width="56" height="20" rx="4" fill="rgba(249,115,22,0.32)"/>
+<text x="400" y="248" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.19</text>
+<text x="436" y="249" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="700" text-anchor="start" >…</text>
+<text x="500" y="144" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >Each row knows only its own word.</text>
+<text x="500" y="162" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >“bank” could be a river bank</text>
+<text x="500" y="180" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >or a money bank.</text>
+<line x1="255" y1="268" x2="255" y2="346" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="290" y="278" width="440" height="58" rx="10" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="306" y="298" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#ede9fe" font-weight="700" text-anchor="start" >Transformer Layer 1</text>
+<text x="306" y="316" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#c4b5fd" font-weight="400" text-anchor="start" >every row looks at earlier rows (attention),</text>
+<text x="306" y="330" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#c4b5fd" font-weight="400" text-anchor="start" >then each row is refined (feed-forward)</text>
+<text x="40" y="368" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">AFTER LAYER 1</text>
+<rect x="30" y="372" width="450" height="156" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="122" y="393" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="end" >I</text>
+<rect x="132" y="378" width="56" height="20" rx="4" fill="rgba(59,130,246,0.29)"/>
+<text x="160" y="392" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.15</text>
+<rect x="192" y="378" width="56" height="20" rx="4" fill="rgba(59,130,246,0.56)"/>
+<text x="220" y="392" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.51</text>
+<rect x="252" y="378" width="56" height="20" rx="4" fill="rgba(249,115,22,0.24)"/>
+<text x="280" y="392" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.08</text>
+<rect x="312" y="378" width="56" height="20" rx="4" fill="rgba(59,130,246,0.21)"/>
+<text x="340" y="392" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.04</text>
+<rect x="372" y="378" width="56" height="20" rx="4" fill="rgba(249,115,22,0.58)"/>
+<text x="400" y="392" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.54</text>
+<text x="436" y="393" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="700" text-anchor="start" >…</text>
+<text x="122" y="417" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="end" >deposited</text>
+<rect x="132" y="402" width="56" height="20" rx="4" fill="rgba(249,115,22,0.32)"/>
+<text x="160" y="416" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.18</text>
+<rect x="192" y="402" width="56" height="20" rx="4" fill="rgba(249,115,22,0.76)"/>
+<text x="220" y="416" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.78</text>
+<rect x="252" y="402" width="56" height="20" rx="4" fill="rgba(59,130,246,0.45)"/>
+<text x="280" y="416" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.36</text>
+<rect x="312" y="402" width="56" height="20" rx="4" fill="rgba(59,130,246,0.52)"/>
+<text x="340" y="416" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.45</text>
+<rect x="372" y="402" width="56" height="20" rx="4" fill="rgba(59,130,246,0.55)"/>
+<text x="400" y="416" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.50</text>
+<text x="436" y="417" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="700" text-anchor="start" >…</text>
+<text x="122" y="441" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="end" >money</text>
+<rect x="132" y="426" width="56" height="20" rx="4" fill="rgba(59,130,246,0.71)"/>
+<text x="160" y="440" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.71</text>
+<rect x="192" y="426" width="56" height="20" rx="4" fill="rgba(249,115,22,0.55)"/>
+<text x="220" y="440" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.49</text>
+<rect x="252" y="426" width="56" height="20" rx="4" fill="rgba(59,130,246,0.19)"/>
+<text x="280" y="440" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.01</text>
+<rect x="312" y="426" width="56" height="20" rx="4" fill="rgba(59,130,246,0.51)"/>
+<text x="340" y="440" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.44</text>
+<rect x="372" y="426" width="56" height="20" rx="4" fill="rgba(249,115,22,0.20)"/>
+<text x="400" y="440" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.02</text>
+<text x="436" y="441" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="700" text-anchor="start" >…</text>
+<text x="122" y="465" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="end" >in</text>
+<rect x="132" y="450" width="56" height="20" rx="4" fill="rgba(249,115,22,0.46)"/>
+<text x="160" y="464" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.37</text>
+<rect x="192" y="450" width="56" height="20" rx="4" fill="rgba(59,130,246,0.59)"/>
+<text x="220" y="464" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.55</text>
+<rect x="252" y="450" width="56" height="20" rx="4" fill="rgba(59,130,246,0.32)"/>
+<text x="280" y="464" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.18</text>
+<rect x="312" y="450" width="56" height="20" rx="4" fill="rgba(249,115,22,0.23)"/>
+<text x="340" y="464" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.07</text>
+<rect x="372" y="450" width="56" height="20" rx="4" fill="rgba(59,130,246,0.66)"/>
+<text x="400" y="464" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.64</text>
+<text x="436" y="465" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="700" text-anchor="start" >…</text>
+<text x="122" y="489" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="end" >the</text>
+<rect x="132" y="474" width="56" height="20" rx="4" fill="rgba(249,115,22,0.56)"/>
+<text x="160" y="488" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.51</text>
+<rect x="192" y="474" width="56" height="20" rx="4" fill="rgba(249,115,22,0.73)"/>
+<text x="220" y="488" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.73</text>
+<rect x="252" y="474" width="56" height="20" rx="4" fill="rgba(59,130,246,0.49)"/>
+<text x="280" y="488" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.41</text>
+<rect x="312" y="474" width="56" height="20" rx="4" fill="rgba(249,115,22,0.28)"/>
+<text x="340" y="488" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.13</text>
+<rect x="372" y="474" width="56" height="20" rx="4" fill="rgba(249,115,22,0.63)"/>
+<text x="400" y="488" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.60</text>
+<text x="436" y="489" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="700" text-anchor="start" >…</text>
+<rect x="36" y="495" width="438" height="26" rx="6" fill="none" stroke="#f97316" stroke-width="2"/>
+<text x="122" y="513" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#fed7aa" font-weight="600" text-anchor="end" >bank</text>
+<rect x="132" y="498" width="56" height="20" rx="4" fill="rgba(249,115,22,0.39)"/>
+<text x="160" y="512" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.28</text>
+<rect x="192" y="498" width="56" height="20" rx="4" fill="rgba(59,130,246,0.23)"/>
+<text x="220" y="512" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.07</text>
+<rect x="252" y="498" width="56" height="20" rx="4" fill="rgba(59,130,246,0.73)"/>
+<text x="280" y="512" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.73</text>
+<rect x="312" y="498" width="56" height="20" rx="4" fill="rgba(249,115,22,0.61)"/>
+<text x="340" y="512" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.58</text>
+<rect x="372" y="498" width="56" height="20" rx="4" fill="rgba(59,130,246,0.34)"/>
+<text x="400" y="512" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.21</text>
+<text x="436" y="513" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="700" text-anchor="start" >…</text>
+<text x="500" y="408" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >All 6 rows changed.</text>
+<text x="500" y="426" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >“bank” has looked at</text>
+<text x="500" y="444" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >“deposited” and “money”.</text>
+<line x1="255" y1="532" x2="255" y2="610" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="290" y="542" width="440" height="58" rx="10" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="306" y="562" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#ede9fe" font-weight="700" text-anchor="start" >Transformer Layer 2</text>
+<text x="306" y="580" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#c4b5fd" font-weight="400" text-anchor="start" >same steps again on the new table</text>
+<text x="40" y="632" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">AFTER LAYER 2</text>
+<rect x="30" y="636" width="450" height="156" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="122" y="657" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="end" >I</text>
+<rect x="132" y="642" width="56" height="20" rx="4" fill="rgba(249,115,22,0.21)"/>
+<text x="160" y="656" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.04</text>
+<rect x="192" y="642" width="56" height="20" rx="4" fill="rgba(59,130,246,0.60)"/>
+<text x="220" y="656" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.56</text>
+<rect x="252" y="642" width="56" height="20" rx="4" fill="rgba(249,115,22,0.60)"/>
+<text x="280" y="656" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.56</text>
+<rect x="312" y="642" width="56" height="20" rx="4" fill="rgba(249,115,22,0.52)"/>
+<text x="340" y="656" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.45</text>
+<rect x="372" y="642" width="56" height="20" rx="4" fill="rgba(249,115,22,0.43)"/>
+<text x="400" y="656" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.34</text>
+<text x="436" y="657" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="700" text-anchor="start" >…</text>
+<text x="122" y="681" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="end" >deposited</text>
+<rect x="132" y="666" width="56" height="20" rx="4" fill="rgba(249,115,22,0.42)"/>
+<text x="160" y="680" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.32</text>
+<rect x="192" y="666" width="56" height="20" rx="4" fill="rgba(249,115,22,0.35)"/>
+<text x="220" y="680" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.23</text>
+<rect x="252" y="666" width="56" height="20" rx="4" fill="rgba(59,130,246,0.51)"/>
+<text x="280" y="680" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.44</text>
+<rect x="312" y="666" width="56" height="20" rx="4" fill="rgba(59,130,246,0.50)"/>
+<text x="340" y="680" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.43</text>
+<rect x="372" y="666" width="56" height="20" rx="4" fill="rgba(59,130,246,0.22)"/>
+<text x="400" y="680" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.06</text>
+<text x="436" y="681" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="700" text-anchor="start" >…</text>
+<text x="122" y="705" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="end" >money</text>
+<rect x="132" y="690" width="56" height="20" rx="4" fill="rgba(59,130,246,0.68)"/>
+<text x="160" y="704" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.66</text>
+<rect x="192" y="690" width="56" height="20" rx="4" fill="rgba(249,115,22,0.79)"/>
+<text x="220" y="704" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.82</text>
+<rect x="252" y="690" width="56" height="20" rx="4" fill="rgba(59,130,246,0.47)"/>
+<text x="280" y="704" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.39</text>
+<rect x="312" y="690" width="56" height="20" rx="4" fill="rgba(59,130,246,0.57)"/>
+<text x="340" y="704" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.52</text>
+<rect x="372" y="690" width="56" height="20" rx="4" fill="rgba(59,130,246,0.44)"/>
+<text x="400" y="704" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.35</text>
+<text x="436" y="705" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="700" text-anchor="start" >…</text>
+<text x="122" y="729" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="end" >in</text>
+<rect x="132" y="714" width="56" height="20" rx="4" fill="rgba(249,115,22,0.58)"/>
+<text x="160" y="728" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.54</text>
+<rect x="192" y="714" width="56" height="20" rx="4" fill="rgba(59,130,246,0.49)"/>
+<text x="220" y="728" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.41</text>
+<rect x="252" y="714" width="56" height="20" rx="4" fill="rgba(59,130,246,0.25)"/>
+<text x="280" y="728" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.09</text>
+<rect x="312" y="714" width="56" height="20" rx="4" fill="rgba(59,130,246,0.24)"/>
+<text x="340" y="728" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.08</text>
+<rect x="372" y="714" width="56" height="20" rx="4" fill="rgba(59,130,246,0.33)"/>
+<text x="400" y="728" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.20</text>
+<text x="436" y="729" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="700" text-anchor="start" >…</text>
+<text x="122" y="753" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="end" >the</text>
+<rect x="132" y="738" width="56" height="20" rx="4" fill="rgba(249,115,22,0.38)"/>
+<text x="160" y="752" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.26</text>
+<rect x="192" y="738" width="56" height="20" rx="4" fill="rgba(249,115,22,0.33)"/>
+<text x="220" y="752" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.20</text>
+<rect x="252" y="738" width="56" height="20" rx="4" fill="rgba(59,130,246,0.38)"/>
+<text x="280" y="752" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.27</text>
+<rect x="312" y="738" width="56" height="20" rx="4" fill="rgba(59,130,246,0.23)"/>
+<text x="340" y="752" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.07</text>
+<rect x="372" y="738" width="56" height="20" rx="4" fill="rgba(249,115,22,0.20)"/>
+<text x="400" y="752" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.02</text>
+<text x="436" y="753" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="700" text-anchor="start" >…</text>
+<rect x="36" y="759" width="438" height="26" rx="6" fill="none" stroke="#f97316" stroke-width="2"/>
+<text x="122" y="777" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#fed7aa" font-weight="600" text-anchor="end" >bank</text>
+<rect x="132" y="762" width="56" height="20" rx="4" fill="rgba(249,115,22,0.58)"/>
+<text x="160" y="776" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.54</text>
+<rect x="192" y="762" width="56" height="20" rx="4" fill="rgba(249,115,22,0.32)"/>
+<text x="220" y="776" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.19</text>
+<rect x="252" y="762" width="56" height="20" rx="4" fill="rgba(59,130,246,0.34)"/>
+<text x="280" y="776" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.22</text>
+<rect x="312" y="762" width="56" height="20" rx="4" fill="rgba(249,115,22,0.76)"/>
+<text x="340" y="776" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.78</text>
+<rect x="372" y="762" width="56" height="20" rx="4" fill="rgba(59,130,246,0.32)"/>
+<text x="400" y="776" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.18</text>
+<text x="436" y="777" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="700" text-anchor="start" >…</text>
+<text x="500" y="672" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >All rows richer again.</text>
+<text x="500" y="690" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >“bank” now clearly means</text>
+<text x="500" y="708" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >a financial bank.</text>
+<line x1="255" y1="796" x2="255" y2="874" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)" />
+<rect x="290" y="806" width="440" height="58" rx="10" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="306" y="826" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#ede9fe" font-weight="700" text-anchor="start" >… many more layers … Layer N</text>
+<text x="306" y="844" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#c4b5fd" font-weight="400" text-anchor="start" >each one updates the whole table again</text>
+<text x="40" y="896" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#94a3b8" font-weight="600" text-anchor="start" letter-spacing="1.2">AFTER LAYER N · final table</text>
+<rect x="30" y="900" width="450" height="156" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="122" y="921" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="end" >I</text>
+<rect x="132" y="906" width="56" height="20" rx="4" fill="rgba(249,115,22,0.45)"/>
+<text x="160" y="920" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.36</text>
+<rect x="192" y="906" width="56" height="20" rx="4" fill="rgba(59,130,246,0.26)"/>
+<text x="220" y="920" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.10</text>
+<rect x="252" y="906" width="56" height="20" rx="4" fill="rgba(249,115,22,0.40)"/>
+<text x="280" y="920" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.30</text>
+<rect x="312" y="906" width="56" height="20" rx="4" fill="rgba(249,115,22,0.63)"/>
+<text x="340" y="920" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.60</text>
+<rect x="372" y="906" width="56" height="20" rx="4" fill="rgba(59,130,246,0.20)"/>
+<text x="400" y="920" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.02</text>
+<text x="436" y="921" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="700" text-anchor="start" >…</text>
+<text x="122" y="945" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="end" >deposited</text>
+<rect x="132" y="930" width="56" height="20" rx="4" fill="rgba(59,130,246,0.40)"/>
+<text x="160" y="944" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.29</text>
+<rect x="192" y="930" width="56" height="20" rx="4" fill="rgba(249,115,22,0.43)"/>
+<text x="220" y="944" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.34</text>
+<rect x="252" y="930" width="56" height="20" rx="4" fill="rgba(59,130,246,0.49)"/>
+<text x="280" y="944" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.42</text>
+<rect x="312" y="930" width="56" height="20" rx="4" fill="rgba(59,130,246,0.53)"/>
+<text x="340" y="944" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.46</text>
+<rect x="372" y="930" width="56" height="20" rx="4" fill="rgba(249,115,22,0.53)"/>
+<text x="400" y="944" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.46</text>
+<text x="436" y="945" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="700" text-anchor="start" >…</text>
+<text x="122" y="969" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="end" >money</text>
+<rect x="132" y="954" width="56" height="20" rx="4" fill="rgba(249,115,22,0.39)"/>
+<text x="160" y="968" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.28</text>
+<rect x="192" y="954" width="56" height="20" rx="4" fill="rgba(249,115,22,0.18)"/>
+<text x="220" y="968" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.00</text>
+<rect x="252" y="954" width="56" height="20" rx="4" fill="rgba(59,130,246,0.37)"/>
+<text x="280" y="968" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.25</text>
+<rect x="312" y="954" width="56" height="20" rx="4" fill="rgba(59,130,246,0.37)"/>
+<text x="340" y="968" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.25</text>
+<rect x="372" y="954" width="56" height="20" rx="4" fill="rgba(249,115,22,0.34)"/>
+<text x="400" y="968" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.21</text>
+<text x="436" y="969" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="700" text-anchor="start" >…</text>
+<text x="122" y="993" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="end" >in</text>
+<rect x="132" y="978" width="56" height="20" rx="4" fill="rgba(59,130,246,0.46)"/>
+<text x="160" y="992" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.37</text>
+<rect x="192" y="978" width="56" height="20" rx="4" fill="rgba(59,130,246,0.61)"/>
+<text x="220" y="992" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.57</text>
+<rect x="252" y="978" width="56" height="20" rx="4" fill="rgba(59,130,246,0.30)"/>
+<text x="280" y="992" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.16</text>
+<rect x="312" y="978" width="56" height="20" rx="4" fill="rgba(59,130,246,0.34)"/>
+<text x="340" y="992" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.21</text>
+<rect x="372" y="978" width="56" height="20" rx="4" fill="rgba(249,115,22,0.26)"/>
+<text x="400" y="992" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.10</text>
+<text x="436" y="993" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="700" text-anchor="start" >…</text>
+<text x="122" y="1017" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="end" >the</text>
+<rect x="132" y="1002" width="56" height="20" rx="4" fill="rgba(59,130,246,0.32)"/>
+<text x="160" y="1016" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.18</text>
+<rect x="192" y="1002" width="56" height="20" rx="4" fill="rgba(249,115,22,0.22)"/>
+<text x="220" y="1016" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.06</text>
+<rect x="252" y="1002" width="56" height="20" rx="4" fill="rgba(249,115,22,0.22)"/>
+<text x="280" y="1016" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.05</text>
+<rect x="312" y="1002" width="56" height="20" rx="4" fill="rgba(249,115,22,0.40)"/>
+<text x="340" y="1016" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.30</text>
+<rect x="372" y="1002" width="56" height="20" rx="4" fill="rgba(59,130,246,0.34)"/>
+<text x="400" y="1016" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.21</text>
+<text x="436" y="1017" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="700" text-anchor="start" >…</text>
+<rect x="36" y="1023" width="438" height="26" rx="6" fill="none" stroke="#10b981" stroke-width="2"/>
+<text x="122" y="1041" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#fed7aa" font-weight="600" text-anchor="end" >bank</text>
+<rect x="132" y="1026" width="56" height="20" rx="4" fill="rgba(249,115,22,0.66)"/>
+<text x="160" y="1040" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.64</text>
+<rect x="192" y="1026" width="56" height="20" rx="4" fill="rgba(249,115,22,0.40)"/>
+<text x="220" y="1040" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.30</text>
+<rect x="252" y="1026" width="56" height="20" rx="4" fill="rgba(249,115,22,0.50)"/>
+<text x="280" y="1040" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >+0.43</text>
+<rect x="312" y="1026" width="56" height="20" rx="4" fill="rgba(59,130,246,0.22)"/>
+<text x="340" y="1040" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.05</text>
+<rect x="372" y="1026" width="56" height="20" rx="4" fill="rgba(59,130,246,0.45)"/>
+<text x="400" y="1040" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f1f5f9" font-weight="600" text-anchor="middle" >-0.36</text>
+<text x="436" y="1041" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="700" text-anchor="start" >…</text>
+<text x="500" y="936" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >Each row carries context from</text>
+<text x="500" y="954" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >all the words before it. The last</text>
+<text x="500" y="972" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >row has seen the whole sentence</text>
+<text x="500" y="990" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1" font-weight="400" text-anchor="start" >→ it predicts the next word.</text>
+<path d="M474,1036 H540 V1088" fill="none" stroke="#10b981" stroke-width="2" marker-end="url(#arrg)"/>
+<rect x="380" y="1092" width="350" height="44" rx="22" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<text x="555" y="1119" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#d1fae5" font-weight="700" text-anchor="middle" >last row → output layer → next word</text>
+<text x="380" y="1164" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#64748b" font-weight="400" text-anchor="middle" >Orange box = the “bank” row. Numbers are made up; real rows have 12,288 numbers in GPT-3.</text>
+</svg>
