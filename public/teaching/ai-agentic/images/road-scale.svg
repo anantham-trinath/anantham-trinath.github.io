@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" width="880" height="400" role="img" aria-label="Bar chart of parameters on a linear scale: Transformer base 65 million, GPT-1 117 million, GPT-2 1.5 billion, GPT-3 175 billion">
+<title>Bar chart of parameters on a linear scale: Transformer base 65 million, GPT-1 117 million, GPT-2 1.5 billion, GPT-3 175 billion</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+  <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#10b981"/></marker>
+  <marker id="arro" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f97316"/></marker>
+  <marker id="arrb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b82f6"/></marker>
+  <marker id="arrr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ef4444"/></marker>
+  <marker id="arrp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8b5cf6"/></marker>
+</defs>
+<rect width="880" height="400" rx="18" fill="#0f172a"/>
+<text x="440.0" y="42" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" fill="#f1f5f9" font-weight="700" text-anchor="middle" >Parameters grew about 1,500× in two years</text>
+<text x="440.0" y="66" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="400" text-anchor="middle" >Bars drawn to the same linear scale: GPT-3 fills the width</text>
+<text x="236" y="126" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#cbd5e1" font-weight="600" text-anchor="end" >Transformer base · 2017</text>
+<rect x="250" y="106" width="3" height="30" rx="4" fill="#431407" stroke="#f97316" stroke-width="1.5" />
+<text x="263" y="127" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="start" >65 million</text>
+<text x="236" y="192" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#cbd5e1" font-weight="600" text-anchor="end" >GPT-1 · 2018</text>
+<rect x="250" y="172" width="3" height="30" rx="4" fill="#431407" stroke="#f97316" stroke-width="1.5" />
+<text x="263" y="193" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="start" >117 million</text>
+<text x="236" y="258" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#cbd5e1" font-weight="600" text-anchor="end" >GPT-2 · 2019</text>
+<rect x="250" y="238" width="4.9714285714285715" height="30" rx="4" fill="#431407" stroke="#f97316" stroke-width="1.5" />
+<text x="264.97142857142853" y="259" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="start" >1.5 billion</text>
+<text x="236" y="324" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#cbd5e1" font-weight="600" text-anchor="end" >GPT-3 · 2020</text>
+<rect x="250" y="304" width="580.0" height="30" rx="4" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<text x="818.0" y="325" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#f1f5f9" font-weight="600" text-anchor="end" >175 billion</text>
+<rect x="245" y="299" width="590" height="40" rx="14" fill="none" stroke="#10b981" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="40" y="368" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="400" text-anchor="start" >The first three bars are thinner than a pencil line next to GPT-3: GPT-2 is 1/117 of it, GPT-1 is about 1/1,500.</text>
+</svg>

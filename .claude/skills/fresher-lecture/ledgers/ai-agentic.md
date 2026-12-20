@@ -6,7 +6,7 @@ The course's single source of truth for analogies, facts, examples and visual la
 
 | # | File | Topic | Image prefix |
 |---|---|---|---|
-| 1 | 01-history-of-ai.md | History of AI | (none) |
+| 1 | 01-history-of-ai.md | History of AI + "road to ChatGPT: planned vs happened" story | uses `road-motive-shift`, `road-scale` |
 | 2 | 02-ai-ml-deep-learning-neural-networks.md | AI/ML/DL, neurons, networks | `nn-` |
 | 3 | 03-how-gpt-works.md | GPT end-to-end pipeline | `gpt-` |
 | 4 | 04-how-gpt-is-trained.md | Tokenizer, next-token training, backprop, fine-tuning | `train-` |
@@ -17,6 +17,7 @@ The course's single source of truth for analogies, facts, examples and visual la
 | 9 | 09-build-a-tiny-gpt.md | Tiny GPT in Python | `code-` |
 | 10 | 10-using-a-model.md | CLI, API, streaming, GPT-2 | `use-` |
 | 11 | 11-foundation-models-and-model-landscape.md | Foundation models, open vs closed, modalities | `models-` |
+| 12 | 12-why-transformer-built-this-way.md | Why the Transformer is built this way: RNN → encoder-decoder → decoder-only GPT-1→3, Codex, InstructGPT | `road-` (shared with L1) |
 
 Run `ls public/teaching/ai-agentic/images | sed 's/-.*//' | sort | uniq -c` to confirm the prefixes before choosing a new one.
 
@@ -26,6 +27,7 @@ Planned next (deferred by the user): prompting, embeddings, RAG, then agents (to
 
 - **Main sentence:** "The capital of India is" → "New Delhi" (pipeline, inference).
 - **Attention:** "Money in the bank" ("bank" attends 74.4% to "Money"; bank vector [0.50, 0.50] → [0.84, 0.09]).
+- **Translation (L12):** "I love India" → "मुझे भारत से प्यार है" (3 English tokens → encoder 3 × 512; decoder 6 steps incl. `<end>`).
 - **Training shift:** "The cat sat on the mat" → 5 training examples.
 
 ## Established analogies (reuse; don't contradict)
@@ -68,6 +70,14 @@ Planned next (deferred by the user): prompting, embeddings, RAG, then agents (to
 | Instruct vs reasoning model | Friend who answers instantly vs "let me work it out" (11) |
 | Closed vs open weights | Eating at a restaurant vs having the recipe (11) |
 | Diffusion | Sculptor removing stone (11) |
+| RNN bottleneck / sequential | Interpreter without a notepad; single railway ticket counter (12) |
+| Encoder-decoder + cross-attention | Two-person translation desk: reader writes note cards, writer glances at them (12, diagram) |
+| Parallel self-attention | Wedding kitchen: 20 cooks at once, each sees every pot (12) |
+| Pre-training picks up side skills | Reading 1,000 Hindi novels; boy who copies the newspaper daily (12) |
+| Side effect becomes product (Codex) | Post-it note weak glue (1) |
+| Base vs instruction-tuned | Autocomplete friend vs helpful friend, chai stall name (12) |
+| Preview becomes product (ChatGPT) | WhatsApp began as a status app (1) |
+| Pre-training vs short instruction tuning | Same batter, T20 coach for the last 3 overs (12) |
 | Choosing a model | Don't buy the phone that tops the chart; match your needs (11) |
 
 Domains already "taken" for a specific concept: classroom = attention; restaurant = API/serving/TTFT; mixing desk = parameters/backprop. Don't reuse these scenes for unrelated concepts.
@@ -85,6 +95,16 @@ Domains already "taken" for a specific concept: classroom = attention; restauran
 | GPT-3 training data | ~300 billion tokens (Brown et al., 2020). Hand-labelling at 5 s each ≈ 47,000 years |
 | Learning types of GPT stages | Pre-training = self-supervised, SFT = supervised, RLHF = reinforcement |
 | BERT masking rate | ~15% of tokens hidden (Devlin et al., 2018). Course example: 6 tokens → 1 masked prediction vs 5 autoregressive |
+
+| Original Transformer (Vaswani et al., 2017) | Built for translation (WMT14 EN-DE ~4.5M pairs, EN-FR ~36M); 6+6 layers, d_model 512, 8 heads; base ~65M params (12 h on 8 P100), big ~213M (3.5 days); EN-DE 28.4 BLEU |
+| GPT-1 (Radford et al., June 2018) | Decoder-only, 12 layers, 768, 117M, BooksCorpus ~7,000 books, SOTA on 9 of 12 tasks; motive: NLP tasks with less labelled data |
+| GPT-2 (Feb 2019) | 1.5B, 48 layers, WebText ~40 GB / ~8M pages (Reddit links ≥3 karma); staged release, full model Nov 2019; TL;DR summarisation trick |
+| Sentiment neuron (OpenAI, Apr 2017) | LSTM next-character on ~82M Amazon reviews |
+| Codex (Chen et al., 2021) | 159 GB Python from 54M GitHub repos; HumanEval 164 problems: GPT-3 0%, Codex-12B 28.8%; Copilot preview June 2021 |
+| InstructGPT (Ouyang et al., 2022) | 1.3B InstructGPT preferred over 175B GPT-3; moon-landing example |
+| ChatGPT | 30 Nov 2022, research preview, InstructGPT recipe on GPT-3.5 with dialogue data; 1M users in 5 days |
+
+Split rule: Lecture 1 holds the motives/dates story (no jargon); Lecture 12 holds the architecture reasons. Don't duplicate the planned-vs-happened table in Lecture 12.
 
 Add new facts here with their source when a lecture introduces them.
 

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 560" width="880" height="560" role="img" aria-label="Original Transformer: the encoder reads I love India into a 3 by 512 table, the decoder writes Hindi one word at a time and uses cross-attention to look at that table">
+<title>Original Transformer: the encoder reads I love India into a 3 by 512 table, the decoder writes Hindi one word at a time and uses cross-attention to look at that table</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+  <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#10b981"/></marker>
+  <marker id="arro" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f97316"/></marker>
+  <marker id="arrb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b82f6"/></marker>
+  <marker id="arrr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ef4444"/></marker>
+  <marker id="arrp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8b5cf6"/></marker>
+</defs>
+<rect width="880" height="560" rx="18" fill="#0f172a"/>
+<text x="440.0" y="42" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" fill="#f1f5f9" font-weight="700" text-anchor="middle" >The original Transformer (2017): built to translate</text>
+<text x="440.0" y="66" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#94a3b8" font-weight="400" text-anchor="middle" >Base model: 6 encoder + 6 decoder layers · 512 numbers per word · 8 heads · about 65M parameters</text>
+<rect x="30" y="96" width="380" height="420" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="50" y="122" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#8b5cf6" font-weight="600" text-anchor="start" letter-spacing="1.2">ENCODER · THE READER</text>
+<rect x="70" y="450" width="80" height="28" rx="8" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="110.0" y="468.9" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#ede9fe" font-weight="500" text-anchor="middle" >I</text>
+<line x1="110" y1="448" x2="110" y2="412" stroke="#8b5cf6" stroke-width="2" marker-end="url(#arrp)"/>
+<rect x="170" y="450" width="80" height="28" rx="8" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="210.0" y="468.9" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#ede9fe" font-weight="500" text-anchor="middle" >love</text>
+<line x1="210" y1="448" x2="210" y2="412" stroke="#8b5cf6" stroke-width="2" marker-end="url(#arrp)"/>
+<rect x="270" y="450" width="80" height="28" rx="8" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="310.0" y="468.9" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#ede9fe" font-weight="500" text-anchor="middle" >India</text>
+<line x1="310" y1="448" x2="310" y2="412" stroke="#8b5cf6" stroke-width="2" marker-end="url(#arrp)"/>
+<text x="220" y="500" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#94a3b8" font-weight="500" text-anchor="middle" >English input: 3 tokens</text>
+<rect x="60" y="300" width="320" height="110" rx="12" fill="#431407" stroke="#f97316" stroke-width="1.5" />
+<text x="220" y="326" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#fed7aa" font-weight="700" text-anchor="middle" >× 6 layers</text>
+<text x="220" y="352" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#fed7aa" font-weight="400" text-anchor="middle" >self-attention: sees words</text>
+<text x="220" y="370" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#fed7aa" font-weight="400" text-anchor="middle" >on BOTH sides (no mask)</text>
+<text x="220" y="392" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#fed7aa" font-weight="400" text-anchor="middle" >+ feed-forward network</text>
+<line x1="220" y1="300" x2="220" y2="262" stroke="#3b82f6" stroke-width="2" marker-end="url(#arrb)"/>
+<rect x="90" y="150" width="260" height="110" rx="12" fill="#172554" stroke="#3b82f6" stroke-width="1.5" />
+<text x="220" y="172" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#dbeafe" font-weight="700" text-anchor="middle" >encoder output: 3 × 512</text>
+<text x="140" y="196.0" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#cbd5e1" font-weight="500" text-anchor="end" >I</text>
+<rect x="150" y="182" width="38" height="18" rx="4" fill="rgba(249,115,22,0.48)" stroke="#334155"/>
+<text x="169.0" y="196.0" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="middle" >0.4</text>
+<rect x="190" y="182" width="38" height="18" rx="4" fill="rgba(59,130,246,0.33)" stroke="#334155"/>
+<text x="209.0" y="196.0" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="middle" >-0.2</text>
+<rect x="230" y="182" width="38" height="18" rx="4" fill="rgba(249,115,22,0.70)" stroke="#334155"/>
+<text x="249.0" y="196.0" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="middle" >0.7</text>
+<rect x="270" y="182" width="38" height="18" rx="4" fill="rgba(249,115,22,0.26)" stroke="#334155"/>
+<text x="289.0" y="196.0" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="middle" >0.1</text>
+<text x="140" y="216.0" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#cbd5e1" font-weight="500" text-anchor="end" >love</text>
+<rect x="150" y="202" width="38" height="18" rx="4" fill="rgba(59,130,246,0.55)" stroke="#334155"/>
+<text x="169.0" y="216.0" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="middle" >-0.5</text>
+<rect x="190" y="202" width="38" height="18" rx="4" fill="rgba(249,115,22,0.40)" stroke="#334155"/>
+<text x="209.0" y="216.0" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="middle" >0.3</text>
+<rect x="230" y="202" width="38" height="18" rx="4" fill="rgba(249,115,22,0.33)" stroke="#334155"/>
+<text x="249.0" y="216.0" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="middle" >0.2</text>
+<rect x="270" y="202" width="38" height="18" rx="4" fill="rgba(249,115,22,0.63)" stroke="#334155"/>
+<text x="289.0" y="216.0" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="middle" >0.6</text>
+<text x="140" y="236.0" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#cbd5e1" font-weight="500" text-anchor="end" >India</text>
+<rect x="150" y="222" width="38" height="18" rx="4" fill="rgba(249,115,22,0.78)" stroke="#334155"/>
+<text x="169.0" y="236.0" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="middle" >0.8</text>
+<rect x="190" y="222" width="38" height="18" rx="4" fill="rgba(249,115,22,0.26)" stroke="#334155"/>
+<text x="209.0" y="236.0" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="middle" >0.1</text>
+<rect x="230" y="222" width="38" height="18" rx="4" fill="rgba(59,130,246,0.40)" stroke="#334155"/>
+<text x="249.0" y="236.0" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="middle" >-0.3</text>
+<rect x="270" y="222" width="38" height="18" rx="4" fill="rgba(249,115,22,0.33)" stroke="#334155"/>
+<text x="289.0" y="236.0" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f1f5f9" font-weight="500" text-anchor="middle" >0.2</text>
+<text x="220" y="252" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#dbeafe" font-weight="500" text-anchor="middle" >(first 4 of 512 numbers shown)</text>
+<rect x="470" y="96" width="380" height="420" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+<text x="490" y="122" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#10b981" font-weight="600" text-anchor="start" letter-spacing="1.2">DECODER · THE WRITER</text>
+<rect x="500" y="450" width="96" height="28" rx="8" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="548.0" y="468.9" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#ede9fe" font-weight="500" text-anchor="middle" >&lt;start&gt;</text>
+<line x1="548" y1="448" x2="548" y2="412" stroke="#8b5cf6" stroke-width="2" marker-end="url(#arrp)"/>
+<rect x="610" y="450" width="96" height="28" rx="8" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="658.0" y="468.9" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#ede9fe" font-weight="500" text-anchor="middle" >मुझे</text>
+<line x1="658" y1="448" x2="658" y2="412" stroke="#8b5cf6" stroke-width="2" marker-end="url(#arrp)"/>
+<rect x="720" y="450" width="96" height="28" rx="8" fill="#2e1065" stroke="#8b5cf6" stroke-width="1.5" />
+<text x="768.0" y="468.9" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#ede9fe" font-weight="500" text-anchor="middle" >भारत</text>
+<line x1="768" y1="448" x2="768" y2="412" stroke="#8b5cf6" stroke-width="2" marker-end="url(#arrp)"/>
+<text x="660" y="500" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#94a3b8" font-weight="500" text-anchor="middle" >Hindi written so far</text>
+<rect x="500" y="290" width="320" height="120" rx="12" fill="#431407" stroke="#f97316" stroke-width="1.5" />
+<text x="660" y="314" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#fed7aa" font-weight="700" text-anchor="middle" >× 6 layers</text>
+<text x="660" y="338" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#fed7aa" font-weight="400" text-anchor="middle" >masked self-attention: only</text>
+<text x="660" y="356" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#fed7aa" font-weight="400" text-anchor="middle" >earlier Hindi words</text>
+<text x="660" y="378" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#fed7aa" font-weight="700" text-anchor="middle" >cross-attention: looks at English</text>
+<text x="660" y="402" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#fed7aa" font-weight="400" text-anchor="middle" >+ feed-forward network</text>
+<rect x="507" y="361" width="306" height="26" rx="8" fill="none" stroke="#10b981" stroke-width="2.5" stroke-dasharray="6 4"/>
+<path d="M350,205 C430,205 430,372 494,372" fill="none" stroke="#3b82f6" stroke-width="2" marker-end="url(#arrb)"/>
+<text x="410" y="184" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#dbeafe" font-weight="600" text-anchor="middle" >cross-attention</text>
+<line x1="660" y1="290" x2="660" y2="232" stroke="#10b981" stroke-width="2" marker-end="url(#arrg)"/>
+<rect x="560" y="160" width="200" height="70" rx="12" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+<text x="660" y="186" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#d1fae5" font-weight="600" text-anchor="middle" >next word</text>
+<text x="660" y="214" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="20" fill="#d1fae5" font-weight="700" text-anchor="middle" >से</text>
+<text x="440" y="540" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#cbd5e1" font-weight="500" text-anchor="middle" >Encoder runs once. Decoder runs once per Hindi word, adding its pick to the input each time.</text>
+</svg>

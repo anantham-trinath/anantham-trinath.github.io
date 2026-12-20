@@ -138,6 +138,60 @@ attention links "it" → "dog"  (not "road")
 
 ---
 
+## The road to ChatGPT: what they planned vs what happened
+
+Most people assume ChatGPT was the plan all along: someone decided to build a chatbot, and built it. The real story is different. Each team solved one narrow problem, and each time the tool turned out to do much more than planned. The next team then made that surprise its goal.
+
+So what was the **first** motive: language tasks (NLP), a chatbot, or writing code? Here is each step, with what the builders aimed at and what actually happened.
+
+| Year | Step (who) | What they aimed at | What actually happened |
+|---|---|---|---|
+| 2014 | **Attention** (Google and Montreal researchers) | Better **translation** of long sentences | Became the core idea of every modern LLM |
+| 2017 | **Transformer** (Google) | Faster, better **translation** (English → German and French) | Became the base of almost every modern AI model |
+| 2018 | **GPT-1** (OpenAI) | **NLP tasks** like "is this review positive?", with fewer hand-labelled examples | Showed that learning from plain text first is the key step; gave us the name GPT |
+| 2018 | **BERT** (Google) | **Understanding** text | Improved Google Search |
+| 2019 | **GPT-2** (OpenAI) | Do tasks **without** being trained for each one | Wrote summaries when an article ended with "TL;DR:"; released in stages over fake-news fears |
+| 2020 | **GPT-3** (OpenAI) | Test what happens when the model is **much bigger** | Learned new tasks from 2-3 examples in the prompt |
+| 2021 | **Codex** (OpenAI) | Turn GPT-3's accidental **code** skill into a tool | GitHub Copilot |
+| 2022 | **InstructGPT** (OpenAI) | Make the model **follow instructions** instead of rambling | The training recipe for ChatGPT |
+| Nov 2022 | **ChatGPT** (OpenAI) | A free **research preview** to collect feedback | 1 million users in 5 days, about 100 million in 2 months |
+
+![Five stages from 2014 to 2022: translate, understand, any task, code, chat; each card shows what the builders aimed at above and what surprised them below, ending with 100 million users for ChatGPT](/teaching/ai-agentic/images/road-motive-shift.svg)
+
+*Notice that each "surprise" becomes the next stage's "aimed at".*
+
+**Short answer:**
+- The **Transformer's** first motive was **machine translation**, to make Google Translate faster and better.
+- **GPT's** first motive was **NLP tasks** with less labelled data. OpenAI's long-term mission was general AI, and GPT was one research path toward it.
+- **Code** was a side effect. GPT-3 could write a little code because the internet contains code; Codex made it a goal in 2021.
+- The **chatbot** was the **last** step (2022), not the first.
+
+### Three surprises worth remembering
+
+**1. The "sentiment neuron" (2017).** OpenAI trained a network on about 82 million Amazon reviews with one job: guess the next letter. Nobody told it which reviews were positive or negative. Afterwards, researchers found one number inside it that tracked exactly that. Guessing the next piece of text had taught it the mood of a review for free. That hint led to GPT.
+
+**2. The model grew about 1,500 times in two years.** A model's **parameters** (also called **weights**) are the adjustable numbers it learns (Lecture 2 shows how). GPT-1 had 117 million; GPT-3 had 175 billion.
+
+![Bar chart on a linear scale: Transformer base 65 million parameters, GPT-1 117 million, GPT-2 1.5 billion, GPT-3 175 billion; the first three bars are slivers next to GPT-3](/teaching/ai-agentic/images/road-scale.svg)
+
+**3. The preview that became the product.** OpenAI's launch post said it was releasing ChatGPT to get users' feedback and learn its strengths and weaknesses. Google had chat models too (Meena in 2020, LaMDA in 2021) but kept them internal. ChatGPT, released as a test, started the AI boom.
+
+> **Real-life example: the Post-it note.** In 1968 a 3M scientist tried to make a very strong glue and made a weak one that peeled off cleanly. Years later a colleague used it for bookmarks that didn't fall out, and it became the Post-it note.
+> - **The strong glue they wanted** → **a better translation model, or a text predictor for NLP tasks**
+> - **The weak glue's unexpected use** → **writing code, then chatting**
+>
+> *Where it breaks:* the weak glue was a failure; the Transformer and GPT worked as planned and *also* did more.
+
+> **Real-life example: WhatsApp's first version.** WhatsApp launched in 2009 as an app for showing a **status** next to your name ("at the gym", "battery low"). People began using statuses to message each other, and messaging became the whole product.
+> - **Status app (the plan)** → **ChatGPT as a feedback preview**
+> - **Messaging took over** → **chat became the main way people use AI**
+>
+> *Where it breaks:* WhatsApp was redesigned around messaging; ChatGPT's chat format was planned, only its success was a surprise.
+
+> **Key idea:** nobody set out in 2017 to build ChatGPT. A translation model became a text predictor for language tasks, which surprised everyone by doing many tasks, writing code and finally chatting. Lecture 12 opens up the machines behind this story: why the Transformer has two halves and why GPT kept only one.
+
+---
+
 ## The big picture
 
 ```text
@@ -153,5 +207,6 @@ Neuron ──► AI is born ──► Expert rules ──► Machine Learning �
 - Each era changed **who teaches the machine**: programmers → experts → data (with humans choosing what to look at) → huge data, where the machine finds the patterns itself.
 - **Machine Learning** brought AI into daily life (spam filters, recommendations).
 - The **Transformer (2017)** made ChatGPT and today's LLMs possible.
+- Nobody planned ChatGPT. The Transformer was built for **translation**, GPT for **NLP tasks**; **code** and **chat** came later as surprises.
 - **AI Agents** are the newest step: AI that doesn't just talk, it **gets work done**. That's what the rest of this course is about.
 - Next: before opening up ChatGPT, we learn the words and the building block behind all of it: **AI vs ML vs Deep Learning**, and how a **neural network** actually works.

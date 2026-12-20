@@ -370,3 +370,7 @@ There is **no single best model**. The right question is: *best for which job, a
 - **Diffusion models** make images and video by removing noise step by step. **Multimodal** models turn images and audio into tokens and read them alongside text.
 - There is **no single best model**. Start from the job, compare quality, cost, speed, context, privacy and licence, and test on your own examples.
 - That completes the **basics**. In the next part of the course we learn to **talk to models well (prompting)**, give them **our own knowledge (embeddings and RAG)**, and finally build **agents**: a model plus **tools** plus a **loop** that keeps going until the job is done.
+
+---
+
+**Next:** before moving on, **Lecture 12** explains why the Transformer is built the way it is: a 2017 translation model with a reader and a writer, why GPT kept only the writer, and what training turned GPT-3 into ChatGPT.
